@@ -20,7 +20,7 @@ The list of blocks that can now be placed in the fuel slot of the furnace.
 * `Tripwire Hook` - 0.5 items (100 ticks)
 * `Magma Block` - 1 items (200 ticks)
 * `Torch`, `Soul Torch` - 2 items (400 ticks)
-* Beehive, Bee Nest - 2 items (400 ticks)
+* `Beehive`, `Bee Nest` - 2 items (400 ticks)
 * `Any Bed` - 4 items (800 ticks)
 * `Hay Bale`, `Target` - 6 items (1200 ticks)
 * `Any Campfire` - 12 items (2400 ticks)
