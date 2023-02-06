@@ -1,5 +1,5 @@
 [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) is a large cooking and farming mod. I have made different addons, which are small mods that adds new food items, recipes and makes Farmer's Delight content more compatible with other mods.
-# Unnamed Delight
+# New Items
 Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Unnamed Animal](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) cross-compatability addon. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 ## New Food
 ### **Frog Cuts**
@@ -35,7 +35,7 @@ Made from Melon Slice, Apple, Sweet Berries, Mangrove Fruit, Wooden Bowl. Requir
 ### Mega Breakfast
 Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
 
-### Cutting Board Recipes
+# Cutting Board Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
 * `Dried Mud Block` can be turned into `4 Dried Mud Fragment`. Requires any `Pickaxe`.
 * `Mud Bricks` can be turned into `2 Mud Bricks`. Requires any `Pickaxe`.
