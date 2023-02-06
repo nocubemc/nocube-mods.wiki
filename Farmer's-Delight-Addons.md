@@ -3,16 +3,17 @@
 Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Unnamed Animal](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) mod cross-compatability. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 ### New Food
 * `Frog Cuts`. Low food stats. Made by cutting `Frog Legs` at Cutting Board or cooked on `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes.
-* `Frog Soup`. Applies `Jump Boost (0:30)`. Made from any `Frog Legs or Cuts, Onion` at Cooking Pot.
-* `Tomato Frog Soup`. Applies `Regeneration (0:10)`. Made from any `Frog Legs or Cuts, Tomato` at Cooking Pot. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
-* `Crispy Fish Dish`. Made from `Elephantnose Fish`, `Pumpkin Slice, Carrot` at Cooking Pot.
+* `Frog Soup`. Applies `Jump Boost (0:30)`. Made from any `Frog Legs or Cuts, Onion` at `Cooking Pot`.
+* `Tomato Frog Soup`. Applies `Regeneration (0:10)`. Made from any `Frog Legs or Cuts, Tomato` at `Cooking Pot`. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
+* `Crispy Fish Dish`. Made from `Elephantnose Fish`, `Pumpkin Slice, Carrot` at `Cooking Pot`.
 * `Midnight Soup`. Applies `Night Vision (1:20)`. Made from `Flashlight Fish, Raw Pasta`, Rice` at `Cooking Pot`.
 * `Dragon Salad`. Applies `Fire Resistance (0:30)`. Made from `Leafy Seadragon, Cabbage, Cactus` at `Cooking Pot`.
 * `Potato Fries`. Applies `Speed II (0:15)`. Made from `2 Potato, Salt` at `Cooking Pot`.
 * `Caviar Sandwich`. 2 items are made from `Bread, Pacman or Tomato Frog Egg` at `Crafting Table`.
 * `Mangrove Cookie`. 8 items are made from `Mangrove Fruit, Wheat, Sugar` at `Crafting Table`.
 * `Mangrove Jelly Cake`. Applies `Absorption III (0:40)`. Made from `3 Wheat, 2 Mangrove Fruit, Pie Crust, Honey Bottle, Milk Bottle, Sugar` at `Crafting Table`.
-* `Mangrove Jelly Cake Slice`. Applies `Absorption III (0:10)`. 4 items are made from `Mangrove Jelly Cake` at `Cutting Board`. Can be combined back into full cake at `Crafting Table`
+* `Mangrove Jelly Cake Slice`. Applies `Absorption III (0:10)`. 4 items are made from `Mangrove Jelly Cake` at `Cutting Board`. Can be combined back into full cake at `Crafting Table`.
+* `Mangrove Juice`. Restores health by applying `Regeneration III (0:10)` and stops burning. This effect is applied only if drinked under damaging debuffs: `Wither, Poison or Burning`. Made from `2 Mangrove Fruit, Sugar` at `Cooking Pot`.
 
 ### Cutting Board Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
