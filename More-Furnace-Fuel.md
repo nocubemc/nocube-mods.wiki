@@ -1,6 +1,6 @@
 [More Furnace Fuel](https://www.curseforge.com/minecraft/mc-mods/nocubes-more-furnace-fuel) is a mod that makes more things suitable for burning in the furnace. Get rid of the useless items!
 # Fuel Items
-The complete list of fuel-items and their burn time in ticks.
+A complete list of items that can be burned as fuel for the furnace, along with their burning time (in-game tick) and the number of items that will be smelted per unit of fuel.
 * `String` - 0.125 items (25 ticks)
 * `Feather` - 0.125 items (25 ticks)
 * `Arrow` - 0.125 items (25 ticks)
@@ -23,7 +23,7 @@ The complete list of fuel-items and their burn time in ticks.
 * `Blaze Powder` - 6 items (1200 ticks)
 * `Fire Charge` - 8 items (1600 ticks)
 # Fuel Blocks
-The complete list of fuel-blocks and their burn time in ticks.
+A complete list of blocks that can be burned as fuel for the furnace, along with their burning time (in-game tick) and the number of items that will be smelted per unit of fuel.
 * `Cobweb` - 0.125 items (25 ticks)
 * `Any Item Frame` - 0.5 items (100 ticks)
 * `Tripwire Hook` - 0.5 items (100 ticks)
