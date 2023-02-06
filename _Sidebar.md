@@ -13,22 +13,7 @@
 * Better Fletching Table
 * Better Frogs
 
-### Scape and Run: Parasites (Add-ons)
-* Combat Addon
-* Survival Addon
-* Nests Addon
-* Russificator
-
-### Create (Add-ons)
-* Create Compact Exp
-* Create Compats
-
-### Farmer's Delight (Add-ons)
-* Farmer's Compats
-* Gobber Delight
-* Galosphere Delight
-* Frozen Delight
-* Bettas Delight
-* Dracovita Delight
-* Unnamed Delight
-* Prehistoric Delight
+### Addons for Mods
+* Scape and Run: Parasites
+* Create
+* Farmer's Delight
