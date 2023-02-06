@@ -28,13 +28,13 @@ Applies `Absorption III (0:40)`. Made from `3 Wheat, 2 Mangrove Fruit, Pie Crust
 Applies `Absorption III (0:10)`. 4 items are made from `Mangrove Jelly Cake` at `Cutting Board`. Can be combined back into full cake at `Crafting Table`.
 ### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280853557809243/mangrove_juice.png) Mangrove Juice
 Restores health by applying `Regeneration III (0:10)` and stops burning. This effect is applied only if player is being under damaging debuffs: `Wither, Poison or Burning`. Made from `2 Mangrove Fruit, Sugar` at `Cooking Pot`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Exotic Sashimi
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280871878533191/exotic_sashimi.png) Exotic Sashimi
 Applies random buffs (`Speed, Haste, Strength, Resistance, Absorption, Luck`) or debuffs (`Slowness, Mining Fatigue, Weakness, Nausea, Wither, Poison, Unluck`) for 0:30 seconds. Many effects can be applied at once, each effect has 10% chance. Made from 3 Rocket Killifish, Salt at `Cooking Pot`, served on `Wooden Bowl`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Wild Omelette
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280927973146645/wild_omelette.png) Wild Omelette
 Made from Playpus Egg, Marine Iguana Egg, Prairie Chicken Egg, Mangrove Snake Egg. Requires `Cooking Pot`, served on `Wooden Bowl`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Tropical Salad
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280958188925060/tropical_salad.png) Tropical Salad
 Made from Melon Slice, Apple, Sweet Berries, Mangrove Fruit, Wooden Bowl. Requires `Crafting Table`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Mega Breakfast
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280976228630689/mega_breakfast.png) Mega Breakfast
 Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
 
 # Cutting Board Recipes
