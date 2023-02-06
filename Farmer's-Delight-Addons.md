@@ -4,8 +4,9 @@ Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-
 ### New Food
 * `Frog Cuts`. Low food stats. Made by cutting `Frog Legs` at `Cutting Board` or cooked on `Campfire/Furnace/Smoker`. Useful for `Tomato Frog Soup`, `Frog Soup`.
 * `Frog Soup`. Applies `Jump Boost (0:30)`. Made from any `Frog Legs or Cuts`, `Onion` at Cooking Pot.
-* `Tomato Frog Soup`. Applies `Regeneration (0:10)`. Made from any `Frog Legs or Cuts`, `Tomato` at Cooking Pot. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
-* Crispy Fish Dish. Made from 
+* `Tomato Frog Soup`. Applies `Regeneration (0:10)`. Made from any `Frog Legs or Cuts`, `Tomato` at Cooking Pot. Alternatively can be created by smelting a tomato frog bowl in Campfire/Furnace/Smoker.
+* `Crispy Fish Dish`. Made from `Elephantnose Fish`, `Pumpkin Slice`, `Carrot` at Cooking Pot.
+* `Midnight Soup`. Applies `Night Vision (1:20)`. Made from `Flashlight Fish`, `Raw Pasta`, `Rice` at Cooking Pot.
 
 ### Cutting Board Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
