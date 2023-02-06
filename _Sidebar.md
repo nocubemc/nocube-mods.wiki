@@ -18,7 +18,6 @@
 * [Unnamed Delight](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight)
 * Gobber Delight
 * Galosphere Delight
-* [Farmer's Compats](https://github.com/nocubemc/nocube-mods/wiki/Farmers-Compats)
-* Scape and Run: Parasites
-* [Farmer's Delight](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Delight-Addons)
-* Create
+* [Farmer's Compats](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats)
+### Scape and Run: Parasites (Addons)
+### Create (Addons)
