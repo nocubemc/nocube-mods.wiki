@@ -1,4 +1,6 @@
-Farmer's Delight is 
+Farmer's Delight is a large cooking/farming themed mod. I have made different addons, which are small mods that adds new items and makes Farmer's Delight content more compatible with other mods.
+# Unnamed Delight
+
 # Farmer's Compats
 While playing [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) with other mods you may be annoyed that the ropes from Quark/Supplementaries don't fit recipes from Farmer's Delight, and the Aquaculture fillet knives don't fit other cutting recipes. Now it's fixed. This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
 
