@@ -15,5 +15,5 @@
 
 ### Addons for Other Mods
 * Scape and Run: Parasites
-* Farmer's Delight
+* [Farmer's Delight](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Delight-Addons)
 * Create
