@@ -4,14 +4,21 @@
 ## Items
 * Frog Cuts
 * CookedFrog Cuts
-## Cutting Recipes
-* `Mud Block` can be turned into `4 Mud Balls` with any `Shovel`
-* `Dried Mud Block` can be turned into `4 Dried Mud Fragment` with any `Pickaxe`
-* `Mud Bricks` can be turned into `2 Mud Bricks` with any `Pickaxe`
-* `Dried Mud Bricks` can be turned into `2 Dried Mud Bricks` with any `Pickaxe`
-* `Mangrove Log/Wood` can be turned into `Stripped Log/Wood` and `Tree Bark` with any `Axe`
-* `Mangrove Door/Trapdoor` can be turned into `Mangrove Planks` with any `Axe`
-* `Mangrove Fruit` can be turned into `2 Purple Dye`, `1 Lime Dye` and `Mangrove Sapling`(25% chance) with any `Axe`
+## Cutting Board Recipes
+* `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`
+* `Dried Mud Block` can be turned into `4 Dried Mud Fragment`. Requires any `Pickaxe`
+* `Mud Bricks` can be turned into `2 Mud Bricks`. Requires any `Pickaxe`
+* `Dried Mud Bricks` can be turned into `2 Dried Mud Bricks`. Requires any `Pickaxe`
+* `Mangrove Log/Wood` can be turned into `Stripped Log/Wood` and `Tree Bark`. Requires any `Axe`
+* `Mangrove Door/Trapdoor` can be turned into `Mangrove Planks`. Requires any `Axe`
+* `Mangrove Fruit` can be turned into `2 Purple Dye`, `Lime Dye` and `Mangrove Sapling`(25% chance). Requires any `Axe`
+* `Musk Ox Shank` can be turned into `3 Minced Beef` and `Bone`. Requires any `Knife`
+* `Cooked Musk Ox Shank` can be turned into `3 Beef Patty` and `Bone`. Requires any `Knife`
+* `Leafy Seadragon` can be turned into `Cod Slice` and `2 Horn Coral`. Requires any `Knife`
+* `Elephantnose Fish` can be turned into `Cod Slice`, `Bone Meal`, `Mud Ball`(25% chance). Requires any `Knife`
+* `Flashlight Fish` can be turned into `Cod Slice`, `Bone Meal`, `Glowstone Dust`(2% chance). Requires any `Knife`
+* `Rocket Killifish` can be turned into `Cod Slice`, `Bone Meal`, `Black Dye`(10% chance), `Yellow Dye`(10% chance). Requires any `Knife`
+
 
 # Farmer's Compats
 While playing [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) with other mods you may be annoyed that the ropes from Quark/Supplementaries don't fit recipes from Farmer's Delight, and the Aquaculture fillet knives don't fit other cutting recipes. Now it's fixed. This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
