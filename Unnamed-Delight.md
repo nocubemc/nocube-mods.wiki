@@ -3,7 +3,8 @@ Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-
 ## Items
 ### - Frog Cuts
 Low food stats. Made by cutting `Frog Legs` at `Cutting Board` with any `Knife`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes. Can be cooked at `Campfire/Furnace/Smoker`.
-### - Cooked Frog Cuts. Made by cutting `Cooked Frog Legs` at `Cutting Board` with any `Knife` or by cooking `Frog Cuts` at `Campfire/Furnace/Smoker`.
+### - Cooked Frog Cuts
+Made by cutting `Cooked Frog Legs` at `Cutting Board` with any `Knife` or by cooking `Frog Cuts` at `Campfire/Furnace/Smoker`.
 ### - Frog Soup
 Applies `Jump Boost (0:30)` upon eating. Made from any `Frog Legs or Cuts, Onion` at `Cooking Pot`.
 ### - Tomato Frog Soup
