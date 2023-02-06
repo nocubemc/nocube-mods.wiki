@@ -2,7 +2,7 @@
 # Unnamed Delight
 Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Unnamed Animal](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) cross-compatability addon. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 ### New Food
-* `Frog Cuts`. Low food stats. Made by cutting `Frog Legs` at Cutting Board or cooked on `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes.
+#### `Frog Cuts`. Low food stats. Made by cutting `Frog Legs` at Cutting Board or cooked on `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes.
 * `Frog Soup`. Applies `Jump Boost (0:30)`. Made from any `Frog Legs or Cuts, Onion` at `Cooking Pot`.
 * `Tomato Frog Soup`. Applies `Regeneration (0:10)`. Made from any `Frog Legs or Cuts, Tomato` at `Cooking Pot`. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
 * `Crispy Fish Dish`. Made from `Elephantnose Fish`, `Pumpkin Slice, Carrot` at `Cooking Pot`.
@@ -17,7 +17,7 @@ Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-
 * `Exotic Sashimi`. Applies random buffs (`Speed, Haste, Strength, Resistance, Absorption, Luck`) or debuffs (`Slowness, Mining Fatigue, Weakness, Nausea, Wither, Poison, Unluck`) for 0:30 seconds. Many effects can be applied at once, each effect has 10% chance. Made from 3 Rocket Killifish, Salt at `Cooking Pot`, served on `Wooden Bowl`.
 * `Wild Omelette`. Made from Playpus Egg, Marine Iguana Egg, Prairie Chicken Egg, Mangrove Snake Egg. Requires `Cooking Pot`, served on `Wooden Bowl`.
 * `Tropical Salad`. Made from Melon Slice, Apple, Sweet Berries, Mangrove Fruit, Wooden Bowl. Requires `Crafting Table`.
-* Mega Breakfast. Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
+* `Mega Breakfast`. Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
 
 ### Cutting Board Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
