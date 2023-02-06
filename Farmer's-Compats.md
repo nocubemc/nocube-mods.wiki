@@ -1,3 +1,9 @@
-[Quark](https://www.curseforge.com/minecraft/mc-mods/quark) - ropes are now interchangeable in recipes
-[Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) - ropes are now interchangeable in recipes
-[Aquaculture](https://www.curseforge.com/minecraft/mc-mods/aquaculture) - Knives from both mods are now interchangeable in all recipes. Minnow can now be also cutted into fillet.
+# [Quark](https://www.curseforge.com/minecraft/mc-mods/quark)
+* `Ropes` are now interchangeable in recipes
+# [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries)
+* `Ropes` are now interchangeable in recipes
+# [Aquaculture](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
+* Minnow can now be also cutted into fillet.
+* `Fillet Knives` can now be used in cutting board recipes.
+* `Knives` from Farmer's Delight can be used in aquaculture fish fillet recipes.
+
