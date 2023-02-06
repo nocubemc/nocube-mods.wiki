@@ -1,9 +1,9 @@
-### # **Dinosaur Extinction Series**
+### **Dinosaur Extinction Series**
 * TBA
-### # **Medieval Rpg Series**
+### **Medieval Rpg Series**
 * TBA
 
-### # Small Mods
+### Small Mods
 * Zombie Mobs
 * Chinchillas
 * Villagers Sell Animals
@@ -19,6 +19,10 @@
 * Nests Addon
 * Russificator
 
+### Create (Add-ons)
+* Create Compact Exp
+* Create Compats
+
 ### Farmer's Delight (Add-ons)
 * Farmer's Compats
 * Gobber Delight
@@ -27,8 +31,4 @@
 * Bettas Delight
 * Dracovita Delight
 * Unnamed Delight
-
 * Prehistoric Delight
-### Create (Add-ons)
-* Create Compact Exp
-* Create Compats
