@@ -13,7 +13,7 @@ While trading and leveling the villagers up to `Apprentice` level, a player may 
 * `Goatlet Crate` can be sold by `Mason` for 22 Emeralds.
 * `Rabbit Cub Crate` can be sold by `Librarian` for 20 Emeralds.
 # Animal Crates
-A new block type that can be obtained only through trading. Place the crate on the ground, like a normal block, to release the animal it contains. All of the animals you buy are baby animals, so you will need to wait a while for them to grow, or feed them yourself. Crate can contain a random variant of the mob, which means that:
+A new block type that can be obtained only through trading. After place the crate on the ground, it will automatically release the animal it contains. All of the animals you buy are baby animals, so you will need to wait a while for them to grow, or feed them yourself. Crate can contain a random variant of the mob, which means that:
 * `Kitten` can be one of 11 possible variants. 
 * `Rabbit` can be any variant(excluding Toast or Killer rabbit). It doesn't depend on the biome in which the crate was bought or opened.
 * `Fox` can be red or white. It doesn't depend on the biome in which the crate was bought or opened.
