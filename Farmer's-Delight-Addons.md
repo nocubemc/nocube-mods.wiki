@@ -70,3 +70,78 @@ Tri-burger. Upon eating makes you as strong as Tri-bull for a short amount of ti
 Tri-bull Stew. Upon eating makes you as fast as Tri-bull for a short amount of time.
 Blue Dumplings. Both exotic and delicious.
 Galliraptor Salad. Simple dish made of cabbage leaf, galliraptor meat and tomatoes.
+
+#Unnamed Delight
+About:
+Unnamed Delight is an addon for [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and U[nnamed Animal Mod](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) which adds new dishes and recipes, balanced for survival. Currently adds new food items and recipes, which is useful on modpacks. You can see it in [Images](https://www.curseforge.com/minecraft/mc-mods/unnamed-delight/screenshots) section.
+
+Current Content:
+New cutting recipes for Mud Blocks and Mangrove Wood, same as they are in FD for vanilla Clay, Bricks and Wood Logs.
+New cutting recipes for UAM fishes and seadragon! Fillet them all! 
+Potato Fries. Cook potatoes with a salt, and gain Speed effect for a short time.
+Exotic Sashimi. Catch some Rocket Killifishes and make a new dish, which applies 1 random potion effect (which can be good or bad)
+Mangrove Juice. A new drink made from fresh Mangrove Fruits. Heals you, if drinked when under damaging debuffs (like Wither or Poison) and additionally removes them. Does not have any effect othervise.
+Midnight Soup from Flashlight Fish allows you to see in the dark better for some time.
+Crispy Fish Dish. A mix of vegetables with Elephantnose Fish somehow turned into a crispy food!
+Wild Omelette. Just mix all the different eggs from Unnamed Animal Mod, and be happy!
+Dragon Salad. An exotic food made from cacti, cabbage and Seadragon. Protects from fire for half a minute.
+Tomato Frog soup. Combine tomatoes with frog legs OR smelt a Tomato Frog in a bowl alive!
+Mega Breakfast. The tasties of breakfast you have ever tried. Consists of Grilled Musk Ox Shanks with Praire Chicken Eggs and Milk.
+Tropical Salad is a bunch of exotic fruits, berries. It's very refreshing, but also removes Nausea and Poison.
+Mangrove Cookies & Cake. Bake them, slice them, eat them. I'm sure you know what to do with cookies and cakes. Cakes gives Absorption
+Caviar Sandwich. Some frog eggs on a bread... well it's still not a real caviar, better than nothing!
+
+#Prehistoric Delight
+About:
+Prehistoric Delight is an addon for [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Prehistoric Fauna ](https://www.curseforge.com/minecraft/mc-mods/prehistoric-fauna)which adds new dishes and recipes, balanced for survival. Currently adds new food items and quality of life recipes, which is useful on modpacks.You can see it in [Images](https://www.curseforge.com/minecraft/mc-mods/prehistoric-delight-by-nocube/screenshots) section.
+
+ 
+
+Current Content:
+Prehistoric Delight adds new types of knives, cookable dishes, drinks, and even pet food. Some of these not only satisfy hunger, but also reward you with positive effects. Most of the recipes are done via FD's Cooking Pot and Cutting Board, while others are made at vanilla crafting stations. Use [Just Enough Items](https://www.curseforge.com/minecraft/mc-mods/jei) to view all recipes in-game, or go check [Images](https://www.curseforge.com/minecraft/mc-mods/prehistoric-delight-by-nocube/screenshots) tab. Below you can see description of all new features.
+
+🔪Knife & Cutting Board
+Three new knife types made from Thagomizer, Dromaeosaur Claw or Tyrannosaur Tooth. Last one is the best.
+New knives has fast speed, but low damage. Can be used at cutting board for all farmer's delight recipes, or to harvest Ham and Straw.
+Fossils can now be smashed into bone meal at cutting board. Use geological hammer instead of knife.
+Any Time Gems can be smashed into shards with same tool at cutting board.
+🐟Prehistoric Fish
+Prehistoric fishes can now be used for different mod recipes.
+Cut a raw fish with a knife to get bone meal and two pieces of prehistoric fillet.
+Use fillet instead of any raw fish in recipes.
+Cooked fish can be also cutted into cooked fillet and bone meal.
+Crassostrea Oyster can be opened with a knife, giving Raw Oyster and bone meal.
+🌴Prehistoric Plants
+Osmunda and it's tall variant can be cut with a knife into double amount of orange dye.
+All prehistoric fibrous plants can be cut with a knife into double amount of plant fiber.
+Plant Fiber can be dried into straw in furnace or campfire.
+Moss Block and Carpet can be cutted with shears into moss balls at cutting board.
+Ptilophyllum can be used instead of cabbage in cooking.
+🌿Cladophlebis Bale
+Crafted at workbench from six Cladophlebis and three Plant Fiber.
+Cannot be eaten by player. It's pet food, like Dog / Horse Food from Farmer's Delight.
+Feed this to Ischigualastia to give her Regeneration, Resistance and Speed II for 3 minutes.
+🍖Simple Meals
+These are made at vanilla crafting stations and just restore hunger.
+Cooked Myledaphus. Just cook raw Myledaphus at furnace / campfire / smoker to make it tastier!
+Foliage Salad from most of prehistoric plants. Restores some hunger.
+Scrambled Dino Eggs. Gather any three dino eggs and made yourself an amazing breakfast.
+Baked Tuber. Just throw a tuber in a furnace / campfire / smoker.
+Tuber Soup. Combine a pair of baked tubers with a bowl, and bon appeti.
+Cooked Fillet. Cut a fish, then cook it. Very simple.
+Cooked Oyster. Open oyster with a knife at the cutting board, then cook in smoker!
+Zamites Pie. Combine everything you need for a pie with zamites. Result is very crunchy.
+The pie can be cutted with a knife into four pieces, like other cakes from Farmer's Delight.
+🥗Enhanced meals
+These are harder to cook, has high stats and some even grants you potion effects! Crafted at cooking pot.
+Root Stock. Combine vanilla vegetables with tuber, and boost your speed for a half minute.
+Cyclurus Ukha. Boil some kelp with rice and a strange green fish to have a smelly soup. Grants water breathing
+Myledaphus Fin Soup. Some onion, potatoes and extinct fish. What a good recipe to repeat at home kitchen! Grants Dolphin Grace. 
+Ancient Sea Chowder. All prehistoric fish species in a bowl. No buffs, but very nutritious!
+Sauropod Steak. Go hunt some Camarasaurs and combine their meat with potato and cabbage! One of the best foods, grants absorbtion
+Stego, Ankylo and Tyranno dishes are the hardest and tastiest. They are served in an ankylo scale(osteoderm) instead of bowl, and grants Resistance, Haste and Strength respectively.
+There are some more dishes to explore yourself!
+🍹Drinks
+2 New drinks added: Osmunda Tea & Zamites Syrup.
+Tea is made from Osmunda and fiber. It grants few exp orbs upon drinking.
+Syrup is made from zamites and sugar. It removes only debuffs from player. Like a milk, but better.
