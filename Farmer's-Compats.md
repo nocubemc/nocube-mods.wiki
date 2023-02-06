@@ -1,4 +1,4 @@
-[Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) is a mod that adds compatability of Farmer's Delight and other popular mods. This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
+[Farmer's Compats](https://www.curseforge.com/minecraft/mc-mods/farmers-compats) is a mod that adds compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and other popular mods. This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
 ## [Quark](https://www.curseforge.com/minecraft/mc-mods/quark) Compatability
 * `Ropes` are now interchangeable in recipes
 ## [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) Compatability
