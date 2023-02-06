@@ -9,29 +9,29 @@ Applies `Jump Boost (0:30)` upon eating. Made from any `Frog Legs or Cuts, Onion
 Applies `Regeneration (0:10)`. Made from any `Frog Legs or Cuts, Tomato` at `Cooking Pot`. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
 ### - Crispy Fish Dish
 Made from `Elephantnose Fish`, `Pumpkin Slice, Carrot` at `Cooking Pot`.
-### Midnight Soup
+### - Midnight Soup
 Applies `Night Vision (1:20)`. Made from `Flashlight Fish, Raw Pasta`, Rice` at `Cooking Pot`.
-### Dragon Salad
+### - Dragon Salad
 Applies `Fire Resistance (0:30)`. Made from `Leafy Seadragon, Cabbage, Cactus` at `Cooking Pot`.
-### Potato Fries
+### - Potato Fries
 Applies `Speed II (0:15)`. Made from `2 Potato, Salt` at `Cooking Pot`.
-### Caviar Sandwich
+### - Caviar Sandwich
 2 items are made from `Bread, Pacman or Tomato Frog Egg` at `Crafting Table`.
-### Mangrove Cookie
+### - Mangrove Cookie
 8 items are made from `Mangrove Fruit, Wheat, Sugar` at `Crafting Table`.
-### Mangrove Jelly Cake
+### - Mangrove Jelly Cake
 Applies `Absorption III (0:40)`. Made from `3 Wheat, 2 Mangrove Fruit, Pie Crust, Honey Bottle, Milk Bottle, Sugar` at `Crafting Table`.
-### Mangrove Jelly Cake Slice
+### - Mangrove Jelly Cake Slice
 Applies `Absorption III (0:10)`. 4 items are made from `Mangrove Jelly Cake` at `Cutting Board`. Can be combined back into full cake at `Crafting Table`.
-### Mangrove Juice
+### - Mangrove Juice
 Restores health by applying `Regeneration III (0:10)` and stops burning. This effect is applied only if player is being under damaging debuffs: `Wither, Poison or Burning`. Made from `2 Mangrove Fruit, Sugar` at `Cooking Pot`.
-### Exotic Sashimi
+### - Exotic Sashimi
 Applies random buffs (`Speed, Haste, Strength, Resistance, Absorption, Luck`) or debuffs (`Slowness, Mining Fatigue, Weakness, Nausea, Wither, Poison, Unluck`) for 0:30 seconds. Many effects can be applied at once, each effect has 10% chance. Made from 3 Rocket Killifish, Salt at `Cooking Pot`, served on `Wooden Bowl`.
-### Wild Omelette
+### - Wild Omelette
 Made from Playpus Egg, Marine Iguana Egg, Prairie Chicken Egg, Mangrove Snake Egg. Requires `Cooking Pot`, served on `Wooden Bowl`.
-### Tropical Salad
+### - Tropical Salad
 Made from Melon Slice, Apple, Sweet Berries, Mangrove Fruit, Wooden Bowl. Requires `Crafting Table`.
-### Mega Breakfast
+### - Mega Breakfast
 Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
 
 # Cutting Board Recipes
