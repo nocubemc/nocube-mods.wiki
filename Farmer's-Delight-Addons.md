@@ -1,9 +1,10 @@
 [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) is a large cooking/farming themed mod. I have made different addons, which are small mods that adds new items and makes Farmer's Delight content more compatible with other mods.
 # Unnamed Delight
 [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Unnamed Animal](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) mod cross-compatability addon.
-## Items
-* Frog Cuts
-* CookedFrog Cuts
+## New Food
+* `Frog Cuts`. Made by cutting `Frog Legs` at cutting board or cooked on `Campfire/Furnace/Smoker`. Useful for `Tomato Frog Soup`, `Frog Soup`.
+* ``
+
 ## Cutting Board Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
 * `Dried Mud Block` can be turned into `4 Dried Mud Fragment`. Requires any `Pickaxe`.
