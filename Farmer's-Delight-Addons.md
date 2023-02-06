@@ -7,8 +7,8 @@ Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-
 * `Tomato Frog Soup`. Applies `Regeneration (0:10)`. Made from any `Frog Legs or Cuts`, `Tomato` at Cooking Pot. Alternatively can be created by smelting a tomato frog bowl in Campfire/Furnace/Smoker.
 * `Crispy Fish Dish`. Made from `Elephantnose Fish`, `Pumpkin Slice`, `Carrot` at Cooking Pot.
 * `Midnight Soup`. Applies `Night Vision (1:20)`. Made from `Flashlight Fish`, `Raw Pasta`, `Rice` at Cooking Pot.
-* `Dragon Salad`. Applies `Fire Resistance (0:30)`. Made from `Leafy Seadragon`, `Cabbage`, `Cactus` at Cooking Pot.
-* `Potato Fries`. Applies `Speed II (0:15)`. Made from `2 Potato, Salt` at Cooking Pot.
+* `Dragon Salad`. Applies `Fire Resistance (0:30)`. Made from `1 Leafy Seadragon, 1 Cabbage, 1 Cactus` at Cooking Pot.
+* `Potato Fries`. Applies `Speed II (0:15)`. Made from `2 Potato, 1Salt` at Cooking Pot.
 
 ### Cutting Board Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
