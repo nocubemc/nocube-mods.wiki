@@ -14,7 +14,9 @@ Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-
 * `Mangrove Jelly Cake`. Applies `Absorption III (0:40)`. Made from `3 Wheat, 2 Mangrove Fruit, Pie Crust, Honey Bottle, Milk Bottle, Sugar` at `Crafting Table`.
 * `Mangrove Jelly Cake Slice`. Applies `Absorption III (0:10)`. 4 items are made from `Mangrove Jelly Cake` at `Cutting Board`. Can be combined back into full cake at `Crafting Table`.
 * `Mangrove Juice`. Restores health by applying `Regeneration III (0:10)` and stops burning. This effect is applied only if player is being under damaging debuffs: `Wither, Poison or Burning`. Made from `2 Mangrove Fruit, Sugar` at `Cooking Pot`.
-* `Exotic Sashimi`. Applies random buffs (`Speed, Haste, Strength, Resistance, Absorption, Luck`) or debuffs (`Slowness, Mining Fatigue, Weakness, Nausea, Wither, Poison, Unluck`) for 0:30 seconds. Made from 3 Rocket Killifish, Salt at `Cooking Pot`, served on `Wooden Bowl`.
+* `Exotic Sashimi`. Applies random buffs (`Speed, Haste, Strength, Resistance, Absorption, Luck`) or debuffs (`Slowness, Mining Fatigue, Weakness, Nausea, Wither, Poison, Unluck`) for 0:30 seconds. Many effects can be applied at once, each effect has 10% chance. Made from 3 Rocket Killifish, Salt at `Cooking Pot`, served on `Wooden Bowl`.
+* `Wild Omelette`. Made from Playpus Egg, Marine Iguana Egg, Prairie Chicken Egg, Mangrove Snake Egg. Requires `Cooking Pot`, served on `Wooden Bowl`.
+* `Tropical Salad`. Made from Melon Slice, Apple, Sweet Berries, Mangrove fruit. Requires `Crafting Table`.
 
 ### Cutting Board Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
