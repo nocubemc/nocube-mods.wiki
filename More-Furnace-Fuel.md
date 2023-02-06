@@ -1,4 +1,4 @@
-`More Furnace Fuel` is a mod that makes more items suitable for burning in the furnace. Get rid of the useless items!
+[More Furnace Fuel](https://www.curseforge.com/minecraft/mc-mods/nocubes-more-furnace-fuel) is a mod that makes more items suitable for burning in the furnace. Get rid of the useless items!
 # Fuel Items
 The list of items that can now be placed in the fuel slot of the furnace.
 * `String`, `Feather`, `Arrow` - 0.125 items (25 ticks)
