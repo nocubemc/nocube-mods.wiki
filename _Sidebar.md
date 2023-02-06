@@ -1,7 +1,7 @@
-# Dinosaur Extinction Series
-## TBA
-# Medieval Rpg Series
-## TBA
+**Dinosaur Extinction Series**
+* TBA
+**Medieval Rpg Series**
+* TBA
 
 # Small Mods
 ## Zombie Mobs
