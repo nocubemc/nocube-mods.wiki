@@ -10,7 +10,7 @@ Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-
 * `Dragon Salad`. Applies `Fire Resistance (0:30)`. Made from `1 Leafy Seadragon, 1 Cabbage, 1 Cactus` at Cooking Pot.
 * `Potato Fries`. Applies `Speed II (0:15)`. Made from `2 Potato, 1 Salt` at Cooking Pot.
 * `Caviar Sandwich`. 2 items are made from `1 Bread, 1 Pacman or Tomato Frog Egg` at Crafting Table.
-* `Mangrove Cookie`. 8 items are made from 1 Mangrove Fruit, 1 Wheat, 1 Sugar at Crafting Table.
+* `Mangrove Cookie`. 8 items are made from `1 Mangrove Fruit, 1 Wheat, 1 Sugar` at `Crafting Table`.
 
 ### Cutting Board Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
