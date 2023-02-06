@@ -3,14 +3,14 @@
 Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Unnamed Animal](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) mod cross-compatability. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 ### New Food
 * `Frog Cuts`. Low food stats. Made by cutting `Frog Legs` at Cutting Board or cooked on `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes.
-* `Frog Soup`. Applies `Jump Boost (0:30)`. Made from any `1 Frog Legs or Cuts, 1 Onion` at Cooking Pot.
-* `Tomato Frog Soup`. Applies `Regeneration (0:10)`. Made from any `1 Frog Legs or Cuts, 1 Tomato` at Cooking Pot. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
-* `Crispy Fish Dish`. Made from `Elephantnose Fish`, `Pumpkin Slice, 1 Carrot` at Cooking Pot.
-* `Midnight Soup`. Applies `Night Vision (1:20)`. Made from `1 Flashlight Fish, 1 Raw Pasta`, 1 Rice` at `Cooking Pot`.
-* `Dragon Salad`. Applies `Fire Resistance (0:30)`. Made from `1 Leafy Seadragon, 1 Cabbage, 1 Cactus` at `Cooking Pot`.
-* `Potato Fries`. Applies `Speed II (0:15)`. Made from `2 Potato, 1 Salt` at `Cooking Pot`.
-* `Caviar Sandwich`. 2 items are made from `1 Bread, 1 Pacman or Tomato Frog Egg` at `Crafting Table`.
-* `Mangrove Cookie`. 8 items are made from `1 Mangrove Fruit, 1 Wheat, 1 Sugar` at `Crafting Table`.
+* `Frog Soup`. Applies `Jump Boost (0:30)`. Made from any `Frog Legs or Cuts, Onion` at Cooking Pot.
+* `Tomato Frog Soup`. Applies `Regeneration (0:10)`. Made from any `Frog Legs or Cuts, Tomato` at Cooking Pot. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
+* `Crispy Fish Dish`. Made from `Elephantnose Fish`, `Pumpkin Slice, Carrot` at Cooking Pot.
+* `Midnight Soup`. Applies `Night Vision (1:20)`. Made from `Flashlight Fish, Raw Pasta`, Rice` at `Cooking Pot`.
+* `Dragon Salad`. Applies `Fire Resistance (0:30)`. Made from `Leafy Seadragon, Cabbage, Cactus` at `Cooking Pot`.
+* `Potato Fries`. Applies `Speed II (0:15)`. Made from `2 Potato, Salt` at `Cooking Pot`.
+* `Caviar Sandwich`. 2 items are made from `Bread, Pacman or Tomato Frog Egg` at `Crafting Table`.
+* `Mangrove Cookie`. 8 items are made from `Mangrove Fruit, Wheat, Sugar` at `Crafting Table`.
 * `Mangrove Jelly Cake`. Applies `Absorption III (0:40)`. Made from `3 Wheat, 2 Mangrove Fruit, Pie Crust, Honey Bottle, Milk Bottle, Sugar` at `Crafting Table`.
 * `Mangrove Jelly Cake Slice`. Applies `Absorption III (0:10)`. 4 items are made from `Mangrove Jelly Cake` at `Cutting Board`. Can be combined back into full cake at `Crafting Table`
 
