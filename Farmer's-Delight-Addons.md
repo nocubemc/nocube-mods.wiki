@@ -10,6 +10,8 @@
 * `Mud Bricks` can be turned into `2 Mud Bricks` with any `Pickaxe`
 * `Dried Mud Bricks` can be turned into `2 Dried Mud Bricks` with any `Pickaxe`
 * `Mangrove Log/Wood` can be turned into `Stripped Log/Wood` and `Tree Bark` with any `Axe`
+* `Mangrove Door/Trapdoor` can be turned into `Mangrove Planks` with any `Axe`
+* `Mangrove Fruit` can be turned into `2 Purple Dye`, `1 Lime Dye` and `Mangrove Sapling (25% chance)` with any `Axe`
 
 # Farmer's Compats
 While playing [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) with other mods you may be annoyed that the ropes from Quark/Supplementaries don't fit recipes from Farmer's Delight, and the Aquaculture fillet knives don't fit other cutting recipes. Now it's fixed. This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
