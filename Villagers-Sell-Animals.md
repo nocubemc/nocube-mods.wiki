@@ -5,12 +5,12 @@
 * `Chick Crate` is sold by `Fletcher` for 14 Emeralds.
 * `Piglet Crate` is sold by `Butcher` for 16 Emeralds.
 * `Calf Crate` is sold by `Farmer` for 24 Emeralds.
-* `Shepherd` sells `Lamb Crate` for 26 Emeralds.
-* `Weaponsmith` sells `Wolf Pup` Crate for 16 Emeralds.
-* `Fisherman` sells Fox `Pup Crate` for 26 Emeralds.
-* `Leatherworker` sells `Foal Crate` for 28 Emeralds.
-* `Cleric` sells `Kitten Crate` for 28 Emeralds.
-* `Mason` sells `Goatlet Crate` for 22 Emeralds.
-* `Librarian` sells `Rabbit Cub Crate` for 20 Emeralds.
+* `Lamb Crate` is sold by `Shepherd` for 26 Emeralds.
+* `Wolf Pup Crate` is sold by `Weaponsmith` for 16 Emeralds.
+* `Fox Pup Crate` is sold by `Fisherman` for 26 Emeralds.
+* `Foal Crate` is sold by `Leatherworker` for 28 Emeralds.
+* `Kitten Crate` is sold by `Cleric` for 28 Emeralds.
+* `Goatlet Crate` is sold by `Mason` for 22 Emeralds.
+* `Rabbit Cub Crate` is sold by `Librarian` for 20 Emeralds.
 # Animal Crates
 A new item type bought from villagers. Place the crate on the ground, like a normal block, to release the animal it contains. All of the animals you buy are baby animals, so you will need to wait a while for them to grow, or feed them yourself. Crate can contain any variant of the mob, so how the kitten or rabbit will look depends on random! Also bought fox can be red or white, and the foal crate can contain both horse or donkey baby.
