@@ -1,9 +1,20 @@
-Dinosaur Extinction Series
-TBA
-Medieval Rpg Series
-TBA
+# Dinosaur Extinction Series
+## TBA
+# Medieval Rpg Series
+## TBA
 
-Small Mods
-Villagers Sell Animals
-Better Grindstone
-More Furnace Fuel
+# Small Mods
+## Zombie Mobs
+## Chinchillas
+## Villagers Sell Animals
+## More Furnace Fuel
+## Better Grindstone
+## Better Blast Furnace
+## Better Fletching Table
+## Better Frogs
+
+# Scape and Run: Parasites (Add-ons)
+# Farmer's Delight (Add-ons)
+# Create (Add-ons)
+## Create Compact Exp
+## Create Compats
