@@ -1,0 +1,1 @@
+[NoCube's Better Grindstone](https://www.curseforge.com/minecraft/mc-mods/nocubes-better-grindstone) is a mod that aims to make grindstone much more useful in survival.
