@@ -1,8 +1,7 @@
 `Villagers Sell Animals` is a small mod that will diversify villager trades and makes farm animals renewable.
 
 # New Deals
-While trading and leveling the `Villagers` up to `Apprentice` level, a player may notice new deals. They are can be viewed in-game with [Just Enough Resources](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer) mod installed.
-Prices may vary depending on whether the player is attacking villagers or having Hero of the Village effect.
+While trading and leveling the `Villagers` up to `Apprentice` level, a player may notice new deals. The prices may vary depending on whether the player is attacking villagers or having Hero of the Village effect. You can view deals in-game with [Just Enough Resources](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer) mod installed.
 * `Chick Crate` can be sold by `Fletcher` for 14 Emeralds.
 * `Piglet Crate` can be sold by `Butcher` for 16 Emeralds.
 * `Calf Crate` can be sold by `Farmer` for 24 Emeralds.
