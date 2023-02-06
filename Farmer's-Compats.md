@@ -1,8 +1,9 @@
-## [Quark Compatability](https://www.curseforge.com/minecraft/mc-mods/quark)
+[Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) is a mod that adds compatability of Farmer's Delight and other popular mods. This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
+## [Quark](https://www.curseforge.com/minecraft/mc-mods/quark) Compatability
 * `Ropes` are now interchangeable in recipes
-## [Supplementaries Compatability](https://www.curseforge.com/minecraft/mc-mods/supplementaries)
+## [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) Compatability
 * `Ropes` are now interchangeable in recipes
-## [Aquaculture Compatability](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
+## [Aquaculture](https://www.curseforge.com/minecraft/mc-mods/aquaculture) Compatability
 * Minnow can now be also cutted into fillet.
 * `Fillet Knives` can now be used in cutting board recipes.
 * `Knives` from Farmer's Delight can be used in aquaculture fish fillet recipes.
