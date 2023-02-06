@@ -14,7 +14,8 @@
 * Better Fletching Table
 * Better Frogs
 
-### Addons for Mods
+### Farmer's Delight (Addons)
+* [Unnamed Delight](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight)
 * Scape and Run: Parasites
 * [Farmer's Delight](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Delight-Addons)
 * Create
