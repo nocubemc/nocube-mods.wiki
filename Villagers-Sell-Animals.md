@@ -15,6 +15,6 @@ While trading and leveling the `Villagers` up to `Apprentice` level, a player ma
 # Animal Crates
 A new block type that can be obtained only through trading. Place the crate on the ground, so it will automatically open and vanish, releasing the animal is contains. It is recommended to open them in safe areas surrounded by fences or walls, so the animals won't escape or die. Crate always contains a baby version of the mob with random variant, which means that:
 * `Kitten` can be one of 11 possible variants. 
-* `Rabbit` can be any variant(excluding Toast or Killer rabbit). It doesn't depend on the biome in which the crate was bought or opened.
+* `Rabbit` can be any variant (excluding Toast or Killer rabbit). It doesn't depend on the biome in which the crate was bought or opened.
 * `Fox` can be red or white. It doesn't depend on the biome in which the crate was bought or opened.
 * `Foal` can be horse of any possible color or a donkey.
