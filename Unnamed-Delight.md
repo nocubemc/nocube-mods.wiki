@@ -4,7 +4,7 @@ Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-
 
 ### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Frog Cuts 
 Low food stats. Made by cutting `Frog Legs` at `Cutting Board` with any `Knife`. Can be cooked at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes. 
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Cooked Frog Cuts
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280595926884452/cooked_frog_cuts.png) Cooked Frog Cuts
 Made by cutting `Cooked Frog Legs` at `Cutting Board` with any `Knife` or by cooking `Frog Cuts` at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes.
 ### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280621986091028/frog_soup.png) Frog Soup
 Applies `Jump Boost (0:30)` and leaves empty `Bowl` upon eating. Made from any `Frog Legs or Cuts`, `Onion`. Requires `Cooking Pot`, served on `Wooden Bowl`.
@@ -12,21 +12,21 @@ Applies `Jump Boost (0:30)` and leaves empty `Bowl` upon eating. Made from any `
 Applies `Regeneration (0:10)` and leaves empty `Bowl` upon eating. Made from any `Frog Legs or Cuts, Tomato` at `Cooking Pot`. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
 ### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280697152221214/crispy_fish_dish.png) Crispy Fish Dish
 Made from `Elephantnose Fish`, `Pumpkin Slice, Carrot` at `Cooking Pot`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Midnight Soup
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280720686461038/midnight_soup.png) Midnight Soup
 Applies `Night Vision (1:20)`. Made from `Flashlight Fish, Raw Pasta`, Rice` at `Cooking Pot`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Dragon Salad
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280741456662548/dragon_salad.png) Dragon Salad
 Applies `Fire Resistance (0:30)`. Made from `Leafy Seadragon, Cabbage, Cactus` at `Cooking Pot`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Potato Fries
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280771311718471/potato_fries.png) Potato Fries
 Applies `Speed II (0:15)`. Made from `2 Potato, Salt` at `Cooking Pot`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Caviar Sandwich
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280787875004546/caviar_sandwich.png) Caviar Sandwich
 2 items are made from `Bread, Pacman or Tomato Frog Egg` at `Crafting Table`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Mangrove Cookie
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072281885872508958/mangrove_cookie.png) Mangrove Cookie
 8 items are made from `Mangrove Fruit, Wheat, Sugar` at `Crafting Table`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Mangrove Jelly Cake
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280825338540052/mangrove_cake.png) Mangrove Jelly Cake
 Applies `Absorption III (0:40)`. Made from `3 Wheat, 2 Mangrove Fruit, Pie Crust, Honey Bottle, Milk Bottle, Sugar` at `Crafting Table`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Mangrove Jelly Cake Slice
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280835086106704/mangrove_cake_slice.png) Mangrove Jelly Cake Slice
 Applies `Absorption III (0:10)`. 4 items are made from `Mangrove Jelly Cake` at `Cutting Board`. Can be combined back into full cake at `Crafting Table`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Mangrove Juice
+### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280853557809243/mangrove_juice.png) Mangrove Juice
 Restores health by applying `Regeneration III (0:10)` and stops burning. This effect is applied only if player is being under damaging debuffs: `Wither, Poison or Burning`. Made from `2 Mangrove Fruit, Sugar` at `Cooking Pot`.
 ### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Exotic Sashimi
 Applies random buffs (`Speed, Haste, Strength, Resistance, Absorption, Luck`) or debuffs (`Slowness, Mining Fatigue, Weakness, Nausea, Wither, Poison, Unluck`) for 0:30 seconds. Many effects can be applied at once, each effect has 10% chance. Made from 3 Rocket Killifish, Salt at `Cooking Pot`, served on `Wooden Bowl`.
