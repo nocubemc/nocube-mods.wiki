@@ -1,0 +1,3 @@
+[Quark](https://www.curseforge.com/minecraft/mc-mods/quark) - ropes are now interchangeable in recipes
+[Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) - ropes are now interchangeable in recipes
+[Aquaculture](https://www.curseforge.com/minecraft/mc-mods/aquaculture) - Knives from both mods are now interchangeable in all recipes. Minnow can now be also cutted into fillet.
