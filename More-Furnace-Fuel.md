@@ -7,7 +7,7 @@ The list of items that can now be placed in the fuel slot of the furnace.
 * `Paper`, `Banner Pattern`, `Firework` - 0.5 items (100 ticks)
 * `Bread`, `Dried Kelp` - 1.5 items (300 ticks)
 * `Shield` - 1.5 items (300 ticks)
-* `Any Books` (Regular, Enchanted, Written, Book & Quill) - 1.5 items (300 ticks)
+* `Any Book` - 1.5 items (300 ticks)
 * `Magma Cream` - 2 items (400 ticks)
 * `Gunpowder`, `Any Firework Star` - 3 items (600 ticks)
 * `Flint and Steel`, `Map` - 4 items (800 ticks)
