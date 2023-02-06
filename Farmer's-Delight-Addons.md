@@ -16,7 +16,8 @@ Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-
 * `Mangrove Juice`. Restores health by applying `Regeneration III (0:10)` and stops burning. This effect is applied only if player is being under damaging debuffs: `Wither, Poison or Burning`. Made from `2 Mangrove Fruit, Sugar` at `Cooking Pot`.
 * `Exotic Sashimi`. Applies random buffs (`Speed, Haste, Strength, Resistance, Absorption, Luck`) or debuffs (`Slowness, Mining Fatigue, Weakness, Nausea, Wither, Poison, Unluck`) for 0:30 seconds. Many effects can be applied at once, each effect has 10% chance. Made from 3 Rocket Killifish, Salt at `Cooking Pot`, served on `Wooden Bowl`.
 * `Wild Omelette`. Made from Playpus Egg, Marine Iguana Egg, Prairie Chicken Egg, Mangrove Snake Egg. Requires `Cooking Pot`, served on `Wooden Bowl`.
-* `Tropical Salad`. Made from Melon Slice, Apple, Sweet Berries, Mangrove fruit. Requires `Crafting Table`.
+* `Tropical Salad`. Made from Melon Slice, Apple, Sweet Berries, Mangrove Fruit, Wooden Bowl. Requires `Crafting Table`.
+* Mega Breakfast. Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
 
 ### Cutting Board Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
