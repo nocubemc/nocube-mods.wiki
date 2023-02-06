@@ -1,13 +1,13 @@
 [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) is a large cooking and farming mod. I have made different addons, which are small mods that adds new food items, recipes and makes Farmer's Delight content more compatible with other mods.
 Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Unnamed Animal](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) cross-compatability addon. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 ## Items
-![caviar_sandwich](https://user-images.githubusercontent.com/124538120/217109202-beb05d16-b36b-4235-840e-71f835074eca.png)
-![cooked_frog_cuts](https://user-images.githubusercontent.com/124538120/217109205-c1f7eb50-2474-4037-b9e1-77c273d6b0fc.png)
+
+
 ![crispy_fish_dish](https://user-images.githubusercontent.com/124538120/217109206-f71966d6-33ea-4fb8-95bd-6abfd038da54.png)
 ![dragon_salad](https://user-images.githubusercontent.com/124538120/217109207-7c0da06d-c69b-445e-987e-98058b158996.png)
 ![exotic_sashimi](https://user-images.githubusercontent.com/124538120/217109210-f2e3dcca-8992-4e34-8ab9-0cd088d9ac73.png)
-![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png)
-![frog_soup](https://user-images.githubusercontent.com/124538120/217109214-3b022bc2-f1f0-4e55-9e1d-2b58247234fc.png)
+
+
 ![mangrove_cake](https://user-images.githubusercontent.com/124538120/217109216-cd4918f9-3778-4117-acd5-d6d8fff13b00.png)
 ![mangrove_cake_slice](https://user-images.githubusercontent.com/124538120/217109219-54c0a7cb-e699-40b2-a291-115802660370.png)
 ![mangrove_cookie](https://user-images.githubusercontent.com/124538120/217109221-c354357a-d1f7-47ce-87c3-a7f6730d0bdc.png)
@@ -23,11 +23,11 @@ Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-
 
 
 
-###  Frog Cuts 
+### ![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png) Frog Cuts 
 Low food stats. Made by cutting `Frog Legs` at `Cutting Board` with any `Knife`. Can be cooked at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes. 
-###  Cooked Frog Cuts
+### ![cooked_frog_cuts](https://user-images.githubusercontent.com/124538120/217109205-c1f7eb50-2474-4037-b9e1-77c273d6b0fc.png) Cooked Frog Cuts
 Made by cutting `Cooked Frog Legs` at `Cutting Board` with any `Knife` or by cooking `Frog Cuts` at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes.
-###  Frog Soup
+### ![frog_soup](https://user-images.githubusercontent.com/124538120/217109214-3b022bc2-f1f0-4e55-9e1d-2b58247234fc.png) Frog Soup
 Applies `Jump Boost (0:30)` and leaves empty `Bowl` upon eating. Made from any `Frog Legs or Cuts`, `Onion`. Requires `Cooking Pot`, served on `Wooden Bowl`.
 ### ![tomato_frog_soup](https://user-images.githubusercontent.com/124538120/217109232-b7050f8c-a687-4a49-8cfc-ef75d3dc5446.png) Tomato Frog Soup
 Applies `Regeneration (0:10)` and leaves empty `Bowl` upon eating. Made from any `Frog Legs or Cuts, Tomato` at `Cooking Pot`. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
@@ -39,7 +39,7 @@ Applies `Night Vision (1:20)`. Made from `Flashlight Fish, Raw Pasta`, Rice` at 
 Applies `Fire Resistance (0:30)`. Made from `Leafy Seadragon, Cabbage, Cactus` at `Cooking Pot`.
 ### Potato Fries
 Applies `Speed II (0:15)`. Made from `2 Potato, Salt` at `Cooking Pot`.
-### Caviar Sandwich
+### ![caviar_sandwich](https://user-images.githubusercontent.com/124538120/217109202-beb05d16-b36b-4235-840e-71f835074eca.png) Caviar Sandwich
 2 items are made from `Bread, Pacman or Tomato Frog Egg` at `Crafting Table`.
 ### Mangrove Cookie
 8 items are made from `Mangrove Fruit, Wheat, Sugar` at `Crafting Table`.
