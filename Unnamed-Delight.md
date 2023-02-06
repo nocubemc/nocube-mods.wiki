@@ -1,42 +1,61 @@
 [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) is a large cooking and farming mod. I have made different addons, which are small mods that adds new food items, recipes and makes Farmer's Delight content more compatible with other mods.
 Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Unnamed Animal](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) cross-compatability addon. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 ## Items
-![mangrove_cookie](https://user-images.githubusercontent.com/124538120/217101875-416ac36b-a173-4cdb-a951-10fb2f5aed52.png)
+![caviar_sandwich](https://user-images.githubusercontent.com/124538120/217109202-beb05d16-b36b-4235-840e-71f835074eca.png)
+![cooked_frog_cuts](https://user-images.githubusercontent.com/124538120/217109205-c1f7eb50-2474-4037-b9e1-77c273d6b0fc.png)
+![crispy_fish_dish](https://user-images.githubusercontent.com/124538120/217109206-f71966d6-33ea-4fb8-95bd-6abfd038da54.png)
+![dragon_salad](https://user-images.githubusercontent.com/124538120/217109207-7c0da06d-c69b-445e-987e-98058b158996.png)
+![exotic_sashimi](https://user-images.githubusercontent.com/124538120/217109210-f2e3dcca-8992-4e34-8ab9-0cd088d9ac73.png)
+![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png)
+![frog_soup](https://user-images.githubusercontent.com/124538120/217109214-3b022bc2-f1f0-4e55-9e1d-2b58247234fc.png)
+![mangrove_cake](https://user-images.githubusercontent.com/124538120/217109216-cd4918f9-3778-4117-acd5-d6d8fff13b00.png)
+![mangrove_cake_slice](https://user-images.githubusercontent.com/124538120/217109219-54c0a7cb-e699-40b2-a291-115802660370.png)
+![mangrove_cookie](https://user-images.githubusercontent.com/124538120/217109221-c354357a-d1f7-47ce-87c3-a7f6730d0bdc.png)
+![mangrove_juice](https://user-images.githubusercontent.com/124538120/217109223-7ec5be89-0b52-44dc-a74a-7fd6a90b8dff.png)
+
+![midnight_soup](https://user-images.githubusercontent.com/124538120/217109226-d78ca677-3f8a-4770-8230-5a27e38d39da.png)
+![potato_fries](https://user-images.githubusercontent.com/124538120/217109229-e73f17c1-c9f8-492b-9c1b-502efe1b0528.png)
 
 
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Frog Cuts 
+
+
+
+
+
+
+###  Frog Cuts 
 Low food stats. Made by cutting `Frog Legs` at `Cutting Board` with any `Knife`. Can be cooked at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes. 
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280595926884452/cooked_frog_cuts.png) Cooked Frog Cuts
+###  Cooked Frog Cuts
 Made by cutting `Cooked Frog Legs` at `Cutting Board` with any `Knife` or by cooking `Frog Cuts` at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280621986091028/frog_soup.png) Frog Soup
+###  Frog Soup
 Applies `Jump Boost (0:30)` and leaves empty `Bowl` upon eating. Made from any `Frog Legs or Cuts`, `Onion`. Requires `Cooking Pot`, served on `Wooden Bowl`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280638641680394/tomato_frog_soup.png) Tomato Frog Soup
+### ![tomato_frog_soup](https://user-images.githubusercontent.com/124538120/217109232-b7050f8c-a687-4a49-8cfc-ef75d3dc5446.png) Tomato Frog Soup
 Applies `Regeneration (0:10)` and leaves empty `Bowl` upon eating. Made from any `Frog Legs or Cuts, Tomato` at `Cooking Pot`. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280697152221214/crispy_fish_dish.png) Crispy Fish Dish
+### Crispy Fish Dish
 Made from `Elephantnose Fish`, `Pumpkin Slice, Carrot` at `Cooking Pot`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280720686461038/midnight_soup.png) Midnight Soup
+### Midnight Soup
 Applies `Night Vision (1:20)`. Made from `Flashlight Fish, Raw Pasta`, Rice` at `Cooking Pot`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280741456662548/dragon_salad.png) Dragon Salad
+### Dragon Salad
 Applies `Fire Resistance (0:30)`. Made from `Leafy Seadragon, Cabbage, Cactus` at `Cooking Pot`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280771311718471/potato_fries.png) Potato Fries
+### Potato Fries
 Applies `Speed II (0:15)`. Made from `2 Potato, Salt` at `Cooking Pot`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280787875004546/caviar_sandwich.png) Caviar Sandwich
+### Caviar Sandwich
 2 items are made from `Bread, Pacman or Tomato Frog Egg` at `Crafting Table`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072281885872508958/mangrove_cookie.png) Mangrove Cookie
+### Mangrove Cookie
 8 items are made from `Mangrove Fruit, Wheat, Sugar` at `Crafting Table`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280825338540052/mangrove_cake.png) Mangrove Jelly Cake
+### Mangrove Jelly Cake
 Applies `Absorption III (0:40)`. Made from `3 Wheat, 2 Mangrove Fruit, Pie Crust, Honey Bottle, Milk Bottle, Sugar` at `Crafting Table`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280835086106704/mangrove_cake_slice.png) Mangrove Jelly Cake Slice
+### Mangrove Jelly Cake Slice
 Applies `Absorption III (0:10)`. 4 items are made from `Mangrove Jelly Cake` at `Cutting Board`. Can be combined back into full cake at `Crafting Table`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280853557809243/mangrove_juice.png) Mangrove Juice
+### Mangrove Juice
 Restores health by applying `Regeneration III (0:10)` and stops burning. This effect is applied only if player is being under damaging debuffs: `Wither, Poison or Burning`. Made from `2 Mangrove Fruit, Sugar` at `Cooking Pot`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280871878533191/exotic_sashimi.png) Exotic Sashimi
+### Exotic Sashimi
 Applies random buffs (`Speed, Haste, Strength, Resistance, Absorption, Luck`) or debuffs (`Slowness, Mining Fatigue, Weakness, Nausea, Wither, Poison, Unluck`) for 0:30 seconds. Many effects can be applied at once, each effect has 10% chance. Made from 3 Rocket Killifish, Salt at `Cooking Pot`, served on `Wooden Bowl`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280927973146645/wild_omelette.png) Wild Omelette
+### ![wild_omelette](https://user-images.githubusercontent.com/124538120/217109236-08ddf6ee-7630-4b1d-a038-b22264708985.png) Wild Omelette
 Made from Playpus Egg, Marine Iguana Egg, Prairie Chicken Egg, Mangrove Snake Egg. Requires `Cooking Pot`, served on `Wooden Bowl`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280958188925060/tropical_salad.png) Tropical Salad
+### ![tropical_salad](https://user-images.githubusercontent.com/124538120/217109233-930607cf-e165-46c5-a561-e3d08c8e3cb7.png) Tropical Salad
 Made from Melon Slice, Apple, Sweet Berries, Mangrove Fruit, Wooden Bowl. Requires `Crafting Table`.
-### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072280976228630689/mega_breakfast.png) Mega Breakfast
+### ![mega_breakfast](https://user-images.githubusercontent.com/124538120/217109224-fd3bd00f-327d-4a2c-88e2-17f5592348da.png) Mega Breakfast
 Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
 
 # Cutting Board Recipes
