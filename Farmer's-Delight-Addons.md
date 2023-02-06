@@ -2,8 +2,8 @@
 # Unnamed Delight
 [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Unnamed Animal](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) mod cross-compatability addon.
 ## New Food
-* `Frog Cuts`. Made by cutting `Frog Legs` at cutting board or cooked on `Campfire/Furnace/Smoker`. Useful for `Tomato Frog Soup`, `Frog Soup`.
-* ``
+* `Frog Cuts`. Low food stats. Made by cutting `Frog Legs` at `Cutting Board` or cooked on `Campfire/Furnace/Smoker`. Useful for `Tomato Frog Soup`, `Frog Soup`.
+* `Frog Soup`. Applies `Jump Boost (0:30)`. Made from ``Frog Legs/Cuts`, Onion` at `Cooking Pot`.
 
 ## Cutting Board Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
