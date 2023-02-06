@@ -1,8 +1,8 @@
 # About
-[Villagers Sell Animals](https://www.curseforge.com/minecraft/mc-mods/villagers-sell-animals) is a small mod that will diversify villager trades and makes farm animals renewable.. Compatible with [Just Enough Resources (JER)](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer)
+`Villagers Sell Animals` is a small mod that will diversify villager trades and makes farm animals renewable.
 
 # New Deals
-While trading and leveling up the villagers, a player may notice new deals.
+While trading and leveling up the villagers, a player may notice new deals. These can be viewed with [Just Enough Resources (JER)](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer)
 * `Chick Crate` is sold by `Fletcher` for 14 Emeralds.
 * `Piglet Crate` is sold by `Butcher` for 16 Emeralds.
 * `Calf Crate` is sold by `Farmer` for 24 Emeralds.
