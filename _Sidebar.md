@@ -1,6 +1,6 @@
-**Dinosaur Extinction Series**
+### # **Dinosaur Extinction Series**
 * TBA
-**Medieval Rpg Series**
+### # **Medieval Rpg Series**
 * TBA
 
 # Small Mods
