@@ -17,4 +17,4 @@ A new block type that can be obtained only through trading. Place the crate on t
 * `Kitten` can be one of 11 possible variants. 
 * `Rabbit` can be any variant(excluding Toast or Killer rabbit). It doesn't depend on the biome in which the crate was bought or opened.
 * `Fox` can be red or white. It doesn't depend on the biome in which the crate was bought or opened.
-* `Foal` can be any color. It also has a chance to be a donkey instead of horse.
+* `Foal` can be horse of any possible color or a donkey.
