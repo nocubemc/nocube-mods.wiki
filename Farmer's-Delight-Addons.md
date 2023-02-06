@@ -1,10 +1,11 @@
-[Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) is a large cooking/farming themed mod. I have made different addons, which are small mods that adds new items and makes Farmer's Delight content more compatible with other mods.
+[Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) is a large cooking and farming mod. I have made different addons, which are small mods that adds new food items, recipes and makes Farmer's Delight content more compatible with other mods.
 # Unnamed Delight
 Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Unnamed Animal](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) mod cross-compatability. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 ## New Food
 * `Frog Cuts`. Low food stats. Made by cutting `Frog Legs` at `Cutting Board` or cooked on `Campfire/Furnace/Smoker`. Useful for `Tomato Frog Soup`, `Frog Soup`.
 * `Frog Soup`. Applies `Jump Boost (0:30)`. Made from any `Frog Legs or Cuts`, `Onion` at `Cooking Pot`.
 * `Tomato Frog Soup`. Applies `Regeneration (0:10)`. Made from any `Frog Legs or Cuts`, `Tomato` at `Cooking Pot`. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
+* Crispy Fish Dish. Made from 
 
 ## Cutting Board Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
