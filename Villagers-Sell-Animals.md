@@ -1,4 +1,3 @@
-# About
 `Villagers Sell Animals` is a small mod that will diversify villager trades and makes farm animals renewable.
 
 # New Deals
