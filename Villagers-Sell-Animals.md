@@ -2,6 +2,7 @@
 
 # New Deals
 While trading and leveling the `Villagers` up to `Apprentice` level, a player may notice new deals. They are can be viewed in-game with [Just Enough Resources](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer) mod installed.
+Prices may vary depending on whether the player is attacking villagers or having Hero of the Village effect.
 * `Chick Crate` can be sold by `Fletcher` for 14 Emeralds.
 * `Piglet Crate` can be sold by `Butcher` for 16 Emeralds.
 * `Calf Crate` can be sold by `Farmer` for 24 Emeralds.
@@ -12,7 +13,6 @@ While trading and leveling the `Villagers` up to `Apprentice` level, a player ma
 * `Kitten Crate` can be sold by `Cleric` for 28 Emeralds.
 * `Goatlet Crate` can be sold by `Mason` for 22 Emeralds.
 * `Rabbit Cub Crate` can be sold by `Librarian` for 20 Emeralds.
-Prices may vary depending on whether the player is attacking villagers or having Hero of the Village effect.
 # Animal Crates
 A new block type that can be obtained only through trading. Place the crate on the ground, so it will automatically open and vanish, releasing the animal is contains. It is recommended to open them in safe areas surrounded by fences or walls, so the animals won't escape or die. Crate always contains a baby version of the mob with random variant, which means that:
 * `Kitten` can be one of 11 possible variants. 
