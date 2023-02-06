@@ -3,7 +3,7 @@
 ### **Medieval Rpg Series**
 * ???
 
-### Small Mods
+### Misc Mods
 * Zombie Mobs
 * Chinchillas
 * [Villagers Sell Animals](https://github.com/nocubemc/nocube-mods/wiki/Villagers-Sell-Animals)
@@ -13,7 +13,7 @@
 * Better Fletching Table
 * Better Frogs
 
-### Addons for Mods
+### Addons for Other Mods
 * Scape and Run: Parasites
-* Create
 * Farmer's Delight
+* Create
