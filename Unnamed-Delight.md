@@ -6,9 +6,9 @@ Low food stats. Made by cutting `Frog Legs` at `Cutting Board` with any `Knife`.
 ### - Cooked Frog Cuts
 Made by cutting `Cooked Frog Legs` at `Cutting Board` with any `Knife` or by cooking `Frog Cuts` at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes.
 ### - Frog Soup
-Applies `Jump Boost (0:30)` upon eating. Made from any `Frog Legs or Cuts, Onion` at `Cooking Pot`.
+Applies `Jump Boost (0:30)` and leaves empty `Bowl` upon eating. Made from any `Frog Legs or Cuts, Onion` at `Cooking Pot`.
 ### - Tomato Frog Soup
-Applies `Regeneration (0:10)`. Made from any `Frog Legs or Cuts, Tomato` at `Cooking Pot`. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
+Applies `Regeneration (0:10)` and leaves empty `Bowl` upon eating. Made from any `Frog Legs or Cuts, Tomato` at `Cooking Pot`. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
 ### - Crispy Fish Dish
 Made from `Elephantnose Fish`, `Pumpkin Slice, Carrot` at `Cooking Pot`.
 ### - Midnight Soup
