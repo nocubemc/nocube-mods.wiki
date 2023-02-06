@@ -1,3 +1,4 @@
+# About
 [Villagers Sell Animals](https://www.curseforge.com/minecraft/mc-mods/villagers-sell-animals) is a small mod that will diversify villager trades and makes farm animals renewable.. Compatible with [Just Enough Resources (JER)](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer)
 
 # New Deals
@@ -13,4 +14,4 @@ While trading and leveling up the villagers, a player may notice new deals.
 * `Goatlet Crate` is sold by `Mason` for 22 Emeralds.
 * `Rabbit Cub Crate` is sold by `Librarian` for 20 Emeralds.
 # Animal Crates
-A new item type bought from villagers. Place the crate on the ground, like a normal block, to release the animal it contains. All of the animals you buy are baby animals, so you will need to wait a while for them to grow, or feed them yourself. Crate can contain any variant of the mob, so how the kitten or rabbit will look depends on random! Also bought fox can be red or white, and the foal crate can contain both horse or donkey baby.
+A new placeable item type that can be obtained only through trading. Place the crate on the ground, like a normal block, to release the animal it contains. All of the animals you buy are baby animals, so you will need to wait a while for them to grow, or feed them yourself. Crate can contain any variant of the mob, so how the kitten or rabbit will look depends on random! Also bought fox can be red or white, and the foal crate can contain both horse or donkey baby.
