@@ -1,6 +1,8 @@
 [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) is a large cooking and farming mod. I have made different addons, which are small mods that adds new food items, recipes and makes Farmer's Delight content more compatible with other mods.
 Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Unnamed Animal](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) cross-compatability addon. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 ## Items
+![mangrove_cookie](https://user-images.githubusercontent.com/124538120/217101875-416ac36b-a173-4cdb-a951-10fb2f5aed52.png)
+
 
 ### ![](https://cdn.discordapp.com/attachments/1072278991412666510/1072279731883491349/frog_cuts.png) Frog Cuts 
 Low food stats. Made by cutting `Frog Legs` at `Cutting Board` with any `Knife`. Can be cooked at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes. 
