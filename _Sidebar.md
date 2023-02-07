@@ -11,7 +11,7 @@
 * [More Furnace Fuel](https://github.com/nocubemc/nocube-mods/wiki/More-Furnace-Fuel)
 * [Better Grindstone](https://github.com/nocubemc/nocube-mods/wiki/Better-Grindstone)
 * [Better Blast Furnace](https://github.com/nocubemc/nocube-mods/wiki/Better-Blast-Furnace)
-* Better Fletching Table
+* [Better Fletching Table](https://github.com/nocubemc/nocube-mods/wiki/Better-Fletching-Table)
 * Better Frogs
 
 ### Farmer's Delight (Addons)
