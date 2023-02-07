@@ -15,10 +15,11 @@ The only new item that is currently being added in mod. Can be obtained only fro
 ### ![fan_recipes](https://user-images.githubusercontent.com/124538120/217124218-5dea0f59-0f7d-431d-b65f-6377d9a98c70.png) Fan Recipes
 * `Crushed Silver Ore` can be processed into `Silver Ingot` through `Bulk Blasting (Fan + Lava)`. It can be also done at `Furnace/Smelter`.
 * `Crushed Silver Ore` can be processed into `9 Silver Nuggets, Glowstone Dust(25%)` through `Bulk Washing (Fan + Water)`.
-### [Elementary Ores](https://www.curseforge.com/minecraft/mc-mods/elementary-ores)
+## [Elementary Ores](https://www.curseforge.com/minecraft/mc-mods/elementary-ores)
 * `Nether Ores` crushing recipes
 * `End Ores` crushing recipes
-### [Infernal Expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion)
-* `Basalt Iron Ore` crushing recipe
-* `Dimstone` crushing recipe
-* `Dullstone` crushing recipe
+## [Infernal Expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion)
+### ![crushing_recipes](https://user-images.githubusercontent.com/124538120/217124111-12176143-7b33-41a4-a1c9-3be51e2d50f2.png) Crushing Recipes 
+* `Basalt Iron Ore` can be crushed `18 Iron Nuggets, Nugget of Experience(75%), Basalt(12%)`.
+* `Dimstone` can be crushed `2 Dullrocks, Glowstone Dust, Glowstone Dust(50%)`.
+* `Dullstone` can be crushed `3 Dullrocks, Dullrocks(50%)`.
