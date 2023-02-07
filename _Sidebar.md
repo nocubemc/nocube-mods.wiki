@@ -15,6 +15,7 @@
 * [Better Smoker](https://github.com/nocubemc/nocube-mods/wiki/Better-Smoker)
 * [Better Frogs](https://github.com/nocubemc/nocube-mods/wiki/Better-Frogs)
 
+
 ### Farmer's Delight (Addons)
 * [Unnamed Delight](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight)
 * Gobber Delight
@@ -22,5 +23,6 @@
 * [Farmer's Compats](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats)
 ### Scape and Run: Parasites (Addons)
 ### Create (Addons)
-* [Create Compact Exp](https://github.com/nocubemc/nocube-mods/wiki/Create-Compact-Exp)
-* [Create Compats](https://github.com/nocubemc/nocube-mods/wiki/Create-Compats)
+* ![icon_block_of_exp](https://user-images.githubusercontent.com/124538120/217131680-d2436772-8c60-490f-a86d-5f86df4dd9f3.png) [Create Compact Exp](https://github.com/nocubemc/nocube-mods/wiki/Create-Compact-Exp)
+* ![icon_crushed_silver](https://user-images.githubusercontent.com/124538120/217131733-f3de6ef6-d0d9-41ad-8510-46ee6b532ff1.png) [Create Compats](https://github.com/nocubemc/nocube-mods/wiki/Create-Compats)
+
