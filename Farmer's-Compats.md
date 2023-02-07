@@ -4,7 +4,7 @@
 ## [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) Compatability
 * `Ropes` are now interchangeable in recipes
 ## [Aquaculture](https://www.curseforge.com/minecraft/mc-mods/aquaculture) Compatability
-* `Minnow` can now be cutted into Fillet.
 * `Fillet Knives` can now be used in Cutting Board recipes.
 * `Knives` from Farmer's Delight can be used in Aquaculture fish fillet recipes.
-
+* `Minnow` can now be cutted into Fillet.
+* Vanilla fish that has been sliced on the workbench produces Aquaculture fillets. Cod and salmon that has been sliced on cutting board still produces Farmer's Delight fillets.
