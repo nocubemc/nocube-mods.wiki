@@ -16,8 +16,24 @@ The only new item that is currently being added in mod. Can be obtained only fro
 * `Crushed Silver Ore` can be processed into `Silver Ingot` through `Bulk Blasting (Fan + Lava)`. It can be also done at `Furnace/Smelter`.
 * `Crushed Silver Ore` can be processed into `9 Silver Nuggets, Glowstone Dust(25%)` through `Bulk Washing (Fan + Water)`.
 ## [Elementary Ores](https://www.curseforge.com/minecraft/mc-mods/elementary-ores)
-* `Nether Ores` crushing recipes
-* `End Ores` crushing recipes
+### ![crushing_recipes](https://user-images.githubusercontent.com/124538120/217124111-12176143-7b33-41a4-a1c9-3be51e2d50f2.png) Crushing Recipes 
+* `Nether Coal Ore`
+* `Nether Copper Ore`
+* `Nether Iron Ore`
+* `Nether Emerald Ore`
+* `Nether Lapis Ore`
+* `Nether Diamond Ore`
+* `Nether Redstone Ore`
+* `Nether Ghast Ore`
+* `End Coal Ore`
+* `End Copper Ore`
+* `End Iron Ore`
+* `End Emerald Ore`
+* `End Redstone Ore`
+* `End Lapis Ore`
+* `End Diamond Ore`
+* `Ender Ore`
+
 ## [Infernal Expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion)
 ### ![crushing_recipes](https://user-images.githubusercontent.com/124538120/217124111-12176143-7b33-41a4-a1c9-3be51e2d50f2.png) Crushing Recipes 
 * `Basalt Iron Ore` can be crushed `18 Iron Nuggets, Nugget of Experience(75%), Basalt(12%)`.
