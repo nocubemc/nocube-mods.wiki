@@ -1,4 +1,4 @@
 [Create Compact Exp](https://www.curseforge.com/minecraft/mc-mods/create-compats) is a mod that allows you to compactly store experience nuggets from [Create](https://www.curseforge.com/minecraft/mc-mods/create-compact-exp). This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
 ## Features
-### ![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png) Experience Block
-Low food stats. Made by cutting `Frog Legs` at `Cutting Board` with any `Knife`. Can be cooked at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes. 
+### ![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png) Block of Experience
+Weak glowing block with animated texture. Does not require any tool to be mined and dropped. Crafted from `9 Nuggets of Experience` from Create. Nuggets can be automatically packed into a full block at `Mechanical Crafter` or `Mechanical Press and Basin`
