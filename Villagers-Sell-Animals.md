@@ -1,5 +1,5 @@
 # About
-`Villagers Sell Animals` is a small mod that will diversify villager trades and makes farm animals renewable.
+[Villagers Sell Animals](https://www.curseforge.com/minecraft/mc-mods/villagers-sell-animals) is a small mod that will diversify villager trades and makes farm animals renewable.
 
 # Features
 ### ![emerald](https://user-images.githubusercontent.com/124538120/217128639-29e22fa5-6066-4d7e-b95c-189a122b54e9.png) New Deals
