@@ -1,5 +1,5 @@
 ## About
-[Create Compats](https://www.curseforge.com/minecraft/mc-mods/create-compats) is a mod that allows you to compactly store experience nuggets from [Create](https://www.curseforge.com/minecraft/mc-mods/create-compact-exp). This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
+[Create Compats](https://www.curseforge.com/minecraft/mc-mods/create-compats) is a mod that adds more [Create](https://www.curseforge.com/minecraft/mc-mods/create) compatability recipes with other mods, mainly ores and resources. This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
 ## [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere) Compatability
 ### ![crushed_silver_ore](https://user-images.githubusercontent.com/124538120/217120871-4ccce607-64c5-4444-95fd-6836fbc14613.png) Crushed Silver Ore 
 The only new item that is currently being added in mod. Can be obtained only from crushing any Galosphere silver ore, and can be refined into ingot or nuggets.
