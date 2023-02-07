@@ -3,7 +3,7 @@
 ## [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere) Compatability
 ### ![crushed_silver_ore](https://user-images.githubusercontent.com/124538120/217120871-4ccce607-64c5-4444-95fd-6836fbc14613.png) Crushed Silver Ore 
 The only new item that is currently being added in mod. Can be obtained only from crushing any Galosphere silver ore, and can be refined into ingot or nuggets.
-### Crushing Recipes 
+### - Recipes 
 * `Raw Silver` can be processed into `Crushed Silver Ore, Nugget of Experience(75%)`. Requires `Crushing Wheels`
 * `Silver Ore` can be processed into `Crushed Silver Ore, Crushed Silver Ore(75%), Nugget of Experience(75%), Cobblestone(12%)`. Requires `Crushing Wheels`.
 * `Deepslate Silver Ore` can be processed into `2 Crushed Silver Ore, Crushed Silver Ore(25%), Nugget of Experience(75%), Cobbled Deepslate(12%)`. Requires `Crushing Wheels`.
