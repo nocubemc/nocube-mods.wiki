@@ -17,13 +17,15 @@
 
 
 ### Farmer's Delight (Addons)
-* [Unnamed Delight](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight)
+* ![icon_mega_breakfast](https://user-images.githubusercontent.com/124538120/217132146-5e76c54d-4dc4-407d-9b1b-37966a70ed6e.png) [Unnamed Delight](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight)
+* ![icon_iron_hoe](https://user-images.githubusercontent.com/124538120/217132059-04d98f7c-4607-4b06-a438-e37ea06fb019.png) [Farmer's Compats](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats)
 * Gobber Delight
 * Galosphere Delight
-* [Farmer's Compats](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats)
+* Frozen Delight
+* Dracovita Delight
+* Prehistoric Delight
 ### Scape and Run: Parasites (Addons)
 ### Create (Addons)
 * ![icon_block_of_exp](https://user-images.githubusercontent.com/124538120/217131680-d2436772-8c60-490f-a86d-5f86df4dd9f3.png) [Create Compact Exp](https://github.com/nocubemc/nocube-mods/wiki/Create-Compact-Exp)
 * ![icon_crushed_silver](https://user-images.githubusercontent.com/124538120/217131845-f5ad3b58-b4b4-4fd9-9623-766689b41e01.png) [Create Compats](https://github.com/nocubemc/nocube-mods/wiki/Create-Compats)
-
 
