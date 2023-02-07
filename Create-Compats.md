@@ -1,6 +1,8 @@
 ## About
 [Create Compats](https://www.curseforge.com/minecraft/mc-mods/create-compats) is a mod that allows you to compactly store experience nuggets from [Create](https://www.curseforge.com/minecraft/mc-mods/create-compact-exp). This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
 ## Features
+### Items
+* The only item currently in the mod is Crushed Silver
 ### [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere) Compatability
 * `Lumiere`
 * `Allurite` into shards. 
