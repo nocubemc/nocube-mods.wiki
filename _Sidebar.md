@@ -12,6 +12,7 @@
 * [Better Grindstone](https://github.com/nocubemc/nocube-mods/wiki/Better-Grindstone)
 * [Better Blast Furnace](https://github.com/nocubemc/nocube-mods/wiki/Better-Blast-Furnace)
 * [Better Fletching Table](https://github.com/nocubemc/nocube-mods/wiki/Better-Fletching-Table)
+* [Better Smoker](https://github.com/nocubemc/nocube-mods/wiki/Better-Smoker)
 * Better Frogs
 
 ### Farmer's Delight (Addons)
