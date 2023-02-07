@@ -4,21 +4,17 @@
 ### ![crushed_silver_ore](https://user-images.githubusercontent.com/124538120/217120871-4ccce607-64c5-4444-95fd-6836fbc14613.png) Crushed Silver Ore 
 The only new item that is currently being added in mod. Can be obtained only from crushing any Galosphere silver ore, and can be refined into ingot or nuggets.
 ### ![crushing_recipes](https://user-images.githubusercontent.com/124538120/217124111-12176143-7b33-41a4-a1c9-3be51e2d50f2.png) Crushing Recipes 
-* `Raw Silver` can be processed into `Crushed Silver Ore, Nugget of Experience(75%)`. Requires `Crushing Wheels`
-* `Silver Ore` can be processed into `Crushed Silver Ore, Crushed Silver Ore(75%), Nugget of Experience(75%), Cobblestone(12%)`. Requires `Crushing Wheels`.
-* `Deepslate Silver Ore` can be processed into `2 Crushed Silver Ore, Crushed Silver Ore(25%), Nugget of Experience(75%), Cobbled Deepslate(12%)`. Requires `Crushing Wheels`.
-* `Raw Silver Block` can be processed into `9 Crushed Silver Ore, 9 Nugget of Experience(75%)'. Requires `Crushing Wheels`.
+* `Raw Silver` can be crushed into `Crushed Silver Ore, Nugget of Experience(75%)`.
+* `Silver Ore` can be crushed into `Crushed Silver Ore, Crushed Silver Ore(75%), Nugget of Experience(75%), Cobblestone(12%)`.
+* `Deepslate Silver Ore` can be crushed into `2 Crushed Silver Ore, Crushed Silver Ore(25%), Nugget of Experience(75%), Cobbled Deepslate(12%)`.
+* `Raw Silver Block` can be crushed into `9 Crushed Silver Ore, 9 Nugget of Experience(75%)'.
+* `Allurite Cluster' can be crushed `7 Allurite Shard, Allurite Shard(50%)`.
+* `Block of Allurite' can be crushed `3 Allurite Shard, Allurite Shard(50%)`.
+* `Lumiere Cluster' can be crushed `7 Lumiere Shard, Lumiere Shard(50%)`.
+* `Block of Lumiere' can be crushed `3 Lumiere Shard, Lumiere Shard(50%)`.
 ### ![fan_recipes](https://user-images.githubusercontent.com/124538120/217124218-5dea0f59-0f7d-431d-b65f-6377d9a98c70.png) Fan Recipes
-
-
-* `Crushed Silver Ore` can be processed into `Silver Ingot` with `Furnace, Smelter` or through `Bulk Blasting (Fan + Lava)`.
+* `Crushed Silver Ore` can be processed into `Silver Ingot` through `Bulk Blasting (Fan + Lava)`. It can be also done at `Furnace/Smelter`.
 * `Crushed Silver Ore` can be processed into `9 Silver Nuggets, Glowstone Dust(25%)` through `Bulk Washing (Fan + Water)`.
-### - Fan Recipes
-
-### 
-* `Lumiere`
-* `Allurite` into shards. 
-* `Silver Ore` processing like other ores, including crushing, washing or smelting.
 ### [Elementary Ores](https://www.curseforge.com/minecraft/mc-mods/elementary-ores)
 * `Nether Ores` crushing recipes
 * `End Ores` crushing recipes
