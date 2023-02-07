@@ -24,15 +24,15 @@ The only new item that is currently being added in mod. Can be obtained only fro
 * `Nether Lapis Ore` can be crushed into `12-14 Lapis Lazuli, Nugget of Experience(75%), Netherrack(12%)`.
 * `Nether Diamond Ore` can be crushed into `2-4 Diamond, Nugget of Experience(75%), Netherrack(12%)`.
 * `Nether Redstone Ore` can be crushed into `7-9 Redstone, Nugget of Experience(75%), Netherrack(12%)`.
-* `Nether Ghast Ore`
-* `End Coal Ore`
-* `End Copper Ore`
-* `End Iron Ore`
-* `End Emerald Ore`
-* `End Redstone Ore`
-* `End Lapis Ore`
-* `End Diamond Ore`
-* `Ender Ore`
+* `Nether Ghast Ore` can be crushed into `4-5 Ghast Tear, Nugget of Experience(75%), Netherrack(12%)`.
+* `End Coal Ore` can be crushed into `1-3 Coal, Nugget of Experience(75%), End Stone(12%)`.
+* `End Copper Ore` can be crushed into `7-9 Crushed Copper Ore, Nugget of Experience(75%), End Stone(12%)`.
+* `End Iron Ore` can be crushed into `2-4 Crushed Iron Ore, Nugget of Experience(75%), End Stone(12%)`.
+* `End Emerald Ore` can be crushed into `2-4 Emerald, Nugget of Experience(75%), End Stone(12%)`.
+* `End Redstone Ore` can be crushed into `7-9 Redstone, Nugget of Experience(75%), End Stone(12%)`.
+* `End Lapis Ore` can be crushed into `12-14 Lapis Lazuli, Nugget of Experience(75%), End Stone(12%)`.
+* `End Diamond Ore` can be crushed into `2-4 Diamond, Nugget of Experience(75%), End Stone(12%)`.
+* `Ender Ore` can be crushed into `4-5 Ender Pearl, Nugget of Experience(75%), End Stone(12%)`.
 
 ## [Infernal Expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion) Compatability
 ### ![crushing_recipes](https://user-images.githubusercontent.com/124538120/217124111-12176143-7b33-41a4-a1c9-3be51e2d50f2.png) Crushing Recipes 
