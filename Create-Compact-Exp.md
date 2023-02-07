@@ -1,3 +1,4 @@
+## About
 [Create Compact Exp](https://www.curseforge.com/minecraft/mc-mods/create-compats) is a mod that allows you to compactly store experience nuggets from [Create](https://www.curseforge.com/minecraft/mc-mods/create-compact-exp). This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
 ## Features
 ### ![block_of_experience](https://user-images.githubusercontent.com/124538120/217116921-5b0f239e-4451-42f7-b77d-9861ab778271.png) Block of Experience
