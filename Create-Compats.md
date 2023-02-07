@@ -2,7 +2,7 @@
 [Create Compats](https://www.curseforge.com/minecraft/mc-mods/create-compats) is a mod that allows you to compactly store experience nuggets from [Create](https://www.curseforge.com/minecraft/mc-mods/create-compact-exp). This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
 ## Items
 ### ![crushed_silver_ore](https://user-images.githubusercontent.com/124538120/217120871-4ccce607-64c5-4444-95fd-6836fbc14613.png) Crushed Silver Ore 
-The only new item that is currently being added in mod. Obtained by crushing `Raw Silver, Silver Ore, Deepslate Silver Ore or Raw Silver Block` from Galosphere with Create `Crushing Wheels`.
+The only new item that is currently being added in mod. Obtained by crushing `Raw Silver, Silver Ore, Deepslate Silver Ore or Raw Silver Block` from Galosphere with `Crushing Wheels` from Create. This item can be processed with `Furnace/Smelter` into `Silver Ingot`. `Bulk Processing` (Fan + Lava) can be used to smelt `Crushed Silver Ore` into an ingot too. `Bulk Washing` (Fan + Water) can be used to wash this item into `9 Silver Nuggets` and `Glowstone Dust (25% chance)`
 ## Mod Compatability
 ### [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere)
 * `Lumiere`
