@@ -5,6 +5,7 @@
 The only new item that is currently being added in mod. Can be obtained only from crushing any Galosphere silver ore, and can be refined into ingot or nuggets.
 ### ![crushing_recipes](https://user-images.githubusercontent.com/124538120/217124111-12176143-7b33-41a4-a1c9-3be51e2d50f2.png) Crushing Recipes 
 
+### ![fan_recipes](https://user-images.githubusercontent.com/124538120/217124218-5dea0f59-0f7d-431d-b65f-6377d9a98c70.png) Fan Recipes
 
 * `Raw Silver` can be processed into `Crushed Silver Ore, Nugget of Experience(75%)`. Requires `Crushing Wheels`
 * `Silver Ore` can be processed into `Crushed Silver Ore, Crushed Silver Ore(75%), Nugget of Experience(75%), Cobblestone(12%)`. Requires `Crushing Wheels`.
