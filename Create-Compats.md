@@ -1,6 +1,6 @@
 ## About
 [Create Compats](https://www.curseforge.com/minecraft/mc-mods/create-compats) is a mod that adds more [Create](https://www.curseforge.com/minecraft/mc-mods/create) compatability recipes with other mods, mainly ores and resources. This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
-## [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere) Compatability
+## [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere)
 ### ![crushed_silver_ore](https://user-images.githubusercontent.com/124538120/217120871-4ccce607-64c5-4444-95fd-6836fbc14613.png) Crushed Silver Ore 
 The only new item that is currently being added in mod. Can be obtained only from crushing any Galosphere silver ore, and can be refined into ingot or nuggets.
 ### ![crushing_recipes](https://user-images.githubusercontent.com/124538120/217124111-12176143-7b33-41a4-a1c9-3be51e2d50f2.png) Crushing Recipes 
@@ -15,7 +15,7 @@ The only new item that is currently being added in mod. Can be obtained only fro
 ### ![fan_recipes](https://user-images.githubusercontent.com/124538120/217124218-5dea0f59-0f7d-431d-b65f-6377d9a98c70.png) Fan Recipes
 * `Crushed Silver Ore` can be processed into `Silver Ingot` through `Bulk Blasting (Fan + Lava)`. It can be also done at `Furnace/Smelter`.
 * `Crushed Silver Ore` can be processed into `9 Silver Nuggets, Glowstone Dust(25%)` through `Bulk Washing (Fan + Water)`.
-## [Elementary Ores](https://www.curseforge.com/minecraft/mc-mods/elementary-ores) Compatability
+## [Elementary Ores](https://www.curseforge.com/minecraft/mc-mods/elementary-ores)
 ### ![crushing_recipes](https://user-images.githubusercontent.com/124538120/217124111-12176143-7b33-41a4-a1c9-3be51e2d50f2.png) Crushing Recipes 
 * `Nether Coal Ore` can be crushed into `1-3 Coal, Nugget of Experience(75%), Netherrack(12%)`.
 * `Nether Copper Ore` can be crushed into `7-9 Crushed Copper Ore, Nugget of Experience(75%), Netherrack(12%)`.
@@ -34,7 +34,7 @@ The only new item that is currently being added in mod. Can be obtained only fro
 * `End Diamond Ore` can be crushed into `2-4 Diamond, Nugget of Experience(75%), End Stone(12%)`.
 * `Ender Ore` can be crushed into `4-5 Ender Pearl, Nugget of Experience(75%), End Stone(12%)`.
 
-## [Infernal Expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion) Compatability
+## [Infernal Expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion)
 ### ![crushing_recipes](https://user-images.githubusercontent.com/124538120/217124111-12176143-7b33-41a4-a1c9-3be51e2d50f2.png) Crushing Recipes 
 * `Basalt Iron Ore` can be crushed into `18 Iron Nuggets, Nugget of Experience(75%), Basalt(12%)`.
 * `Dimstone` can be crushed into `2 Dullrocks, Glowstone Dust, Glowstone Dust(50%)`.
