@@ -8,10 +8,10 @@ The only new item that is currently being added in mod. Can be obtained only fro
 * `Silver Ore` can be crushed into `Crushed Silver Ore, Crushed Silver Ore(75%), Nugget of Experience(75%), Cobblestone(12%)`.
 * `Deepslate Silver Ore` can be crushed into `2 Crushed Silver Ore, Crushed Silver Ore(25%), Nugget of Experience(75%), Cobbled Deepslate(12%)`.
 * `Raw Silver Block` can be crushed into `9 Crushed Silver Ore, 9 Nugget of Experience(75%)'.
-* `Allurite Cluster' can be crushed `7 Allurite Shard, Allurite Shard(50%)`.
-* `Block of Allurite' can be crushed `3 Allurite Shard, Allurite Shard(50%)`.
-* `Lumiere Cluster' can be crushed `7 Lumiere Shard, Lumiere Shard(50%)`.
-* `Block of Lumiere' can be crushed `3 Lumiere Shard, Lumiere Shard(50%)`.
+* `Allurite Cluster` can be crushed `7 Allurite Shard, Allurite Shard(50%)`.
+* `Block of Allurite` can be crushed `3 Allurite Shard, Allurite Shard(50%)`.
+* `Lumiere Cluster` can be crushed `7 Lumiere Shard, Lumiere Shard(50%)`.
+* `Block of Lumiere` can be crushed `3 Lumiere Shard, Lumiere Shard(50%)`.
 ### ![fan_recipes](https://user-images.githubusercontent.com/124538120/217124218-5dea0f59-0f7d-431d-b65f-6377d9a98c70.png) Fan Recipes
 * `Crushed Silver Ore` can be processed into `Silver Ingot` through `Bulk Blasting (Fan + Lava)`. It can be also done at `Furnace/Smelter`.
 * `Crushed Silver Ore` can be processed into `9 Silver Nuggets, Glowstone Dust(25%)` through `Bulk Washing (Fan + Water)`.
