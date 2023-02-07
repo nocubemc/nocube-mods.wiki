@@ -13,7 +13,7 @@
 * [Better Blast Furnace](https://github.com/nocubemc/nocube-mods/wiki/Better-Blast-Furnace)
 * [Better Fletching Table](https://github.com/nocubemc/nocube-mods/wiki/Better-Fletching-Table)
 * [Better Smoker](https://github.com/nocubemc/nocube-mods/wiki/Better-Smoker)
-* Better Frogs
+* [Better Frogs](https://github.com/nocubemc/nocube-mods/wiki/Better-Frogs)
 
 ### Farmer's Delight (Addons)
 * [Unnamed Delight](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight)
