@@ -21,5 +21,5 @@
 * [Farmer's Compats](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats)
 ### Scape and Run: Parasites (Addons)
 ### Create (Addons)
-* [Create Compact Exp]()
+* [Create Compact Exp](https://github.com/nocubemc/nocube-mods/wiki/Create-Compact-Exp)
 * [Create Compats](https://github.com/nocubemc/nocube-mods/wiki/Create-Compats)
