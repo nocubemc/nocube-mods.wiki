@@ -6,10 +6,12 @@ A new knife type with `4 Attack Damage` and `2 Attack Speed`. On each attack has
 Made by cutting `Chocolate Truffle Cake` on a cutting board with `Any Knife`. Four slices can be combined back into full cake at `Crafting Table`.
 ### ![truffle_slice](https://user-images.githubusercontent.com/124538120/217683564-7014c8b9-c212-42ed-b19c-ea10ee9a0d0b.png) Truffle Slice
 Made by cutting `Truffle` on a cutting board with `Any Knife`. Can be used as a replacement of `Truffle` in `Cooking Pot` recipes.
+### ![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png) Frozen Truffle Slice
+Made by cutting `Frozen Truffle` on a cutting board with `Any Knife`. Can be used as a replacement of `Frozen Truffle` in `Cooking Pot` recipes.
 
 
 ![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png)
-![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png)
+
 
 ![pine_nuts](https://user-images.githubusercontent.com/124538120/217683557-d764a98a-e015-4ed9-a251-5b6553fb198a.png)
 ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png)
