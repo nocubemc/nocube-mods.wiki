@@ -7,7 +7,7 @@ Made by cutting `Chocolate Truffle Cake` on a cutting board with `Any Knife`. Fo
 ### ![truffle_slice](https://user-images.githubusercontent.com/124538120/217683564-7014c8b9-c212-42ed-b19c-ea10ee9a0d0b.png) Truffle Slice
 2 Slices are made by cutting a `Truffle` on a cutting board with `Any Knife`. Can be used as a replacement of `Truffle` in `Cooking Pot` recipes.
 ### ![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png) Frozen Truffle Slice
-2 Slices are made by cutting a `Frozen Truffle` on a cutting board with `Any Knife`. Cutting additionally produces one `Snowball`. Slice can be used as a replacement of `Frozen Truffle` in `Cooking Pot` recipes or smelted in `Smoker` into a `Truffle Slice`.
+Cannot be eaten. 2 Slices are made by cutting a `Frozen Truffle` on a cutting board with `Any Knife`. Cutting additionally produces one `Snowball`. Slice can be used as a replacement of `Frozen Truffle` in `Cooking Pot` recipes or smelted in `Smoker` into a `Truffle Slice`.
 
 
 ![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png)
