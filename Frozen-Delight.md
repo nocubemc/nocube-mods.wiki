@@ -28,3 +28,4 @@ Applies `Regeneration (0:08)` upon consumption. Made at `Crafting Table` from `B
 * `Chiloo Feather` can be turned into `1 Feather, 1 String(33%)`. Requires `Cutting Board` any `Shears`.
 * `Chiloo Feather Block` can be turned into `4 Chiloo Feather`. Requires `Cutting Board` any `Shears`.
 * `Chiloo Feather Covering` can be turned into `1 Chiloo Feather`. Requires `Cutting Board` any `Shears`.
+* `Pinecone` can be turned into `2 Pine Nuts, Spruce Saplin(10%), Tree Bark(25%)` Requires `Cutting Board` any `Shears`.
