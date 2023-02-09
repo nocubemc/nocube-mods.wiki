@@ -8,16 +8,12 @@ Made by cutting `Chocolate Truffle Cake` on a cutting board with `Any Knife`. Fo
 2 Slices are made by cutting a `Truffle` on a cutting board with `Any Knife`. Can be used as a replacement of `Truffle` in `Cooking Pot` recipes.
 ### ![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png) Frozen Truffle Slice
 Cannot be eaten. 2 Slices are made by cutting a `Frozen Truffle` on a cutting board with `Any Knife`. Cutting additionally produces one `Snowball`. Slice can be used as a replacement of `Frozen Truffle` in `Cooking Pot` recipes or smelted in `Smoker` into a `Truffle Slice`.
-
-
-![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png)
-
-
-![pine_nuts](https://user-images.githubusercontent.com/124538120/217683557-d764a98a-e015-4ed9-a251-5b6553fb198a.png)
-![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png)
-![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png)
-![shroomcicle](https://user-images.githubusercontent.com/124538120/217683561-6783b066-00c1-40cc-9ac1-fd4901d15d74.png)
-
-
-![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png)
-![truffle_stew](https://user-images.githubusercontent.com/124538120/217683567-eacae616-1637-40c4-a6a4-74d70e64e12c.png)
+### ![shroomcicle](https://user-images.githubusercontent.com/124538120/217683561-6783b066-00c1-40cc-9ac1-fd4901d15d74.png) Shroomcicle
+Applies `Slow Falling (0:30)` and `Slowness II (0:08)` upon eating. Made at `Crafting Table` from `Stick and Frozen Truffle`.
+### ![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png) 'Breath of the Winter' Cocktail
+A drink that restores hunger, can be drinked by player even at full hunger. Applies `Slow Falling (0:30)` and `Slowness II (0:08)` upon eating. Made at `Crafting Table` from `Stick and Frozen Truffle`.
+### ![truffle_stew](https://user-images.githubusercontent.com/124538120/217683567-eacae616-1637-40c4-a6a4-74d70e64e12c.png) Truffle Stew
+### ![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png) Truffle Spaghetti
+### ![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png) Royal Mushroom Dish
+### ![pine_nuts](https://user-images.githubusercontent.com/124538120/217683557-d764a98a-e015-4ed9-a251-5b6553fb198a.png) Pine Nuts
+### ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png) Pine Nut Salad
