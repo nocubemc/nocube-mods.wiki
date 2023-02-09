@@ -4,3 +4,14 @@
 Low food stats. Made by cutting `Frog Legs` at `Cutting Board` with any `Knife`. Can be cooked at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes. 
 ### ![cooked_frog_cuts](https://user-images.githubusercontent.com/124538120/217109205-c1f7eb50-2474-4037-b9e1-77c273d6b0fc.png) Cooked Frog Cuts
 Made by cutting `Cooked Frog Legs` at `Cutting Board` with any `Knife` or by cooking `Frog Cuts` at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes.
+![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png)
+![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png)
+![ice_knife](https://user-images.githubusercontent.com/124538120/217683556-e74566e6-6679-4e32-87ca-e7fe1b0d41d0.png)
+![pine_nuts](https://user-images.githubusercontent.com/124538120/217683557-d764a98a-e015-4ed9-a251-5b6553fb198a.png)
+![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png)
+![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png)
+![shroomcicle](https://user-images.githubusercontent.com/124538120/217683561-6783b066-00c1-40cc-9ac1-fd4901d15d74.png)
+![truffle_pie_slice](https://user-images.githubusercontent.com/124538120/217683563-30050b21-1f19-48a8-b9ff-5e40a5a0d6c0.png)
+![truffle_slice](https://user-images.githubusercontent.com/124538120/217683564-7014c8b9-c212-42ed-b19c-ea10ee9a0d0b.png)
+![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png)
+![truffle_stew](https://user-images.githubusercontent.com/124538120/217683567-eacae616-1637-40c4-a6a4-74d70e64e12c.png)
