@@ -17,6 +17,6 @@ A drink that restores hunger, can be used by player even at full hunger. Applies
 ### ![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png) Truffle Spaghetti
 A medium food item. Made at `Cooking Pot` from `2 Truffle and Onion`. `Truffle Slice` can be used in this recipe.
 ### ![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png) Royal Mushroom Dish
-Applies `Regeneration II (0:15)` and `Nausea (0:10)` upon consumption. Made at `Cooking Pot` from `Truffle, Red and Brown Mushroom Colony`. `Truffle Slice` can be used in this recipe.
+Applies `Regeneration II (0:15)` and `Nausea (0:10)` upon consumption. Made at `Cooking Pot` from `Truffle, Red Mushroom Colony, Brown Mushroom Colony`. `Truffle Slice` can be used in this recipe.
 ### ![pine_nuts](https://user-images.githubusercontent.com/124538120/217683557-d764a98a-e015-4ed9-a251-5b6553fb198a.png) Pine Nuts
 ### ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png) Pine Nut Salad
