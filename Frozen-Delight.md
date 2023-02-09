@@ -21,23 +21,9 @@ Applies `Regeneration II (0:15)` and `Nausea (0:10)` upon consumption. Made at `
 ### ![pine_nuts](https://user-images.githubusercontent.com/124538120/217683557-d764a98a-e015-4ed9-a251-5b6553fb198a.png) Pine Nuts
 ### ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png) Pine Nut Salad
 Applies `Regeneration (0:08)` upon consumption. Made at `Crafting Table` from `Bowl, 2 Sweet Berries, 2 Pine Nuts`.
-## New Recipes
+## Recipes
 * `Compacted Snow Bricks` can be turned into `4 Compacted Snow Brick`. Requires `Cutting Board` and any `Pickaxe`.
 * `Compacted Snow Foundation` can be turned into `2 Compacted Snow Brick, 2 Snowballs`. Requires `Cutting Board` any `Pickaxe`.
 * `Chiloo Feather` can be turned into `1 Feather, 1 String(33%)`. Requires `Cutting Board` any `Shears`.
-* `Chiloo Feather` can be turned into `1 Feather, 1 String(33%)`. Requires `Cutting Board` any `Shears`.* `Chiloo Feather` can be turned into `1 Feather, 1 String(33%)`. Requires `Cutting Board` any `Shears`.
-## Cutting Board Recipes
-* `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
-* `Dried Mud Block` can be turned into `4 Dried Mud Fragment`. Requires any `Pickaxe`.
-* `Mud Bricks` can be turned into `2 Mud Bricks`. Requires any `Pickaxe`.
-* `Dried Mud Bricks` can be turned into `2 Dried Mud Bricks`. Requires any `Pickaxe`.
-* `Mangrove Log/Wood` can be turned into `Stripped Log/Wood`, `Tree Bark`. Requires any `Axe`.
-* `Mangrove Door/Trapdoor` can be turned into `Mangrove Planks`. Requires any `Axe`.
-* `Mangrove Fruit` can be turned into `2 Purple Dye`, `Lime Dye`, `Mangrove Sapling (25%)`. Requires any `Axe`.
-* `Raw/Cooked Musk Ox Shank` can be turned into `3 Raw/Cooked Minced Beef`, `Bone`. Requires any `Knife`.
-* `Cooked Musk Ox Shank` can be turned into `3 Beef Patty`, `Bone`. Requires any `Knife`.
-* `Leafy Seadragon` can be turned into `Cod Slice` and `2 Horn Coral`. Requires any `Knife`.
-* `Elephantnose Fish` can be turned into `Cod Slice`, `Bone Meal`, `Mud Ball (25%)`. Requires any `Knife`.
-* `Flashlight Fish` can be turned into `Cod Slice`, `Bone Meal`, `Glowstone Dust (2%)`. Requires any `Knife`.
-* `Rocket Killifish` can be turned into `Cod Slice`, `Bone Meal`, `Black Dye (10%)`, `Yellow Dye (10%)`. Requires any `Knife`.
-* `Raw/Cooked Frog Legs` can be turned into `2 Raw/Cooked Frog Cuts`, `Bone Meal`. Requires any `Knife`.
+* `Chiloo Feather Block` can be turned into `4 Chiloo Feather`. Requires `Cutting Board` any `Shears`.
+* `Chiloo Feather Covering` can be turned into `1 Chiloo Feather`. Requires `Cutting Board` any `Shears`.
