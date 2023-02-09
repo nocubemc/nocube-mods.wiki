@@ -3,7 +3,7 @@
 ### ![ice_knife](https://user-images.githubusercontent.com/124538120/217683556-e74566e6-6679-4e32-87ca-e7fe1b0d41d0.png) Ice Knife 
 A new knife type with `4 Attack Damage` and `2 Attack Speed`. On each attack has 33% chance to apply `Slowness II (0:05)` on target. Crafted at Crafting Table from `Cut Ice and Stick`
 ### ![truffle_pie_slice](https://user-images.githubusercontent.com/124538120/217683563-30050b21-1f19-48a8-b9ff-5e40a5a0d6c0.png) Slice of Chocolate Truffle Cake
-Made by cutting `Chocolate Truffle Cake` on a cutting board with `Any Knife`. Can be combined back into full cake at `Crafting Table`.
+Made by cutting `Chocolate Truffle Cake` on a cutting board with `Any Knife`. Four slices can be combined back into full cake at `Crafting Table`.
 ### ![truffle_slice](https://user-images.githubusercontent.com/124538120/217683564-7014c8b9-c212-42ed-b19c-ea10ee9a0d0b.png) Truffle Slice
 Made by cutting `Truffle` on a cutting board with `Any Knife`.
 
