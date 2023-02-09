@@ -19,6 +19,7 @@ A medium food item. Made at `Cooking Pot` from `2 Truffle and Onion`. `Truffle S
 ### ![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png) Royal Mushroom Dish
 Applies `Regeneration II (0:15)` and `Nausea (0:10)` upon consumption. Made at `Cooking Pot` from `Truffle, Red Mushroom Colony, Brown Mushroom Colony`. `Truffle Slice` can be used in this recipe.
 ### ![pine_nuts](https://user-images.githubusercontent.com/124538120/217683557-d764a98a-e015-4ed9-a251-5b6553fb198a.png) Pine Nuts
+Obtained from cutting a `Pinecone` with `Shears` at a cutting board.
 ### ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png) Pine Nut Salad
 Applies `Regeneration (0:08)` upon consumption. Made at `Crafting Table` from `Bowl, 2 Sweet Berries, 2 Pine Nuts`.
 ## Recipes
