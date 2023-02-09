@@ -1,12 +1,15 @@
 [Frozen Delight](https://www.curseforge.com/minecraft/mc-mods/frozen-delight) is a cross-compatability addon for [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Frozen Up](https://www.curseforge.com/minecraft/mc-mods/frozen-up). Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 ## Items
-### ![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png) Frog Cuts 
-Low food stats. Made by cutting `Frog Legs` at `Cutting Board` with any `Knife`. Can be cooked at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes. 
+### ![ice_knife](https://user-images.githubusercontent.com/124538120/217683556-e74566e6-6679-4e32-87ca-e7fe1b0d41d0.png) Ice Knife 
+A new knife type with `4 Attack Damage` and `2 Attack Speed`. On each attack has 33% chance to apply `Slowness II (0:05)` on target. Crafted at Crafting Table from `Cut Ice and Stick`
 ### ![cooked_frog_cuts](https://user-images.githubusercontent.com/124538120/217109205-c1f7eb50-2474-4037-b9e1-77c273d6b0fc.png) Cooked Frog Cuts
 Made by cutting `Cooked Frog Legs` at `Cutting Board` with any `Knife` or by cooking `Frog Cuts` at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes.
+
+
+
 ![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png)
 ![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png)
-![ice_knife](https://user-images.githubusercontent.com/124538120/217683556-e74566e6-6679-4e32-87ca-e7fe1b0d41d0.png)
+
 ![pine_nuts](https://user-images.githubusercontent.com/124538120/217683557-d764a98a-e015-4ed9-a251-5b6553fb198a.png)
 ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png)
 ![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png)
