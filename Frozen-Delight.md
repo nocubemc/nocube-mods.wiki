@@ -5,7 +5,7 @@ A new knife type with `4 Attack Damage` and `2 Attack Speed`. On each attack has
 ### ![truffle_pie_slice](https://user-images.githubusercontent.com/124538120/217683563-30050b21-1f19-48a8-b9ff-5e40a5a0d6c0.png) Slice of Chocolate Truffle Cake
 Made by cutting `Chocolate Truffle Cake` on a cutting board with `Any Knife`. Four slices can be combined back into full cake at `Crafting Table`.
 ### ![truffle_slice](https://user-images.githubusercontent.com/124538120/217683564-7014c8b9-c212-42ed-b19c-ea10ee9a0d0b.png) Truffle Slice
-Made by cutting `Truffle` on a cutting board with `Any Knife`.
+Made by cutting `Truffle` on a cutting board with `Any Knife`. Can be used as a replacement of `Truffle` in `Cooking Pot` recipes.
 
 
 ![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png)
