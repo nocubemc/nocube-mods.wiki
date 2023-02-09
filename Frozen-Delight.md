@@ -1,0 +1,6 @@
+[Frozen Delight](https://www.curseforge.com/minecraft/mc-mods/frozen-delight) is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Frozen Up](https://www.curseforge.com/minecraft/mc-mods/frozen-up) cross-compatability addon. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
+## Items
+### ![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png) Frog Cuts 
+Low food stats. Made by cutting `Frog Legs` at `Cutting Board` with any `Knife`. Can be cooked at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes. 
+### ![cooked_frog_cuts](https://user-images.githubusercontent.com/124538120/217109205-c1f7eb50-2474-4037-b9e1-77c273d6b0fc.png) Cooked Frog Cuts
+Made by cutting `Cooked Frog Legs` at `Cutting Board` with any `Knife` or by cooking `Frog Cuts` at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes.
