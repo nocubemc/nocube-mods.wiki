@@ -55,13 +55,13 @@ Made from Melon Slice, Apple, Sweet Berries, Mangrove Fruit, Wooden Bowl. Requir
 Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
 
 # Recipes
-### Cutting Board
+### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
 ![image](https://user-images.githubusercontent.com/124538120/228767022-d7d27576-91de-4a92-97ae-f359704e7dac.png)
-### Cooking
+### ![image](https://user-images.githubusercontent.com/124538120/228773850-bf511599-2e19-438b-a54c-6afdb4fab7ac.png) Cooking
 ![image](https://user-images.githubusercontent.com/124538120/228771669-629711a5-7f18-45eb-9a12-5c84050960c5.png)
-### Crafting
+### ![image](https://user-images.githubusercontent.com/124538120/228773942-0b2b225b-7dbe-4caa-b254-71d2c4f18e4f.png) Crafting
 ![image](https://user-images.githubusercontent.com/124538120/228766275-9a38460a-526f-4091-b1e9-f08e1d9e108f.png)
-### Campfire Cooking / Smelting / Smoking
+### ![image](https://user-images.githubusercontent.com/124538120/228774002-6ec397f4-a288-4227-a02c-1e1888b0d4d3.png) Smelting / Smoking / Campfire Cooking
 ![image](https://user-images.githubusercontent.com/124538120/228770205-d1dde697-94ee-4431-a724-53ed484b7d86.png)
 
 # Possible Features (Next Updates):
