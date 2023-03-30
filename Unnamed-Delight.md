@@ -2,8 +2,8 @@
 Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Unnamed Animal](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) cross-compatability addon. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 ## Items
 ### ![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png) Frog Cuts 
-* Obtained by cutting Frog Legs at cutting board with any knife
-* Can be cooked at campfire / furnace / smoker
+* 2 Frog Cuts are obtained by cutting Frog Legs at cutting board with any knife.
+* Can be cooked at campfire, furnace or smoker.
 * Ingredient for Tomato Frog Soup and Frog Soup recipes. 
 * Suitable for feeding dogs
 ### ![cooked_frog_cuts](https://user-images.githubusercontent.com/124538120/217109205-c1f7eb50-2474-4037-b9e1-77c273d6b0fc.png) Cooked Frog Cuts
