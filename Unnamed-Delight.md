@@ -56,7 +56,7 @@ Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Sh
 
 # Recipes
 ### Cutting Board
-![image](https://user-images.githubusercontent.com/124538120/228764487-3eda698f-f2b1-4a3b-a8b6-1f7e47af1dc1.png)
+![image](https://user-images.githubusercontent.com/124538120/228767022-d7d27576-91de-4a92-97ae-f359704e7dac.png)
 ### Crafting
 ![image](https://user-images.githubusercontent.com/124538120/228766275-9a38460a-526f-4091-b1e9-f08e1d9e108f.png)
 
@@ -66,12 +66,10 @@ Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Sh
 
 
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
-
-
-
 * `Dried Mud Block` can be turned into `4 Dried Mud Fragment`. Requires any `Pickaxe`.
 * `Mud Bricks` can be turned into `2 Mud Bricks`. Requires any `Pickaxe`.
 * `Dried Mud Bricks` can be turned into `2 Dried Mud Bricks`. Requires any `Pickaxe`.
+
 * `Mangrove Log/Wood` can be turned into `Stripped Log/Wood`, `Tree Bark`. Requires any `Axe`.
 * `Mangrove Door/Trapdoor` can be turned into `Mangrove Planks`. Requires any `Axe`.
 * `Mangrove Fruit` can be turned into `2 Purple Dye`, `Lime Dye`, `Mangrove Sapling (25%)`. Requires any `Axe`.
@@ -86,5 +84,7 @@ Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Sh
 # Possible Features (Next Updates):
 * Mangrove Fruit Crate
 * Mangrove Pantry
-* New food item drops from Unnamed Animal creatures
+* Mangrove Cake use forge:milk tag
+* Food item made from Blubber
 * Dried Mud Shard Knife
+* New food item drops from Unnamed Animal creatures
