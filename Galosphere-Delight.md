@@ -45,7 +45,7 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 ### ![image](https://user-images.githubusercontent.com/124538120/228840135-3d670a94-be76-4de0-9d81-87eb499f4dea.png) Spectral Soda
 * Applies `Invisibility (2:30)` and `Slow Falling (2:00)`.
 * Does not produce any particles
-* Think of it as a true invivibility potion
+* Think of it as of 'true invivibility potion'
 
 ## Blocks
 ### ![image](https://user-images.githubusercontent.com/124538120/228837774-a27db649-16ee-4699-b891-548c4bf8bba2.png) Lichen Cordyceps Crate
