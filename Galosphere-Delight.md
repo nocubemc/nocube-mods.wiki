@@ -1,7 +1,7 @@
 A mod that provides better compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere) by adding new useful features, quality of life recipes and tasty foods. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 
 ## Items
-### ![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png) Frog Cuts 
+### ![image](https://user-images.githubusercontent.com/124538120/228835443-5b3d980a-33c9-4ed8-b9ca-125d9ca5c8d1.png) Frog Cuts 
 * Created by cutting frog legs at cutting board with a knife.
 * Can be eaten raw or cooked.
 * Suitable for feeding dogs.
