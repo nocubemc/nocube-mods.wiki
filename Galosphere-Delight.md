@@ -9,10 +9,6 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Can be used for cutting board recipes (knife).
 * Has 30% chance to inflict `Poison (0:10)`on every strike.
 * Made from allurite shard and a stick at crafting table.
-### ![image](https://user-images.githubusercontent.com/124538120/228836015-09fd9cb2-4a98-422d-9d60-164d9279cce3.png) Allurite Knife
-* Can be used for cutting board recipes (knife).
-* Has 30% chance to inflict `Poison (0:10)`on every strike.
-* Made from allurite shard and a stick at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/228836283-a29f40ef-913f-4449-8d0e-f95c82e49f14.png) Silver Knife
 * Can be used for cutting board recipes (knife).
 * Deals 3 hearts of additional damage to creepers.
