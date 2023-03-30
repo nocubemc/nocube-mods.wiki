@@ -14,22 +14,19 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 ### ![tomato_frog_soup](https://user-images.githubusercontent.com/124538120/217109232-b7050f8c-a687-4a49-8cfc-ef75d3dc5446.png) Tomato Frog Soup
 * Applies `Regeneration (0:10)`
 * Obtained by cooking pot recipe, or by smelting a Tomato Frog Bowl.
-
 ### ![crispy_fish_dish](https://user-images.githubusercontent.com/124538120/217109206-f71966d6-33ea-4fb8-95bd-6abfd038da54.png) Crispy Fish Dish
-Made from `Elephantnose Fish`, `Pumpkin Slice, Carrot` at `Cooking Pot`.
-
+* Obtained by cooking pot recipe.
 ### ![midnight_soup](https://user-images.githubusercontent.com/124538120/217109226-d78ca677-3f8a-4770-8230-5a27e38d39da.png) Midnight Soup
-Applies `Night Vision (1:20)`. Made from `Flashlight Fish, Raw Pasta`, Rice` at `Cooking Pot`.
-
+* Applies `Night Vision (1:20)`
+* Obtained by cooking pot recipe
 ### ![dragon_salad](https://user-images.githubusercontent.com/124538120/217109207-7c0da06d-c69b-445e-987e-98058b158996.png) Dragon Salad
-Applies `Fire Resistance (0:30)`. Made from `Leafy Seadragon, Cabbage, Cactus` at `Cooking Pot`.
-
+* Applies `Fire Resistance (0:30)`
+* Obtained by cooking pot recipe
 ### ![potato_fries](https://user-images.githubusercontent.com/124538120/217109229-e73f17c1-c9f8-492b-9c1b-502efe1b0528.png) Potato Fries
-Applies `Speed II (0:15)`. Made from `2 Potato, Salt` at `Cooking Pot`.
-
+* Applies `Speed II (0:15)`
+* Obtained by cooking pot recipe
 ### ![caviar_sandwich](https://user-images.githubusercontent.com/124538120/217109202-beb05d16-b36b-4235-840e-71f835074eca.png) Caviar Sandwich
-2 items are made from `Bread, Pacman or Tomato Frog Egg` at `Crafting Table`.
-
+* Two sandwiches are made through crafting table recipe
 ### ![mangrove_cookie](https://user-images.githubusercontent.com/124538120/217109221-c354357a-d1f7-47ce-87c3-a7f6730d0bdc.png) Mangrove Cookie
 8 items are made from `Mangrove Fruit, Wheat, Sugar` at `Crafting Table`.
 
