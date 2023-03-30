@@ -32,7 +32,9 @@ Applies `Regeneration (0:08)` upon consumption. Made at `Crafting Table` from `B
 ### ![image](https://user-images.githubusercontent.com/124538120/228773850-bf511599-2e19-438b-a54c-6afdb4fab7ac.png) Cooking
 ![image](https://user-images.githubusercontent.com/124538120/228857908-e8b7e492-5717-4a33-81a4-0f15b8a10a4e.png)
 ### ![image](https://user-images.githubusercontent.com/124538120/228774373-01568937-cdff-4cc3-84b1-4ab8f93f57fc.png) Crafting
-![image](https://user-images.githubusercontent.com/124538120/228850600-052beb03-8de1-4707-9897-63e48cffca28.png)
+![image](https://user-images.githubusercontent.com/124538120/228859998-f5c30fa5-3e5d-4cdb-84ab-4cc6e36dfc7f.png)
+### ![image](https://user-images.githubusercontent.com/124538120/228860675-3d63996b-46c6-4541-af4d-2fab8fa01113.png) Smoking
+![image](https://user-images.githubusercontent.com/124538120/228860430-0212f0b7-2e06-487c-8d14-cfc3ff8fa1b2.png)
 
 
 
