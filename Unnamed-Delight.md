@@ -56,7 +56,8 @@ Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Sh
 
 # Other New Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
-![image](https://user-images.githubusercontent.com/124538120/228757243-3a161922-4f81-419c-a425-f23935393aeb.png)
+![image](https://user-images.githubusercontent.com/124538120/228757466-a888b6c0-ee83-4982-89f2-899cccf5bd53.png)
+
 
 * `Dried Mud Block` can be turned into `4 Dried Mud Fragment`. Requires any `Pickaxe`.
 * `Mud Bricks` can be turned into `2 Mud Bricks`. Requires any `Pickaxe`.
