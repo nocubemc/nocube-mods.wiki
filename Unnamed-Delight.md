@@ -8,9 +8,23 @@ Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-
 * Suitable for feeding dogs
 ### ![cooked_frog_cuts](https://user-images.githubusercontent.com/124538120/217109205-c1f7eb50-2474-4037-b9e1-77c273d6b0fc.png) Cooked Frog Cuts
 * Obtained by cooking Frog Cuts or cutting Cooked Frog Legs at cutting board with any knife.
-* Ingredient for Frog Soup and Tomato Frog Soup recipes.
+* Ingredient for Frog Soup and Tomato Frog Soup. 
+* Suitable for feeding dogs
 ### ![frog_soup](https://user-images.githubusercontent.com/124538120/217109214-3b022bc2-f1f0-4e55-9e1d-2b58247234fc.png) Frog Soup
-Applies `Jump Boost (0:30)` and leaves empty `Bowl` upon eating. Made from any `Frog Legs or Cuts`, `Onion`. Requires `Cooking Pot`, served on `Wooden Bowl`.
+* Made from any Frog Legs or Cuts, Onion. Requires Cooking Pot, served on Bowl.
+* Applies Jump Boost (0:30) and leaves empty bowl upon consumption.
+
+
+
+
+
+
+
+
+
+
+
+
 ### ![tomato_frog_soup](https://user-images.githubusercontent.com/124538120/217109232-b7050f8c-a687-4a49-8cfc-ef75d3dc5446.png) Tomato Frog Soup
 Applies `Regeneration (0:10)` and leaves empty `Bowl` upon eating. Made from any `Frog Legs or Cuts, Tomato` at `Cooking Pot`. Alternatively can be created by smelting a tomato frog bowl in `Campfire/Furnace/Smoker`.
 ### ![crispy_fish_dish](https://user-images.githubusercontent.com/124538120/217109206-f71966d6-33ea-4fb8-95bd-6abfd038da54.png) Crispy Fish Dish
