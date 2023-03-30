@@ -11,11 +11,11 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Made from allurite shard and a stick at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/228836283-a29f40ef-913f-4449-8d0e-f95c82e49f14.png) Silver Knife
 * Can be used for cutting board recipes (knife).
-* Deals 3 hearts of additional damage to creepers.
+* Deals `3.0 Hearts` of additional damage to creepers.
 * Made from silver ingot and a stick at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/228836722-a8b6aeba-beab-4d4b-b53c-68d858901c9e.png) Silver Kitchen Hammer
 * Can be used for cutting board recipes (pickaxe). Has also 4 recipes that can be done only with this item.
-* Deals 3 hearts of additional damage to skeletons and wither skeletons (except wither boss).
+* Deals `3.0 Hearts` of additional damage to skeletons and wither skeletons (except wither boss).
 * Made from silver ingot, nugget and a stick at crafting table.
 
 ## Blocks
