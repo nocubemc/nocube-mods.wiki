@@ -21,16 +21,27 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 ### ![image](https://user-images.githubusercontent.com/124538120/228839369-4defa711-c474-4a26-b21d-ee22c93428da.png) Lumiere Dust
 ### ![image](https://user-images.githubusercontent.com/124538120/228839407-63cd8aa7-9fd7-41d7-b7e3-04c5b0b9f130.png) Allurite Dust
 
-### ![image](https://user-images.githubusercontent.com/124538120/228838730-20ce385d-7db9-4d28-bd7c-01ca89f1f291.png)
-### ![image](https://user-images.githubusercontent.com/124538120/228838771-f0f7238a-3858-4c01-9ad9-81b50682f101.png)
-### ![image](https://user-images.githubusercontent.com/124538120/228838894-665e9ea6-89e9-46da-8195-d6af7cfca4bb.png)
-### ![image](https://user-images.githubusercontent.com/124538120/228838967-ef6f0dea-cc4f-4ee6-9c9b-948701bd8356.png)
-### ![image](https://user-images.githubusercontent.com/124538120/228839023-19ecc547-d4df-4d7c-9a3b-ec15b79402ee.png)
-### ![image](https://user-images.githubusercontent.com/124538120/228839077-fbc1c1a5-e8fb-4c7f-9f2e-b72bc33ef991.png)
-### ![image](https://user-images.githubusercontent.com/124538120/228839193-a1d037d2-4a97-41a8-96b7-a7fa0ff6ca60.png)
-### ![image](https://user-images.githubusercontent.com/124538120/228839234-7566ebc7-c74a-4708-9341-ca1d8e04cb80.png)
-### ![image](https://user-images.githubusercontent.com/124538120/228839287-4d2e2f0a-953b-4a13-83c1-66ac7fc7ecec.png)
-### ![image](https://user-images.githubusercontent.com/124538120/228839325-d358dda1-2333-4de1-8617-e5107fe0fe6b.png)
+### ![image](https://user-images.githubusercontent.com/124538120/228838730-20ce385d-7db9-4d28-bd7c-01ca89f1f291.png) Cave Sandwich
+* Applies `Haste II (1:00)`
+### ![image](https://user-images.githubusercontent.com/124538120/228838771-f0f7238a-3858-4c01-9ad9-81b50682f101.png) Cave Salad
+* Applies `Haste (2:30)`
+### ![image](https://user-images.githubusercontent.com/124538120/228838894-665e9ea6-89e9-46da-8195-d6af7cfca4bb.png) Lumiere Shimmer Cake
+* Applies `Glowing (2:00)`
+### ![image](https://user-images.githubusercontent.com/124538120/228838967-ef6f0dea-cc4f-4ee6-9c9b-948701bd8356.png) Lumiere Shimmer Cake Slice
+* Applies `Glowing (0:30)`
+### ![image](https://user-images.githubusercontent.com/124538120/228839023-19ecc547-d4df-4d7c-9a3b-ec15b79402ee.png) Allurite Shimmer Cake
+* Applies `Night Vision (4:00)`
+### ![image](https://user-images.githubusercontent.com/124538120/228839077-fbc1c1a5-e8fb-4c7f-9f2e-b72bc33ef991.png) Allurite Shimmer Cake Slice
+* Applies `Night Vision (1:00)`
+### ![image](https://user-images.githubusercontent.com/124538120/228839193-a1d037d2-4a97-41a8-96b7-a7fa0ff6ca60.png) Shroom Platter
+* Applies `Regeneration II (0:20)` or `Poison II (0:20)`
+### ![image](https://user-images.githubusercontent.com/124538120/228839234-7566ebc7-c74a-4708-9341-ca1d8e04cb80.png) Glow Ink Pasta
+### ![image](https://user-images.githubusercontent.com/124538120/228839287-4d2e2f0a-953b-4a13-83c1-66ac7fc7ecec.png) Lumiere Shimmer Drink
+### ![image](https://user-images.githubusercontent.com/124538120/228839325-d358dda1-2333-4de1-8617-e5107fe0fe6b.png) Allurite Shimmer Drink
+### ![image](https://user-images.githubusercontent.com/124538120/228840135-3d670a94-be76-4de0-9d81-87eb499f4dea.png) Spectral Soda
+* Applies `Invisibility (2:30)` and `Slow Falling (2:00)`.
+* Does not produce any particles
+* Think of it as a true invivibility potion
 
 ## Blocks
 ### ![image](https://user-images.githubusercontent.com/124538120/228837774-a27db649-16ee-4699-b891-548c4bf8bba2.png) Lichen Cordyceps Crate
