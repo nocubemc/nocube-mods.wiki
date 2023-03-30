@@ -2,18 +2,18 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 
 ## Items
 ### ![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png) Frog Cuts 
-* Obtained by cutting Raw Frog Legs at cutting board with a knife.
+* Obtained by cutting frog legs at cutting board with a knife.
 * Can be eaten raw or cooked.
 * Suitable for feeding dogs.
 ### ![cooked_frog_cuts](https://user-images.githubusercontent.com/124538120/217109205-c1f7eb50-2474-4037-b9e1-77c273d6b0fc.png) Cooked Frog Cuts
-* Obtained by smelting Frog Cuts or by cutting Cooked Frog Legs at cutting board with a knife.
+* Obtained by smelting Frog Cuts or by cutting cooked frog legs at cutting board with a knife.
 * Suitable for feeding dogs.
 ### ![frog_soup](https://user-images.githubusercontent.com/124538120/217109214-3b022bc2-f1f0-4e55-9e1d-2b58247234fc.png) Frog Soup
 * Applies `Jump Boost (0:30)`
 * Obtained through cooking pot recipe.
 ### ![tomato_frog_soup](https://user-images.githubusercontent.com/124538120/217109232-b7050f8c-a687-4a49-8cfc-ef75d3dc5446.png) Tomato Frog Soup
 * Applies `Regeneration (0:10)`
-* Obtained by cooking pot recipe, or by smelting a Tomato Frog Bowl.
+* Obtained by cooking pot recipe, or by smelting a tomato frog Bowl.
 ### ![crispy_fish_dish](https://user-images.githubusercontent.com/124538120/217109206-f71966d6-33ea-4fb8-95bd-6abfd038da54.png) Crispy Fish Dish
 * Obtained by cooking pot recipe.
 ### ![midnight_soup](https://user-images.githubusercontent.com/124538120/217109226-d78ca677-3f8a-4770-8230-5a27e38d39da.png) Midnight Soup
@@ -44,13 +44,10 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Applies random buffs (`Speed, Haste, Strength, Resistance, Absorption, Luck`) or debuffs (`Slowness, Mining Fatigue, Weakness, Nausea, Wither, Poison, Unluck`) for 0:30 seconds. 
 * Many effects can be applied at once, each effect has 10% chance. 
 * Made from rocket killifish and salt at cooking pot.
-
 ### ![wild_omelette](https://user-images.githubusercontent.com/124538120/217109236-08ddf6ee-7630-4b1d-a038-b22264708985.png) Wild Omelette
 * Made from different Unnamed Animal mod eggs at cooking pot
-
 ### ![tropical_salad](https://user-images.githubusercontent.com/124538120/217109233-930607cf-e165-46c5-a561-e3d08c8e3cb7.png) Tropical Salad
 * Made from sweet berries, melon slice, apple, mangrove fruit and a bowl at crafting table.
-
 ### ![mega_breakfast](https://user-images.githubusercontent.com/124538120/217109224-fd3bd00f-327d-4a2c-88e2-17f5592348da.png) Mega Breakfast
 * Has very high food stats. 
 * Made from fried prairie chicken egg, cooked musk ox shank and milk at cooking pot.
