@@ -11,13 +11,11 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Suitable for feeding dogs.
 
 ### ![frog_soup](https://user-images.githubusercontent.com/124538120/217109214-3b022bc2-f1f0-4e55-9e1d-2b58247234fc.png) Frog Soup
-* Made from any Frog Legs or Cuts, Onion. Requires Cooking Pot, served on Bowl.
-* Applies Jump Boost (0:30) and leaves an empty bowl after eating.
+* Applies `Jump Boost (0:30)`
 
 ### ![tomato_frog_soup](https://user-images.githubusercontent.com/124538120/217109232-b7050f8c-a687-4a49-8cfc-ef75d3dc5446.png) Tomato Frog Soup
-* Applies Regeneration (0:10) and leaves an empty bowl after eating.
-* Made from any Frog Legs or Cuts + Tomato at Cooking Pot.
-* Alternatively can be created by smelting a tomato frog bowl.
+* Applies `Regeneration (0:10)`
+* Can be made with cooking pot recipe, or by smelting tomato frog in a bowl.
 
 ### ![crispy_fish_dish](https://user-images.githubusercontent.com/124538120/217109206-f71966d6-33ea-4fb8-95bd-6abfd038da54.png) Crispy Fish Dish
 Made from `Elephantnose Fish`, `Pumpkin Slice, Carrot` at `Cooking Pot`.
