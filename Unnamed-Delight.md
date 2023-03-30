@@ -57,29 +57,12 @@ Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Sh
 # Recipes
 ### Cutting Board
 ![image](https://user-images.githubusercontent.com/124538120/228767022-d7d27576-91de-4a92-97ae-f359704e7dac.png)
+### Cooking
+![image](https://user-images.githubusercontent.com/124538120/228771669-629711a5-7f18-45eb-9a12-5c84050960c5.png)
 ### Crafting
 ![image](https://user-images.githubusercontent.com/124538120/228766275-9a38460a-526f-4091-b1e9-f08e1d9e108f.png)
-
-
-
-
-
-
-* `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
-* `Dried Mud Block` can be turned into `4 Dried Mud Fragment`. Requires any `Pickaxe`.
-* `Mud Bricks` can be turned into `2 Mud Bricks`. Requires any `Pickaxe`.
-* `Dried Mud Bricks` can be turned into `2 Dried Mud Bricks`. Requires any `Pickaxe`.
-
-* `Mangrove Log/Wood` can be turned into `Stripped Log/Wood`, `Tree Bark`. Requires any `Axe`.
-* `Mangrove Door/Trapdoor` can be turned into `Mangrove Planks`. Requires any `Axe`.
-* `Mangrove Fruit` can be turned into `2 Purple Dye`, `Lime Dye`, `Mangrove Sapling (25%)`. Requires any `Axe`.
-* `Raw/Cooked Musk Ox Shank` can be turned into `3 Raw/Cooked Minced Beef`, `Bone`. Requires any `Knife`.
-* `Cooked Musk Ox Shank` can be turned into `3 Beef Patty`, `Bone`. Requires any `Knife`.
-* `Leafy Seadragon` can be turned into `Cod Slice` and `2 Horn Coral`. Requires any `Knife`.
-* `Elephantnose Fish` can be turned into `Cod Slice`, `Bone Meal`, `Mud Ball (25%)`. Requires any `Knife`.
-* `Flashlight Fish` can be turned into `Cod Slice`, `Bone Meal`, `Glowstone Dust (2%)`. Requires any `Knife`.
-* `Rocket Killifish` can be turned into `Cod Slice`, `Bone Meal`, `Black Dye (10%)`, `Yellow Dye (10%)`. Requires any `Knife`.
-* `Raw/Cooked Frog Legs` can be turned into `2 Raw/Cooked Frog Cuts`, `Bone Meal`. Requires any `Knife`.
+### Campfire Cooking / Smelting / Smoking
+![image](https://user-images.githubusercontent.com/124538120/228770205-d1dde697-94ee-4431-a724-53ed484b7d86.png)
 
 # Possible Features (Next Updates):
 * Mangrove Fruit Crate
