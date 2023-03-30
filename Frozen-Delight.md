@@ -1,7 +1,10 @@
-[Frozen Delight](https://www.curseforge.com/minecraft/mc-mods/frozen-delight) is a cross-compatability addon for [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Frozen Up](https://www.curseforge.com/minecraft/mc-mods/frozen-up). Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
+A mod that provides better compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Frozen Up](https://www.curseforge.com/minecraft/mc-mods/frozen-up) by adding new useful features, quality of life recipes and tasty foods. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
+
 ## Items
-### ![ice_knife](https://user-images.githubusercontent.com/124538120/217683556-e74566e6-6679-4e32-87ca-e7fe1b0d41d0.png) Ice Knife 
-A new knife type with `4 Attack Damage` and `2 Attack Speed`. On each attack has 33% chance to apply `Slowness II (0:05)` on target. Crafted at Crafting Table from `Cut Ice and Stick`
+### ![ice_knife](https://user-images.githubusercontent.com/124538120/217683556-e74566e6-6679-4e32-87ca-e7fe1b0d41d0.png) Ice Knife
+* Each attack has 30% chance to inflict `Slowness II (0:05)` on attack.
+* Can be used for cutting board recipes.
+* Made from cut ice and a stick at crafting table.
 ### ![truffle_pie_slice](https://user-images.githubusercontent.com/124538120/217683563-30050b21-1f19-48a8-b9ff-5e40a5a0d6c0.png) Slice of Chocolate Truffle Cake
 Made by cutting `Chocolate Truffle Cake` on a cutting board with `Any Knife`. Four slices can be combined back into full cake at `Crafting Table`.
 ### ![truffle_slice](https://user-images.githubusercontent.com/124538120/217683564-7014c8b9-c212-42ed-b19c-ea10ee9a0d0b.png) Truffle Slice
