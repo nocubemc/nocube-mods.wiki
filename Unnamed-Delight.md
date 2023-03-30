@@ -2,13 +2,13 @@
 Unnamed Delight is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) x [Unnamed Animal](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) cross-compatability addon. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 ## Items
 ### ![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png) Frog Cuts 
-* Restores 1 hunger with 0.5 saturation
-* Made by cutting Frog Legs at cutting board with any knife
-* Can be cooked at Campfire/Furnace/Smoker
+* Obtained by cutting Frog Legs at cutting board with any knife
+* Can be cooked at campfire / furnace / smoker
 * Ingredient for Tomato Frog Soup and Frog Soup recipes. 
 * Suitable for feeding dogs
 ### ![cooked_frog_cuts](https://user-images.githubusercontent.com/124538120/217109205-c1f7eb50-2474-4037-b9e1-77c273d6b0fc.png) Cooked Frog Cuts
-Made by cutting `Cooked Frog Legs` at `Cutting Board` with any `Knife` or by cooking `Frog Cuts` at `Campfire/Furnace/Smoker`. Ingredient for `Tomato Frog Soup` and `Frog Soup` recipes.
+* Obtained by cooking Frog Cuts or cutting Cooked Frog Legs at cutting board with any knife.
+* Ingredient for Frog Soup and Tomato Frog Soup recipes.
 ### ![frog_soup](https://user-images.githubusercontent.com/124538120/217109214-3b022bc2-f1f0-4e55-9e1d-2b58247234fc.png) Frog Soup
 Applies `Jump Boost (0:30)` and leaves empty `Bowl` upon eating. Made from any `Frog Legs or Cuts`, `Onion`. Requires `Cooking Pot`, served on `Wooden Bowl`.
 ### ![tomato_frog_soup](https://user-images.githubusercontent.com/124538120/217109232-b7050f8c-a687-4a49-8cfc-ef75d3dc5446.png) Tomato Frog Soup
@@ -40,7 +40,7 @@ Made from Melon Slice, Apple, Sweet Berries, Mangrove Fruit, Wooden Bowl. Requir
 ### ![mega_breakfast](https://user-images.githubusercontent.com/124538120/217109224-fd3bd00f-327d-4a2c-88e2-17f5592348da.png) Mega Breakfast
 Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
 
-# Cutting Board Recipes
+# Other New Recipes
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
 * `Dried Mud Block` can be turned into `4 Dried Mud Fragment`. Requires any `Pickaxe`.
 * `Mud Bricks` can be turned into `2 Mud Bricks`. Requires any `Pickaxe`.
@@ -55,3 +55,9 @@ Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Sh
 * `Flashlight Fish` can be turned into `Cod Slice`, `Bone Meal`, `Glowstone Dust (2%)`. Requires any `Knife`.
 * `Rocket Killifish` can be turned into `Cod Slice`, `Bone Meal`, `Black Dye (10%)`, `Yellow Dye (10%)`. Requires any `Knife`.
 * `Raw/Cooked Frog Legs` can be turned into `2 Raw/Cooked Frog Cuts`, `Bone Meal`. Requires any `Knife`.
+
+# Possible Features:
+* Mangrove Fruit Crate
+* Mangrove Pantry
+* New food item drops from Unnamed Animal creatures
+* Dried Mud Shard Knife
