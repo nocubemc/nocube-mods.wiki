@@ -25,7 +25,18 @@ Applies `Regeneration II (0:15)` and `Nausea (0:10)` upon consumption. Made at `
 Obtained from cutting a `Pinecone` with `Shears` at a cutting board.
 ### ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png) Pine Nut Salad
 Applies `Regeneration (0:08)` upon consumption. Made at `Crafting Table` from `Bowl, 2 Sweet Berries, 2 Pine Nuts`.
+
 ## Recipes
+### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
+![image](https://user-images.githubusercontent.com/124538120/228854937-fd018f5f-7360-431d-b676-9f8c7a35eef2.png)
+### ![image](https://user-images.githubusercontent.com/124538120/228773850-bf511599-2e19-438b-a54c-6afdb4fab7ac.png) Cooking
+![image](https://user-images.githubusercontent.com/124538120/228850481-0b52cee5-77eb-4104-9631-7d2ec9605f50.png)
+### ![image](https://user-images.githubusercontent.com/124538120/228774373-01568937-cdff-4cc3-84b1-4ab8f93f57fc.png) Crafting
+![image](https://user-images.githubusercontent.com/124538120/228850600-052beb03-8de1-4707-9897-63e48cffca28.png)
+
+
+
+
 * `Compacted Snow Bricks` can be turned into `4 Compacted Snow Brick`. Requires `Cutting Board` and any `Pickaxe`.
 * `Compacted Snow Foundation` can be turned into `2 Compacted Snow Brick, 2 Snowballs`. Requires `Cutting Board` any `Pickaxe`.
 * `Chiloo Feather` can be turned into `1 Feather, 1 String(33%)`. Requires `Cutting Board` any `Shears`.
