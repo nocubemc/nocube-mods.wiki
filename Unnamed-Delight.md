@@ -54,7 +54,7 @@ Made from Melon Slice, Apple, Sweet Berries, Mangrove Fruit, Wooden Bowl. Requir
 ### ![mega_breakfast](https://user-images.githubusercontent.com/124538120/217109224-fd3bd00f-327d-4a2c-88e2-17f5592348da.png) Mega Breakfast
 Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
 
-# Other New Recipes
+# Cutting Board Recipes
 ![image](https://user-images.githubusercontent.com/124538120/228757466-a888b6c0-ee83-4982-89f2-899cccf5bd53.png)
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
 
