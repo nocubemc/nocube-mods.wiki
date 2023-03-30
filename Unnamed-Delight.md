@@ -29,27 +29,31 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Two sandwiches are made through crafting table recipe
 ### ![mangrove_cookie](https://user-images.githubusercontent.com/124538120/217109221-c354357a-d1f7-47ce-87c3-a7f6730d0bdc.png) Mangrove Cookie
 8 items are made from `Mangrove Fruit, Wheat, Sugar` at `Crafting Table`.
-
 ### ![mangrove_cake](https://user-images.githubusercontent.com/124538120/217109216-cd4918f9-3778-4117-acd5-d6d8fff13b00.png) Mangrove Jelly Cake
-Applies `Absorption III (0:40)`. Made from `3 Wheat, 2 Mangrove Fruit, Pie Crust, Honey Bottle, Milk Bottle, Sugar` at `Crafting Table`.
-
+* Applies `Absorption III (0:40)`
+* Made at crafting table from `Wheat, Mangrove Fruits, Pie Crust, Honey Bottle, Milk and Sugar`
 ### ![mangrove_cake_slice](https://user-images.githubusercontent.com/124538120/217109219-54c0a7cb-e699-40b2-a291-115802660370.png) Mangrove Jelly Cake Slice
-Applies `Absorption III (0:10)`. 4 items are made from `Mangrove Jelly Cake` at `Cutting Board`. Can be combined back into full cake at `Crafting Table`.
-
+* Applies `Absorption III (0:10)`
+* 4 slices are produced by cutting mangrove jelly cake. Four pieces can be combined back into full cake at crafting table.
 ### ![mangrove_juice](https://user-images.githubusercontent.com/124538120/217109223-7ec5be89-0b52-44dc-a74a-7fd6a90b8dff.png) Mangrove Juice
-Restores health by applying `Regeneration III (0:10)` and stops burning. This effect is applied only if player is being under damaging debuffs: `Wither, Poison or Burning`. Made from `2 Mangrove Fruit, Sugar` at `Cooking Pot`.
-
+* Restores health by applying `Regeneration III (0:10)`
+* Stops burning.
+* The effect is applied only if player is being under damaging debuffs: `Wither, Poison or Burning`. 
+* Made from mangrove fruits and sugar at cooking pot.
 ### ![exotic_sashimi](https://user-images.githubusercontent.com/124538120/217109210-f2e3dcca-8992-4e34-8ab9-0cd088d9ac73.png) Exotic Sashimi
-Applies random buffs (`Speed, Haste, Strength, Resistance, Absorption, Luck`) or debuffs (`Slowness, Mining Fatigue, Weakness, Nausea, Wither, Poison, Unluck`) for 0:30 seconds. Many effects can be applied at once, each effect has 10% chance. Made from 3 Rocket Killifish, Salt at `Cooking Pot`, served on `Wooden Bowl`.
+* Applies random buffs (`Speed, Haste, Strength, Resistance, Absorption, Luck`) or debuffs (`Slowness, Mining Fatigue, Weakness, Nausea, Wither, Poison, Unluck`) for 0:30 seconds. 
+* Many effects can be applied at once, each effect has 10% chance. 
+* Made from rocket killifish and salt at cooking pot.
 
 ### ![wild_omelette](https://user-images.githubusercontent.com/124538120/217109236-08ddf6ee-7630-4b1d-a038-b22264708985.png) Wild Omelette
-Made from Playpus Egg, Marine Iguana Egg, Prairie Chicken Egg, Mangrove Snake Egg. Requires `Cooking Pot`, served on `Wooden Bowl`.
+* Made from different Unnamed Animal mod eggs at cooking pot
 
 ### ![tropical_salad](https://user-images.githubusercontent.com/124538120/217109233-930607cf-e165-46c5-a561-e3d08c8e3cb7.png) Tropical Salad
-Made from Melon Slice, Apple, Sweet Berries, Mangrove Fruit, Wooden Bowl. Requires `Crafting Table`.
+* Made from sweet berries, melon slice, apple, mangrove fruit and a bowl at crafting table.
 
 ### ![mega_breakfast](https://user-images.githubusercontent.com/124538120/217109224-fd3bd00f-327d-4a2c-88e2-17f5592348da.png) Mega Breakfast
-Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
+* Has very high food stats. 
+* Made from fried prairie chicken egg, cooked musk ox shank and milk at cooking pot.
 
 # Recipes
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
