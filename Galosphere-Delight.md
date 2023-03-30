@@ -19,3 +19,9 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Made from silver ingot, nugget and a stick at crafting table.
 
 ## Blocks
+### ![image](https://user-images.githubusercontent.com/124538120/228837774-a27db649-16ee-4699-b891-548c4bf8bba2.png) Lichen Cordyceps Crate
+* Crafted from 9 lichen cordyceps
+* Can be converted back to lichen cordyceps
+### ![image](https://user-images.githubusercontent.com/124538120/228837932-96d51678-abec-48cc-a95f-b59d6ab782e6.png) Golden Lichen Cordyceps Crate
+* Crafted from 9 golden lichen cordyceps
+* Can be converted back to golden lichen cordyceps
