@@ -2,15 +2,15 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 
 ## Items
 ### ![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png) Frog Cuts 
-* Obtained by cutting frog legs at cutting board with a knife.
+* Created by cutting frog legs at cutting board with a knife.
 * Can be eaten raw or cooked.
 * Suitable for feeding dogs.
 ### ![cooked_frog_cuts](https://user-images.githubusercontent.com/124538120/217109205-c1f7eb50-2474-4037-b9e1-77c273d6b0fc.png) Cooked Frog Cuts
-* Obtained by smelting Frog Cuts or by cutting cooked frog legs at cutting board with a knife.
+* Created by smelting Frog Cuts or by cutting cooked frog legs at cutting board with a knife.
 * Suitable for feeding dogs.
 ### ![frog_soup](https://user-images.githubusercontent.com/124538120/217109214-3b022bc2-f1f0-4e55-9e1d-2b58247234fc.png) Frog Soup
 * Applies `Jump Boost (0:30)`
-* Obtained through cooking pot recipe.
+* Created from onion and frog legs/cuts at cooking pot.
 ### ![tomato_frog_soup](https://user-images.githubusercontent.com/124538120/217109232-b7050f8c-a687-4a49-8cfc-ef75d3dc5446.png) Tomato Frog Soup
 * Applies `Regeneration (0:10)`
 * Obtained by cooking pot recipe, or by smelting a tomato frog Bowl.
