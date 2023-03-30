@@ -19,7 +19,11 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Made from silver ingot, nugget and a stick at crafting table.
 
 ### ![image](https://user-images.githubusercontent.com/124538120/228839369-4defa711-c474-4a26-b21d-ee22c93428da.png) Lumiere Dust
+* Created by smashing lumiere shards with Silver Kitchen Hammer at a cutting board.
+* Can be used in cooking or for glowstone dust crafting recipe.
 ### ![image](https://user-images.githubusercontent.com/124538120/228839407-63cd8aa7-9fd7-41d7-b7e3-04c5b0b9f130.png) Allurite Dust
+* Created by smashing allurite shards with Silver Kitchen Hammer at a cutting board.
+* Can be used in cooking or for glow ink sac crafting recipe.
 
 ### ![image](https://user-images.githubusercontent.com/124538120/228838730-20ce385d-7db9-4d28-bd7c-01ca89f1f291.png) Cave Sandwich
 * Applies `Haste II (1:00)`
