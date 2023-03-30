@@ -56,7 +56,7 @@ Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Sh
 * `Rocket Killifish` can be turned into `Cod Slice`, `Bone Meal`, `Black Dye (10%)`, `Yellow Dye (10%)`. Requires any `Knife`.
 * `Raw/Cooked Frog Legs` can be turned into `2 Raw/Cooked Frog Cuts`, `Bone Meal`. Requires any `Knife`.
 
-# Possible Features:
+# Possible Features (Next Updates):
 * Mangrove Fruit Crate
 * Mangrove Pantry
 * New food item drops from Unnamed Animal creatures
