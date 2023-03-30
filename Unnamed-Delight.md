@@ -67,7 +67,8 @@ Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Sh
 # Possible Features (Next Updates):
 * Mangrove Fruit Crate
 * Mangrove Pantry
-* Mangrove Cake use forge:milk tag
-* Food item made from Blubber
+* Mangrove Cake recipe accept 'forge:milk tag'
+* Dragon Salad recipe accept farmers delight cabbage tag
 * Dried Mud Shard Knife
+* New food item made from blubber
 * New food item drops from Unnamed Animal creatures
