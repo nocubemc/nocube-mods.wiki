@@ -55,12 +55,11 @@ Made from Melon Slice, Apple, Sweet Berries, Mangrove Fruit, Wooden Bowl. Requir
 Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
 
 # Cutting Board Recipes
-![image](https://user-images.githubusercontent.com/124538120/228758823-dfedf013-6f66-4e7a-ad60-7644dd41068d.png) ![image](https://user-images.githubusercontent.com/124538120/228758845-d6ae6667-0bd2-416e-886e-d2d2767b433b.png)
+![image](https://user-images.githubusercontent.com/124538120/228764342-b743d0d0-895d-41be-9af6-7eceee2f3afa.png)
 
 
-![image](https://user-images.githubusercontent.com/124538120/228758314-3cfd5f0c-d64a-4a25-9b4d-eab3e4262463.png)
-![image](https://user-images.githubusercontent.com/124538120/228758375-1baddf19-a24e-48d4-b3e5-63253402d0d1.png)
-![image](https://user-images.githubusercontent.com/124538120/228758432-462540f1-a48d-4c30-82bb-01b9597c0b9e.png)
+
+
 
 * `Mud Block` can be turned into `4 Mud Balls`. Requires any `Shovel`.
 
