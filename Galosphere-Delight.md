@@ -52,8 +52,11 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Applies `Water Breathing (2:00)` and `Night Vision (2:00)`
 * Created from raw fish, pasta, golden lichen cordyceps and glow ink sac at cooking pot.
 ### ![image](https://user-images.githubusercontent.com/124538120/228839287-4d2e2f0a-953b-4a13-83c1-66ac7fc7ecec.png) Allurite Shimmer Drink
-
+* Applies `Night Vision (2:00)`
+* Created from allurite dust, sugar and glow ink sac at cooking pot. Served into a bottle.
 ### ![image](https://user-images.githubusercontent.com/124538120/228839325-d358dda1-2333-4de1-8617-e5107fe0fe6b.png) Lumiere Shimmer Drink
+* Applies `Glowing (1:00)`
+* Created from lumiere dust, glow berries and glowstone dust at cooking pot. Served into a bottle.
 ### ![image](https://user-images.githubusercontent.com/124538120/228840135-3d670a94-be76-4de0-9d81-87eb499f4dea.png) Spectral Soda
 * Applies `Invisibility (2:30)` and `Slow Falling (2:00)`.
 * Does not produce any particles
