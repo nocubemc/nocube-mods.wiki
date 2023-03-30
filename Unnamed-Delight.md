@@ -55,7 +55,7 @@ Made from Melon Slice, Apple, Sweet Berries, Mangrove Fruit, Wooden Bowl. Requir
 Has very high food stats. Made from Fried Prairie Chicken Egg, Cooked Musk Ox Shank, Any Milk. Requires `Cooking Pot`, served on `Wooden Bowl`.
 
 # Cutting Board Recipes
-![image](https://user-images.githubusercontent.com/124538120/228758823-dfedf013-6f66-4e7a-ad60-7644dd41068d.png) [image](https://user-images.githubusercontent.com/124538120/228758845-d6ae6667-0bd2-416e-886e-d2d2767b433b.png)
+![image](https://user-images.githubusercontent.com/124538120/228758823-dfedf013-6f66-4e7a-ad60-7644dd41068d.png) ![image](https://user-images.githubusercontent.com/124538120/228758845-d6ae6667-0bd2-416e-886e-d2d2767b433b.png)
 
 
 ![image](https://user-images.githubusercontent.com/124538120/228758314-3cfd5f0c-d64a-4a25-9b4d-eab3e4262463.png)
