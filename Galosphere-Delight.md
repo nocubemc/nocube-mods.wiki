@@ -3,11 +3,11 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 ## Items
 ### ![image](https://user-images.githubusercontent.com/124538120/228835517-1c14346f-dda8-4b78-aa03-65ce4e11c4b7.png) Lumiere Knife
 * Can be used for cutting board recipes.
-* Has 30% chance to inflict `Glowing (0:10)`on every strike.
+* Has 30% chance to inflict `Glowing (0:10)` on attack.
 * Made from lumiere shard and a stick at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/228836015-09fd9cb2-4a98-422d-9d60-164d9279cce3.png) Allurite Knife
 * Can be used for cutting board recipes (knife).
-* Has 30% chance to inflict `Poison (0:10)`on every strike.
+* Has 30% chance to inflict `Poison (0:10)` on attack.
 * Made from allurite shard and a stick at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/228836283-a29f40ef-913f-4449-8d0e-f95c82e49f14.png) Silver Knife
 * Can be used for cutting board recipes (knife).
@@ -71,7 +71,7 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Crafted from 9 golden lichen cordyceps
 * Can be converted back to golden lichen cordyceps
 
-# Recipes
+## Recipes
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
 ![image](https://user-images.githubusercontent.com/124538120/228850689-3fe5b03b-4723-4173-95c8-55141c3e2f90.png)
 ### ![image](https://user-images.githubusercontent.com/124538120/228773850-bf511599-2e19-438b-a54c-6afdb4fab7ac.png) Cooking
