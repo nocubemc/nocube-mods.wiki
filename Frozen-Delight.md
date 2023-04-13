@@ -35,13 +35,3 @@ Applies `Regeneration (0:08)` upon consumption. Made at `Crafting Table` from `B
 ![image](https://user-images.githubusercontent.com/124538120/228859998-f5c30fa5-3e5d-4cdb-84ab-4cc6e36dfc7f.png)
 ### ![image](https://user-images.githubusercontent.com/124538120/228860675-3d63996b-46c6-4541-af4d-2fab8fa01113.png) Smoking
 ![image](https://user-images.githubusercontent.com/124538120/228860430-0212f0b7-2e06-487c-8d14-cfc3ff8fa1b2.png)
-
-
-
-
-* `Compacted Snow Bricks` can be turned into `4 Compacted Snow Brick`. Requires `Cutting Board` and any `Pickaxe`.
-* `Compacted Snow Foundation` can be turned into `2 Compacted Snow Brick, 2 Snowballs`. Requires `Cutting Board` any `Pickaxe`.
-* `Chiloo Feather` can be turned into `1 Feather, 1 String(33%)`. Requires `Cutting Board` any `Shears`.
-* `Chiloo Feather Block` can be turned into `4 Chiloo Feather`. Requires `Cutting Board` any `Shears`.
-* `Chiloo Feather Covering` can be turned into `1 Chiloo Feather`. Requires `Cutting Board` any `Shears`.
-* `Pinecone` can be turned into `2 Pine Nuts, Spruce Saplin(10%), Tree Bark(25%)` Requires `Cutting Board` any `Shears`.
