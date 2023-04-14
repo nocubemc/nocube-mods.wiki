@@ -1,7 +1,7 @@
 [English Version](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(RU))
 ## 
 A mod that provides better compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere) by adding new useful features, quality of life recipes and tasty foods. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
-
+## 
 ## Items
 ### ![image](https://user-images.githubusercontent.com/124538120/228835517-1c14346f-dda8-4b78-aa03-65ce4e11c4b7.png) Lumiere Knife
 * Can be used for cutting board recipes.
