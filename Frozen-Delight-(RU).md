@@ -4,45 +4,46 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 
 ## Предметы
 ### ![ice_knife](https://user-images.githubusercontent.com/124538120/217683556-e74566e6-6679-4e32-87ca-e7fe1b0d41d0.png) Ледяной нож
-* Each attack has 30% chance to inflict `Slowness II (0:05)`.
-* Can be used for cutting board recipes.
-* Made from cut ice and a stick at crafting table.
+* Каждый удар имеет 30% шанс наложить `Медлительность II (0:05)`.
+* Подходит для рецептов на разделочной доске.
+* Создаётся из резного льда и палки на верстаке.
 ### ![truffle_pie_slice](https://user-images.githubusercontent.com/124538120/217683563-30050b21-1f19-48a8-b9ff-5e40a5a0d6c0.png) Ломтик трюфельного торта
-* Made by cutting chocolate truffle cake on cutting board.
-* Four slices can be combined back into a full cake.
+* Получается при разрезании торта на разделочной доске.
+* Четыре ломтика можно соединить в цельный торт.
 ### ![truffle_slice](https://user-images.githubusercontent.com/124538120/217683564-7014c8b9-c212-42ed-b19c-ea10ee9a0d0b.png) Кусочек трюфеля
-* Made by slicing truffle on a cutting board.
-* Can be used as a replacement of truffle in some recipes.
+* Получается при разрезании трюфеля.
+* Можно использовать вместо целого трюфеля в некоторых рецептах.
 ### ![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png) Замороженный кусочек трюфеля
-* Cannot be eaten until cooked.
-* Made by slicing frozen truffle on a cutting board.
-* Slice can be used as a replacement of frozen truffle in some recipes.
+* Нельзя съесть до тех пор, пока не приготовлен.
+* Получается при разрезании замороженного трюфеля.
+* Можно использовать вместо целого замороженного трюфеля в некоторых рецептах.
 ### ![shroomcicle](https://user-images.githubusercontent.com/124538120/217683561-6783b066-00c1-40cc-9ac1-fd4901d15d74.png) Трюфельное мороженое
-* Applies `Slow Falling (0:30)` and `Slowness II (0:08)`
-* Made from stick and frozen truffle / frozen truffle slice at crafting table.
+* Накладывает эффекты `Плавное падение (0:30)` и `Медлительность II (0:08)`
+* Создается из палки и замороженного трюфеля или его кусочка на верстаке.
 ### ![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png) Коктейль 'Дыхание зимы'
-* A drink that restores hunger.
-* Can be consumed by player even at full hunger bar.
-* Applies `Slow Falling (0:30)` and `Slowness II (0:08)`.
-* Made from frozen truffle / frozen truffle slice, snowball and sugar at cooking pot. Served on Milk Bottle.
+* Напиток, который восполняет голод.
+* Можно выпить даже имея полную шкалу сытости.
+* Накладывает эффект `Огнестойкость (0:30)` и тушит персонажа, если тот горит.
+* Снимает `Иссушение`.
+* Создаётся из замороженного трюфеля или его кусочка, снежка и сахара в котелке. Для сервировки требуется бутылка с молоком.
 ### ![truffle_stew](https://user-images.githubusercontent.com/124538120/217683567-eacae616-1637-40c4-a6a4-74d70e64e12c.png) Трюфельное рагу
-* Made from truffle / truffle slice and onion at cooking pot. Served on bowl.
+* Создаётся из трюфеля или его кусочка и лука в котелке. Сервируется в миску.
 ### ![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png) Спагетти с трюфелем
-* Made from truffle / truffle slice, pasta and tomato sauce at cooking pot. Served on bowl.
+* Создаётся из трюфеля или его кусочка, томатного соуса и пасты в котелке. Сервируется в миску.
 ### ![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png) Грибы по-королевски
-* Applies `Regeneration II (0:15)` and `Nausea (0:10)`
-* Made from truffle / truffle slice, red and brown mushroom colony at cooking pot. Served on bowl.
+* Накладывает эффекты `Регенерация II (0:15)` и `Тошнота (0:10)`
+* Создаётся из трюфеля или его кусочка, а также красной и коричневой грибной колонии в котелке. Сервируется в миску.
 ### ![image](https://user-images.githubusercontent.com/124538120/232134751-d78e8b5e-86ca-4cd9-b669-ab7e0115e32a.png) Кедровые орешки
-* Obtained from cutting a pinecone with shears at cutting board.
+* Получается при разрезании шишки ножницами на разделочной доске.
 ### ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png) Салат с кедровыми орешками
-* Applies `Regeneration (0:08)`.
-* Made from bowl, sweet berries and pine nuts at crafting table.
+* Накладывает эффект `Регенерация (0:08)`.
+* Создается из сладких ягод, миски и кедровых орешков на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/232135263-221d9213-94cd-43ef-a46c-3bb3b9cd0d6a.png) Картофель с трюфельным маслом
-* Applies `Resistance (0:20)`.
-* Made from baked potatoes, milk and truffle / truffle slice at cooking pot. Served on bowl.
+* Накладывает эффект `Сопротивление (0:20)`.
+* Создаётся из запеченного картофеля, молока и трюфеля или его кусочка в котелке. Сервируется в миску.
 ### ![image](https://user-images.githubusercontent.com/124538120/232135337-29b15a0c-c4c8-4055-96b7-603e39a3f31a.png) Овощной трюфельный суп
-* Applies `Regeneration II (0:05)`.
-* Made from truffle / truffle slice, onion and cabbage at cooking pot. Served on bowl.
+* Накладывает эффект `Регенерация II (0:05)`.
+* Создаётся из трюфеля или его кусочка, лука и капусты в котелке. Сервируется в миску.
 
 ## Блоки
 ### ![image](https://user-images.githubusercontent.com/124538120/232136569-7ae31196-ecb0-49f4-ae73-53a955cb8311.png) Ящик трюфелей
