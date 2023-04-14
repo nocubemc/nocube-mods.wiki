@@ -1,6 +1,6 @@
 [English Version](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(RU))
 ## 
-Мод, улучшающий совместимость [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) и [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere), а также добавляющий новые полезные рецепты и блюда. Используйте [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) чтобы видеть рецепты внутри игры, а [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) чтобы видеть характеристики еды.
+Мод, улучшающий совместимость [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) и [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere), а также добавляющий новые полезные рецепты и блюда. Используйте [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) чтобы смотреть рецепты внутри игры, а [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) чтобы видеть характеристики еды.
 
 ## Предметы
 ### ![image](https://user-images.githubusercontent.com/124538120/228835517-1c14346f-dda8-4b78-aa03-65ce4e11c4b7.png) Люмьеровый нож
