@@ -18,22 +18,22 @@
 ### ![image](https://user-images.githubusercontent.com/124538120/228836722-a8b6aeba-beab-4d4b-b53c-68d858901c9e.png) Серебряный кухонный молоток
 * Сгодится и как кирка, и как оружие.
 * Можно использовать для рецептов на разделочной доске в качестве кирки. Также имеет [unique recipes](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(RU)#Рецепты) that can be done only with this item.
-* Deals `3.0 Hearts` of additional damage to skeletons and wither skeletons (except wither boss).
-* Made from silver ingot, nugget and a stick at crafting table.
+* Наносит `3.0 сердца` дополнительного урона по скелетам и визер-скелетам (не считая босса иссушителя).
+* Создается из серебряного слитка, самородка и палки на верстаке.
 
 ### ![image](https://user-images.githubusercontent.com/124538120/228839369-4defa711-c474-4a26-b21d-ee22c93428da.png) Люмьеровая пыль
-* Created by smashing lumiere shards with Silver Kitchen Hammer at a cutting board.
-* Can be used in cooking or for glowstone dust crafting recipe.
+* Создается при разбивании осколков серебряным кухонным молотком на разделочной доске.
+* Может пригодиться для готовки или изготовления светопыли.
 ### ![image](https://user-images.githubusercontent.com/124538120/228839407-63cd8aa7-9fd7-41d7-b7e3-04c5b0b9f130.png) Аллуритовая пыль
-* Created by smashing allurite shards with Silver Kitchen Hammer at a cutting board.
-* Can be used in cooking or for glow ink sac crafting recipe.
+* Создается при разбивании осколков серебряным кухонным молотком на разделочной доске.
+* Может пригодиться для готовки или изготовления светящегося чернильного мешка.
 
 ### ![image](https://user-images.githubusercontent.com/124538120/228838730-20ce385d-7db9-4d28-bd7c-01ca89f1f291.png) Пещерный сэндвич
-* Applies `Haste II (1:00)`
-* Created from glow berries, lichen cordyceps and bread at crafting table.
+* Накладывает эффект `Спешка II (1:00)`
+* Создается из светящихся ягод, корней лишайника и хлеба на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/228838771-f0f7238a-3858-4c01-9ad9-81b50682f101.png) Пещерный салат
-* Applies `Haste (2:30)`
-* Created from glow berries, lichen roots and a bowl at crafting table.
+* Накладывает эффект `Спешка (2:30)`
+* Создается из светящихся ягод, корней лишайника и миски на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/228838894-665e9ea6-89e9-46da-8195-d6af7cfca4bb.png) Lumiere Shimmer Cake
 * Applies `Glowing (2:00)`
 * Created from milk, pie crust, glow berries, lumiere dust and shard at crafting table.
