@@ -4,38 +4,38 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 
 ## Предметы
 ### ![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png) Кусочки мяса лягушки
-* Created by cutting frog legs at cutting board with a knife.
-* Can be eaten raw or cooked.
-* Suitable for feeding dogs.
+* Получаются при нарезании лягушачьих лапок ножом на разделочной доске.
+* Можно есть сырыми или приготовить.
+* Подходящая еда для собак.
 ### ![cooked_frog_cuts](https://user-images.githubusercontent.com/124538120/217109205-c1f7eb50-2474-4037-b9e1-77c273d6b0fc.png) Жареные кусочки мяса лягушки
-* Created by smelting frog cuts or by cutting cooked frog legs at cutting board with a knife.
-* Suitable for feeding dogs.
+* Получаются при готовке лягушачьих лапок или нарезании их ножом на разделочной доске.
+* Подходящая еда для собак.
 ### ![frog_soup](https://user-images.githubusercontent.com/124538120/217109214-3b022bc2-f1f0-4e55-9e1d-2b58247234fc.png) Суп из лягушки
-* Applies `Jump Boost (0:30)`
+* Накладывает эффект `Прыгучесть (0:30)`
 * Created from onion and frog legs/cuts at cooking pot.
 ### ![tomato_frog_soup](https://user-images.githubusercontent.com/124538120/217109232-b7050f8c-a687-4a49-8cfc-ef75d3dc5446.png) Томатный суп из лягушки
-* Applies `Regeneration (0:10)`
+* Накладывает эффект `Регенерация (0:10)`
 * Created from frog legs/cuts and tomato at cooking pot, or by smelting a tomato frog bowl.
 ### ![crispy_fish_dish](https://user-images.githubusercontent.com/124538120/217109206-f71966d6-33ea-4fb8-95bd-6abfd038da54.png) Хрустящее рыбное блюдо
 * Created from elephantnose fish, carrot and a pumpking slice at cooking pot.
 ### ![midnight_soup](https://user-images.githubusercontent.com/124538120/217109226-d78ca677-3f8a-4770-8230-5a27e38d39da.png) Полночный суп
-* Applies `Night Vision (1:20)`
+* Накладывает эффект `Ночное зрение (1:20)`
 * Created from pasta, rice and flaslight fish at cooking pot.
 ### ![dragon_salad](https://user-images.githubusercontent.com/124538120/217109207-7c0da06d-c69b-445e-987e-98058b158996.png) Драконий салат
-* Applies `Fire Resistance (0:30)`
+* Накладывает эффект `Огнестойкость (0:30)`
 * Created from cabbage, cactus and leafy seadragon at cooking pot.
 ### ![potato_fries](https://user-images.githubusercontent.com/124538120/217109229-e73f17c1-c9f8-492b-9c1b-502efe1b0528.png) Картофель фри
-* Applies `Speed II (0:15)`
+* Накладывает эффект `Скорость II (0:15)`
 * Created from potatoes and salt at cooking pot.
 ### ![caviar_sandwich](https://user-images.githubusercontent.com/124538120/217109202-beb05d16-b36b-4235-840e-71f835074eca.png) Бутерброд с икрой
 * Two sandwiches are made from bread and frog eggs at crafting table.
 ### ![mangrove_cookie](https://user-images.githubusercontent.com/124538120/217109221-c354357a-d1f7-47ce-87c3-a7f6730d0bdc.png) Мангровое печенье
 * Eight cookies are made from mangrove fruit, wheat and sugar at crafting table.
 ### ![mangrove_cake](https://user-images.githubusercontent.com/124538120/217109216-cd4918f9-3778-4117-acd5-d6d8fff13b00.png) Мангровый желейный торт
-* Applies `Absorption III (0:40)`
+* Накладывает эффект `Поглощение III (0:40)`
 * Created from wheat, mangrove fruits, pie crust, honey, milk and sugar at crafting table.
 ### ![mangrove_cake_slice](https://user-images.githubusercontent.com/124538120/217109219-54c0a7cb-e699-40b2-a291-115802660370.png) Кусочек мангрового желейного торта
-* Applies `Absorption III (0:10)`
+* Накладывает эффект `Поглощение III (0:10)`
 * Four slices are created by cutting a mangrove jelly cake. These can be combined back into a full cake at crafting table.
 ### ![mangrove_juice](https://user-images.githubusercontent.com/124538120/217109223-7ec5be89-0b52-44dc-a74a-7fd6a90b8dff.png) Мангровый сок
 * Restores health by applying `Regeneration III (0:10)`
@@ -51,7 +51,7 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 ### ![tropical_salad](https://user-images.githubusercontent.com/124538120/217109233-930607cf-e165-46c5-a561-e3d08c8e3cb7.png) Тропический салат
 * Created from sweet berries, melon slice, apple, mangrove fruit and a bowl at crafting table.
 ### ![mega_breakfast](https://user-images.githubusercontent.com/124538120/217109224-fd3bd00f-327d-4a2c-88e2-17f5592348da.png) Мега-завтрак
-* Has very high food stats. 
+* Имеет очень высокие характеристики еды.
 * Created from fried prairie chicken egg, cooked musk ox shank and milk at cooking pot.
 
 # Рецепты
