@@ -20,7 +20,7 @@
 ### Farmer's Delight [Addons]
 * [Unnamed Delight](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight-(EN))
 * [Galosphere Delight](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(EN))
-* Frozen Delight
+* [Frozen Delight] (https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(EN))
 * [Farmer's Compats](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats)
 * Gobber Delight
 ![icon_iron_hoe](https://user-images.githubusercontent.com/124538120/217132059-04d98f7c-4607-4b06-a438-e37ea06fb019.png) 
