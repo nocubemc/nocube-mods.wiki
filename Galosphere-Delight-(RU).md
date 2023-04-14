@@ -56,15 +56,15 @@
 * Created from raw fish, pasta, golden lichen cordyceps and glow ink sac at cooking pot.
 ### ![image](https://user-images.githubusercontent.com/124538120/228839287-4d2e2f0a-953b-4a13-83c1-66ac7fc7ecec.png) Напиток с аллуритовым шиммером
 * Накладывает эффект `Ночное зрение (2:00)`
-* Created from allurite dust, sugar and glow ink sac at cooking pot. Served into a bottle.
+* Создается из аллуритовой пыли, сахара, золотого кордицепса и светящегося чернильного мешка в котелке. Для сервировки нужна бутылочка.
 ### ![image](https://user-images.githubusercontent.com/124538120/228839325-d358dda1-2333-4de1-8617-e5107fe0fe6b.png) Напиток с люмьеровым шиммером
 * Накладывает эффект `Свечение (1:00)`
-* Created from lumiere dust, glow berries and glowstone dust at cooking pot. Served into a bottle.
+* Создается из люмьеровой пыли, светящихся ягод и светопыли в котелке. Для сервировки нужна бутылочка.
 ### ![image](https://user-images.githubusercontent.com/124538120/228840135-3d670a94-be76-4de0-9d81-87eb499f4dea.png) Спектральная содовая
 * Накладывает эффекты `Невидимость (2:30)` и `Плавное падение (2:00)`.
 * Не создаёт частиц зелья
 * Можете считать это 'истинным зельем невидимости'
-* Создаётся из сладких ягод, ломтика арбуза, сахара и серебряного самородка в котелке. Сервируется в Бутылку со спектром.
+* Создаётся из сладких ягод, ломтика арбуза, сахара и серебряного самородка в котелке. Для сервировки требуется Бутылка со спектром.
 
 ## Блоки
 ### ![image](https://user-images.githubusercontent.com/124538120/228837774-a27db649-16ee-4699-b891-548c4bf8bba2.png) Ящик лишайного кордицепса
