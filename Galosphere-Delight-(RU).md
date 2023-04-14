@@ -4,20 +4,20 @@
 
 ## Предметы
 ### ![image](https://user-images.githubusercontent.com/124538120/228835517-1c14346f-dda8-4b78-aa03-65ce4e11c4b7.png) Люмьеровый нож
-* Can be used for cutting board recipes.
-* Has 30% chance to inflict `Glowing (0:10)` on attack.
-* Made from lumiere shard and a stick at crafting table.
+* Можно использовать для рецептов на разделочной доске.
+* Имеет 30% шанс наложить `Свечение (0:10)` при ударе.
+* Создается из осколка люмьера и палки на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/228836015-09fd9cb2-4a98-422d-9d60-164d9279cce3.png) Аллуритовый нож
-* Can be used for cutting board recipes (knife).
-* Has 30% chance to inflict `Poison (0:10)` on attack.
-* Made from allurite shard and a stick at crafting table.
+* Можно использовать для рецептов на разделочной доске.
+* Имеет 30% шанс наложить `Отравление (0:10)` при ударе.
+* Создается из осколка аллурита и палки на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/228836283-a29f40ef-913f-4449-8d0e-f95c82e49f14.png) Серебряный нож
-* Can be used for cutting board recipes (knife).
+* Можно использовать для рецептов на разделочной доске.
 * Deals `3.0 Hearts` of additional damage to creepers.
 * Made from silver ingot and a stick at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/228836722-a8b6aeba-beab-4d4b-b53c-68d858901c9e.png) Серебряный кухонный молоток
 * Acts as pickaxe and a weapon.
-* Can be used for cutting board recipes (pickaxe). Has also [unique recipes](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight#recipes) that can be done only with this item.
+* Можно использовать для рецептов на разделочной доске в качестве кирки. Has also [unique recipes](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight#recipes) that can be done only with this item.
 * Deals `3.0 Hearts` of additional damage to skeletons and wither skeletons (except wither boss).
 * Made from silver ingot, nugget and a stick at crafting table.
 
