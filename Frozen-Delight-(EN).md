@@ -26,17 +26,23 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Applies `Slow Falling (0:30)` and `Slowness II (0:08)`.
 * Made from frozen truffle / frozen truffle slice, snowball and sugar at cooking pot. Served on Milk Bottle.
 ### ![truffle_stew](https://user-images.githubusercontent.com/124538120/217683567-eacae616-1637-40c4-a6a4-74d70e64e12c.png) Truffle Stew
-* Made from truffle / truffle slice and onion at cooking pot.
+* Made from truffle / truffle slice and onion at cooking pot. Served on bowl.
 ### ![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png) Truffle Spaghetti
-* Made from truffle / truffle slice, pasta and tomato sauce at cooking pot.
+* Made from truffle / truffle slice, pasta and tomato sauce at cooking pot. Served on bowl.
 ### ![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png) Royal Mushroom Dish
 * Applies `Regeneration II (0:15)` and `Nausea (0:10)`
-* Made from truffle/truffle slice, red mushroom colony, brown mushroom colony at cooking pot.
+* Made from truffle / truffle slice, red and brown mushroom colony at cooking pot. Served on bowl.
 ### ![image](https://user-images.githubusercontent.com/124538120/232134751-d78e8b5e-86ca-4cd9-b669-ab7e0115e32a.png) Pine Nuts
 * Obtained from cutting a pinecone with shears at cutting board.
 ### ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png) Pine Nut Salad
 * Applies `Regeneration (0:08)`.
 * Made from bowl, sweet berries and pine nuts at crafting table.
+### ![image](https://user-images.githubusercontent.com/124538120/232135263-221d9213-94cd-43ef-a46c-3bb3b9cd0d6a.png) Potato with Truffle Oil
+* Applies `Resistance (0:20)`.
+* Made from baked potatoes, milk and truffle / truffle slice at cooking pot. Served on bowl.
+### ![image](https://user-images.githubusercontent.com/124538120/232135337-29b15a0c-c4c8-4055-96b7-603e39a3f31a.png) Vegetable Truffle Soup
+* Applies `Regeneration II (0:05)`.
+* Made from truffle / truffle slice, onion and cabbage at cooking pot. Served on bowl.
 
 ## Recipes
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
