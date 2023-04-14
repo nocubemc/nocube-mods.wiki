@@ -15,7 +15,7 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Can be used as a replacement of truffle in some recipes.
 ### ![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png) Frozen Truffle Slice
 * Cannot be eaten until cooked.
-* Made by slicing frozen truffle on a cutting board.
+* Made by smashing frozen truffle with a pickaxe on a cutting board.
 * Slice can be used as a replacement of frozen truffle in some recipes.
 ### ![shroomcicle](https://user-images.githubusercontent.com/124538120/217683561-6783b066-00c1-40cc-9ac1-fd4901d15d74.png) Shroomcicle
 * Applies `Slow Falling (0:30)` and `Slowness II (0:08)`
