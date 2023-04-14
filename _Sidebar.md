@@ -19,7 +19,7 @@
 
 ### Farmer's Delight [Addons]
 * ![icon_mega_breakfast](https://user-images.githubusercontent.com/124538120/217132146-5e76c54d-4dc4-407d-9b1b-37966a70ed6e.png) [Unnamed Delight](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight)
-* ![image](https://user-images.githubusercontent.com/124538120/228842302-167a0b98-08bd-4490-b741-ac100eac6a59.png) [Galosphere Delight](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight)
+* ![image](https://user-images.githubusercontent.com/124538120/228842302-167a0b98-08bd-4490-b741-ac100eac6a59.png) [Galosphere Delight](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(EN))
 * Frozen Delight
 * ![icon_iron_hoe](https://user-images.githubusercontent.com/124538120/217132059-04d98f7c-4607-4b06-a438-e37ea06fb019.png) [Farmer's Compats](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats)
 * Gobber Delight
