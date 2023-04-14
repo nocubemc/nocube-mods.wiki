@@ -61,12 +61,3 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 ![image](https://user-images.githubusercontent.com/124538120/228766275-9a38460a-526f-4091-b1e9-f08e1d9e108f.png)
 ### ![image](https://user-images.githubusercontent.com/124538120/228774002-6ec397f4-a288-4227-a02c-1e1888b0d4d3.png) Smelting / Smoking / Campfire Cooking
 ![image](https://user-images.githubusercontent.com/124538120/228770205-d1dde697-94ee-4431-a724-53ed484b7d86.png)
-
-# Possible Features (Next Updates):
-* Mangrove Fruit Crate
-* Mangrove Pantry
-* Mangrove Cake recipe accept `forge milk tag`
-* Dragon Salad recipe accept farmers delight `cabbage tag`
-* Dried Mud Shard Knife
-* New food item made from blubber
-* New food item drops from Unnamed Animal creatures
