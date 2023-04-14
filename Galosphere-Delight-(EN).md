@@ -62,17 +62,17 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Created from lumiere dust, glow berries and glowstone dust at cooking pot. Served into a bottle.
 ### ![image](https://user-images.githubusercontent.com/124538120/228840135-3d670a94-be76-4de0-9d81-87eb499f4dea.png) Spectral Soda
 * Applies `Invisibility (2:30)` and `Slow Falling (2:00)`.
-* Does not produce any particles
-* Think of it as of 'true invivibility potion'
-* Created from sweet berries, melon slice, sugar and silver nugget at cooking pot. Served into a bottle with Spectre inside.
+* Does not produce any particles.
+* Think of it as of 'true invisibility potion'.
+* Created from sweet berries, melon slice, sugar and silver nugget at cooking pot. Served into a spectre bottle.
 
 ## Blocks
 ### ![image](https://user-images.githubusercontent.com/124538120/228837774-a27db649-16ee-4699-b891-548c4bf8bba2.png) Lichen Cordyceps Crate
-* Crafted from 9 lichen cordyceps
-* Can be converted back to lichen cordyceps
+* Crafted from 9 lichen cordyceps.
+* Can be converted back to lichen cordyceps.
 ### ![image](https://user-images.githubusercontent.com/124538120/228837932-96d51678-abec-48cc-a95f-b59d6ab782e6.png) Golden Lichen Cordyceps Crate
-* Crafted from 9 golden lichen cordyceps
-* Can be converted back to golden lichen cordyceps
+* Crafted from 9 golden lichen cordyceps.
+* Can be converted back to golden lichen cordyceps.
 
 ## Recipes
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
