@@ -1,5 +1,5 @@
 Welcome to `NoCube's Mods Wiki`. Here you can find detailed info about all [my minecraft projects](https://www.curseforge.com/members/nocubeyt/projects). Use slidebar on the right to navigate between mods and their pages.
 Different tools and programs were used for mod making.
-* `Mods` are made with [MCreator](https://mcreator.net/) with some custom coding/editing.
-* `Pixel art` is made with [PaintNet](https://www.getpaint.net/index.html)
-* `Models` are made with [Blockbench](https://www.blockbench.net/)
+* `Mods` are made with [MCreator](https://mcreator.net/) + minor java programming and/or code editing.
+* `Textures/sprites` are made with [PaintNet](https://www.getpaint.net/index.html).
+* `Models` are made with [Blockbench](https://www.blockbench.net/).
