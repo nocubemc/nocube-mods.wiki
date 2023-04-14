@@ -3,46 +3,54 @@
 A mod that provides better compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Frozen Up](https://www.curseforge.com/minecraft/mc-mods/frozen-up) by adding new useful features, quality of life recipes and tasty foods. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to check recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 
 ## Предметы
-### ![ice_knife](https://user-images.githubusercontent.com/124538120/217683556-e74566e6-6679-4e32-87ca-e7fe1b0d41d0.png) Ice Knife
+### ![ice_knife](https://user-images.githubusercontent.com/124538120/217683556-e74566e6-6679-4e32-87ca-e7fe1b0d41d0.png) Ледяной нож
 * Each attack has 30% chance to inflict `Slowness II (0:05)`.
 * Can be used for cutting board recipes.
 * Made from cut ice and a stick at crafting table.
-### ![truffle_pie_slice](https://user-images.githubusercontent.com/124538120/217683563-30050b21-1f19-48a8-b9ff-5e40a5a0d6c0.png) Slice of Chocolate Truffle Cake
+### ![truffle_pie_slice](https://user-images.githubusercontent.com/124538120/217683563-30050b21-1f19-48a8-b9ff-5e40a5a0d6c0.png) Ломтик трюфельного торта
 * Made by cutting chocolate truffle cake on cutting board.
 * Four slices can be combined back into a full cake.
-### ![truffle_slice](https://user-images.githubusercontent.com/124538120/217683564-7014c8b9-c212-42ed-b19c-ea10ee9a0d0b.png) Truffle Slice
+### ![truffle_slice](https://user-images.githubusercontent.com/124538120/217683564-7014c8b9-c212-42ed-b19c-ea10ee9a0d0b.png) Кусочек трюфеля
 * Made by slicing truffle on a cutting board.
 * Can be used as a replacement of truffle in some recipes.
-### ![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png) Frozen Truffle Slice
+### ![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png) Замороженный кусочек трюфеля
 * Cannot be eaten until cooked.
 * Made by slicing frozen truffle on a cutting board.
 * Slice can be used as a replacement of frozen truffle in some recipes.
-### ![shroomcicle](https://user-images.githubusercontent.com/124538120/217683561-6783b066-00c1-40cc-9ac1-fd4901d15d74.png) Shroomcicle
+### ![shroomcicle](https://user-images.githubusercontent.com/124538120/217683561-6783b066-00c1-40cc-9ac1-fd4901d15d74.png) Трюфельное мороженое
 * Applies `Slow Falling (0:30)` and `Slowness II (0:08)`
 * Made from stick and frozen truffle / frozen truffle slice at crafting table.
-### ![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png) 'Breath of the Winter' Cocktail
+### ![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png) Коктейль 'Дыхание зимы'
 * A drink that restores hunger.
 * Can be consumed by player even at full hunger bar.
 * Applies `Slow Falling (0:30)` and `Slowness II (0:08)`.
 * Made from frozen truffle / frozen truffle slice, snowball and sugar at cooking pot. Served on Milk Bottle.
-### ![truffle_stew](https://user-images.githubusercontent.com/124538120/217683567-eacae616-1637-40c4-a6a4-74d70e64e12c.png) Truffle Stew
+### ![truffle_stew](https://user-images.githubusercontent.com/124538120/217683567-eacae616-1637-40c4-a6a4-74d70e64e12c.png) Трюфельное рагу
 * Made from truffle / truffle slice and onion at cooking pot. Served on bowl.
-### ![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png) Truffle Spaghetti
+### ![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png) Спагетти с трюфелем
 * Made from truffle / truffle slice, pasta and tomato sauce at cooking pot. Served on bowl.
-### ![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png) Royal Mushroom Dish
+### ![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png) Грибы по-королевски
 * Applies `Regeneration II (0:15)` and `Nausea (0:10)`
 * Made from truffle / truffle slice, red and brown mushroom colony at cooking pot. Served on bowl.
-### ![image](https://user-images.githubusercontent.com/124538120/232134751-d78e8b5e-86ca-4cd9-b669-ab7e0115e32a.png) Pine Nuts
+### ![image](https://user-images.githubusercontent.com/124538120/232134751-d78e8b5e-86ca-4cd9-b669-ab7e0115e32a.png) Кедровые орешки
 * Obtained from cutting a pinecone with shears at cutting board.
-### ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png) Pine Nut Salad
+### ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png) Салат с кедровыми орешками
 * Applies `Regeneration (0:08)`.
 * Made from bowl, sweet berries and pine nuts at crafting table.
-### ![image](https://user-images.githubusercontent.com/124538120/232135263-221d9213-94cd-43ef-a46c-3bb3b9cd0d6a.png) Potato with Truffle Oil
+### ![image](https://user-images.githubusercontent.com/124538120/232135263-221d9213-94cd-43ef-a46c-3bb3b9cd0d6a.png) Картофель с трюфельным маслом
 * Applies `Resistance (0:20)`.
 * Made from baked potatoes, milk and truffle / truffle slice at cooking pot. Served on bowl.
-### ![image](https://user-images.githubusercontent.com/124538120/232135337-29b15a0c-c4c8-4055-96b7-603e39a3f31a.png) Vegetable Truffle Soup
+### ![image](https://user-images.githubusercontent.com/124538120/232135337-29b15a0c-c4c8-4055-96b7-603e39a3f31a.png) Овощной трюфельный суп
 * Applies `Regeneration II (0:05)`.
 * Made from truffle / truffle slice, onion and cabbage at cooking pot. Served on bowl.
+
+## Блоки
+### ![image](https://user-images.githubusercontent.com/124538120/232136569-7ae31196-ecb0-49f4-ae73-53a955cb8311.png) Ящик трюфелей
+* Создаётся из 9 трюфелей
+* Можно разобрать назад на трюфели
+### ![image](https://user-images.githubusercontent.com/124538120/232136601-12c5eaa3-e907-4a4f-bbef-c06bb5466496.png) Ящик замороженных трюфелей
+* Создаётся из 9 замороженных трюфелей
+* Можно разобрать назад на замороженные трюфели
 
 ## Рецепты
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Разделочная доска
