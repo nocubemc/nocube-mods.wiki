@@ -1,37 +1,37 @@
 [English Version](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(RU))
 ## 
-A mod that provides better compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere) by adding new useful features, quality of life recipes and tasty foods. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
+Мод улучшающий совместимость [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) и [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere), а также добавляющий новые полезные рецепты и блюда. Используйте [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) чтобы видеть рецепты внутри игры, а [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) чтобы смотреть характеристики еды.
 
-## Items
-### ![image](https://user-images.githubusercontent.com/124538120/228835517-1c14346f-dda8-4b78-aa03-65ce4e11c4b7.png) Lumiere Knife
+## Предметы
+### ![image](https://user-images.githubusercontent.com/124538120/228835517-1c14346f-dda8-4b78-aa03-65ce4e11c4b7.png) Люмьеровый нож
 * Can be used for cutting board recipes.
 * Has 30% chance to inflict `Glowing (0:10)` on attack.
 * Made from lumiere shard and a stick at crafting table.
-### ![image](https://user-images.githubusercontent.com/124538120/228836015-09fd9cb2-4a98-422d-9d60-164d9279cce3.png) Allurite Knife
+### ![image](https://user-images.githubusercontent.com/124538120/228836015-09fd9cb2-4a98-422d-9d60-164d9279cce3.png) Аллуритовый нож
 * Can be used for cutting board recipes (knife).
 * Has 30% chance to inflict `Poison (0:10)` on attack.
 * Made from allurite shard and a stick at crafting table.
-### ![image](https://user-images.githubusercontent.com/124538120/228836283-a29f40ef-913f-4449-8d0e-f95c82e49f14.png) Silver Knife
+### ![image](https://user-images.githubusercontent.com/124538120/228836283-a29f40ef-913f-4449-8d0e-f95c82e49f14.png) Серебряный нож
 * Can be used for cutting board recipes (knife).
 * Deals `3.0 Hearts` of additional damage to creepers.
 * Made from silver ingot and a stick at crafting table.
-### ![image](https://user-images.githubusercontent.com/124538120/228836722-a8b6aeba-beab-4d4b-b53c-68d858901c9e.png) Silver Kitchen Hammer
+### ![image](https://user-images.githubusercontent.com/124538120/228836722-a8b6aeba-beab-4d4b-b53c-68d858901c9e.png) Серебряный кухонный молоток
 * Acts as pickaxe and a weapon.
 * Can be used for cutting board recipes (pickaxe). Has also [unique recipes](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight#recipes) that can be done only with this item.
 * Deals `3.0 Hearts` of additional damage to skeletons and wither skeletons (except wither boss).
 * Made from silver ingot, nugget and a stick at crafting table.
 
-### ![image](https://user-images.githubusercontent.com/124538120/228839369-4defa711-c474-4a26-b21d-ee22c93428da.png) Lumiere Dust
+### ![image](https://user-images.githubusercontent.com/124538120/228839369-4defa711-c474-4a26-b21d-ee22c93428da.png) Люмьеровая пыль
 * Created by smashing lumiere shards with Silver Kitchen Hammer at a cutting board.
 * Can be used in cooking or for glowstone dust crafting recipe.
-### ![image](https://user-images.githubusercontent.com/124538120/228839407-63cd8aa7-9fd7-41d7-b7e3-04c5b0b9f130.png) Allurite Dust
+### ![image](https://user-images.githubusercontent.com/124538120/228839407-63cd8aa7-9fd7-41d7-b7e3-04c5b0b9f130.png) Аллуритовая пыль
 * Created by smashing allurite shards with Silver Kitchen Hammer at a cutting board.
 * Can be used in cooking or for glow ink sac crafting recipe.
 
-### ![image](https://user-images.githubusercontent.com/124538120/228838730-20ce385d-7db9-4d28-bd7c-01ca89f1f291.png) Cave Sandwich
+### ![image](https://user-images.githubusercontent.com/124538120/228838730-20ce385d-7db9-4d28-bd7c-01ca89f1f291.png) Пещерный сэндвич
 * Applies `Haste II (1:00)`
 * Created from glow berries, lichen cordyceps and bread at crafting table.
-### ![image](https://user-images.githubusercontent.com/124538120/228838771-f0f7238a-3858-4c01-9ad9-81b50682f101.png) Cave Salad
+### ![image](https://user-images.githubusercontent.com/124538120/228838771-f0f7238a-3858-4c01-9ad9-81b50682f101.png) Пещерный салат
 * Applies `Haste (2:30)`
 * Created from glow berries, lichen roots and a bowl at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/228838894-665e9ea6-89e9-46da-8195-d6af7cfca4bb.png) Lumiere Shimmer Cake
