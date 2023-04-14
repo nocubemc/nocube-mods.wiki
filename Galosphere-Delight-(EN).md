@@ -19,7 +19,7 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Acts as pickaxe and a weapon.
 * Can be used for cutting board recipes (pickaxe). Has also [unique recipes](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight#recipes) that can be done only with this item.
 * Deals `3.0 Hearts` of additional damage to skeletons and wither skeletons (except wither boss).
-* Made from silver ingot, nugget and a stick at crafting table.
+* Made from silver ingots, nugget and a stick at crafting table.
 
 ### ![image](https://user-images.githubusercontent.com/124538120/228839369-4defa711-c474-4a26-b21d-ee22c93428da.png) Lumiere Dust
 * Created by smashing lumiere shards with Silver Kitchen Hammer at a cutting board.
