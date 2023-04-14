@@ -2,29 +2,38 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 
 ## Items
 ### ![ice_knife](https://user-images.githubusercontent.com/124538120/217683556-e74566e6-6679-4e32-87ca-e7fe1b0d41d0.png) Ice Knife
-* Each attack has 30% chance to inflict `Slowness II (0:05)` on attack.
+* Each attack has 30% chance to inflict `Slowness II (0:05)`.
 * Can be used for cutting board recipes.
 * Made from cut ice and a stick at crafting table.
 ### ![truffle_pie_slice](https://user-images.githubusercontent.com/124538120/217683563-30050b21-1f19-48a8-b9ff-5e40a5a0d6c0.png) Slice of Chocolate Truffle Cake
-Made by cutting `Chocolate Truffle Cake` on a cutting board with `Any Knife`. Four slices can be combined back into full cake at `Crafting Table`.
+* Made by cutting `Chocolate Truffle Cake` on a cutting board with a knife
+* Four slices can be combined back into full cake at crafting table.
 ### ![truffle_slice](https://user-images.githubusercontent.com/124538120/217683564-7014c8b9-c212-42ed-b19c-ea10ee9a0d0b.png) Truffle Slice
-2 Slices are made by cutting a `Truffle` on a cutting board with `Any Knife`. Can be used as a replacement of `Truffle` in `Cooking Pot` recipes.
+* Two slices are made by cutting a truffle on a cutting board with a knife.
+* Can be used as a replacement of truffle in some recipes.
 ### ![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png) Frozen Truffle Slice
-Cannot be eaten. 2 Slices are made by cutting a `Frozen Truffle` on a cutting board with `Any Knife`. Cutting additionally produces one `Snowball`. Slice can be used as a replacement of `Frozen Truffle` in `Cooking Pot` recipes or smelted in `Smoker` into a `Truffle Slice`.
+* Cannot be eaten until cooked in Smoker.
+* Two slices are made by cutting a frozen truffle on a cutting board with a knife. Cutting additionally produces one snowball. 
+* Slice can be used as a replacement of frozen truffle in some recipes.
 ### ![shroomcicle](https://user-images.githubusercontent.com/124538120/217683561-6783b066-00c1-40cc-9ac1-fd4901d15d74.png) Shroomcicle
-Applies `Slow Falling (0:30)` and `Slowness II (0:08)` upon eating. Made at `Crafting Table` from `Stick and Frozen Truffle`.
+* Applies `Slow Falling (0:30)` and `Slowness II (0:08)`
+* Made at from stick and frozen truffle at crafting table.
 ### ![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png) 'Breath of the Winter' Cocktail
-A drink that restores hunger, can be used by player even at full hunger. Applies `Slow Falling (0:30)` and `Slowness II (0:08)` upon consumption. Made at `Cooking Pot` from `Frozen Truffle, Snowball and Sugar`.
+* A drink that restores hunger, can be used by player even at full hunger.
+* Applies `Slow Falling (0:30)` and `Slowness II (0:08)`
+* Made from frozen truffle, snowball and sugar at cooking pot.
 ### ![truffle_stew](https://user-images.githubusercontent.com/124538120/217683567-eacae616-1637-40c4-a6a4-74d70e64e12c.png) Truffle Stew
-A drink that restores hunger, can be used by player even at full hunger. Applies `Slow Falling (0:30)` and `Slowness II (0:08)` upon consumption. Made at `Cooking Pot` from `Frozen Truffle, Snowball and Sugar`. `Frozen Truffle Slice` can be used in this recipe.
+* Food
 ### ![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png) Truffle Spaghetti
-A medium food item. Made at `Cooking Pot` from `2 Truffle and Onion`. `Truffle Slice` can be used in this recipe.
+* Made at from truffle / truffle slice and onion at cooking pot.
 ### ![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png) Royal Mushroom Dish
-Applies `Regeneration II (0:15)` and `Nausea (0:10)` upon consumption. Made at `Cooking Pot` from `Truffle, Red Mushroom Colony, Brown Mushroom Colony`. `Truffle Slice` can be used in this recipe.
+* Applies `Regeneration II (0:15)` and `Nausea (0:10)`
+* Made at cooking pot from truffle/truffle slice, red mushroom colony, brown mushroom colony.
 ### ![pine_nuts](https://user-images.githubusercontent.com/124538120/217683557-d764a98a-e015-4ed9-a251-5b6553fb198a.png) Pine Nuts
-Obtained from cutting a `Pinecone` with `Shears` at a cutting board.
+* Obtained from cutting a pinecone with shears at a cutting board.
 ### ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png) Pine Nut Salad
-Applies `Regeneration (0:08)` upon consumption. Made at `Crafting Table` from `Bowl, 2 Sweet Berries, 2 Pine Nuts`.
+* Applies `Regeneration (0:08)`.
+* Made from bowl, sweet berries and pine nuts at crafting table.
 
 ## Recipes
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
