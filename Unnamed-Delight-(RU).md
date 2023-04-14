@@ -1,6 +1,6 @@
 [English Version](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight-(RU))
 ## 
-A mod that provides better compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Unnamed Animal Mod](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod) by adding new useful features, quality of life recipes and tasty foods. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
+Мод, улучшающий совместимость [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) и [Unnamed Animal Mod](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod), а также добавляющий новые полезные рецепты и блюда. Используйте [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) чтобы видеть рецепты внутри игры, а [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) чтобы видеть характеристики еды.
 
 ## Предметы
 ### ![frog_cuts](https://user-images.githubusercontent.com/124538120/217109213-08c39a85-19c1-4cea-803f-3c3acbc68868.png) Кусочки мяса лягушки
