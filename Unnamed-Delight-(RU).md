@@ -12,39 +12,39 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Подходящая еда для собак.
 ### ![frog_soup](https://user-images.githubusercontent.com/124538120/217109214-3b022bc2-f1f0-4e55-9e1d-2b58247234fc.png) Суп из лягушки
 * Накладывает эффект `Прыгучесть (0:30)`
-* Created from onion and frog legs/cuts at cooking pot.
+* Создаётся из лягушачьих лапок/кусочков и лука в котелке.
 ### ![tomato_frog_soup](https://user-images.githubusercontent.com/124538120/217109232-b7050f8c-a687-4a49-8cfc-ef75d3dc5446.png) Томатный суп из лягушки
 * Накладывает эффект `Регенерация (0:10)`
-* Created from frog legs/cuts and tomato at cooking pot, or by smelting a tomato frog bowl.
+* Создаётся при готовке лягушачьих лапок/кусочков и помидора в котелке, или при обжарке в печи Томатной лягушки в миске.
 ### ![crispy_fish_dish](https://user-images.githubusercontent.com/124538120/217109206-f71966d6-33ea-4fb8-95bd-6abfd038da54.png) Хрустящее рыбное блюдо
-* Created from elephantnose fish, carrot and a pumpking slice at cooking pot.
+* Создаётся из слононосой рыбы, моркови и кусочка тыквы в котелке.
 ### ![midnight_soup](https://user-images.githubusercontent.com/124538120/217109226-d78ca677-3f8a-4770-8230-5a27e38d39da.png) Полночный суп
 * Накладывает эффект `Ночное зрение (1:20)`
-* Created from pasta, rice and flaslight fish at cooking pot.
+* Создаётся из пасты, риса и рыбы-фонаря в котелке.
 ### ![dragon_salad](https://user-images.githubusercontent.com/124538120/217109207-7c0da06d-c69b-445e-987e-98058b158996.png) Драконий салат
 * Накладывает эффект `Огнестойкость (0:30)`
-* Created from cabbage, cactus and leafy seadragon at cooking pot.
+* Создаётся из капусты, кактуса и лиственного морского дракона в котелке.
 ### ![potato_fries](https://user-images.githubusercontent.com/124538120/217109229-e73f17c1-c9f8-492b-9c1b-502efe1b0528.png) Картофель фри
 * Накладывает эффект `Скорость II (0:15)`
-* Created from potatoes and salt at cooking pot.
+* Создаётся из картошки и соли в котелке.
 ### ![caviar_sandwich](https://user-images.githubusercontent.com/124538120/217109202-beb05d16-b36b-4235-840e-71f835074eca.png) Бутерброд с икрой
-* Two sandwiches are made from bread and frog eggs at crafting table.
+* Два бутерброда создаются из хлеба и лягушачьей икры на верстаке.
 ### ![mangrove_cookie](https://user-images.githubusercontent.com/124538120/217109221-c354357a-d1f7-47ce-87c3-a7f6730d0bdc.png) Мангровое печенье
-* Eight cookies are made from mangrove fruit, wheat and sugar at crafting table.
+* Восемь печенек создаются из мангрового фрукта, пшеницы и сахара на верстаке.
 ### ![mangrove_cake](https://user-images.githubusercontent.com/124538120/217109216-cd4918f9-3778-4117-acd5-d6d8fff13b00.png) Мангровый желейный торт
 * Накладывает эффект `Поглощение III (0:40)`
-* Created from wheat, mangrove fruits, pie crust, honey, milk and sugar at crafting table.
+* Создается из пшеницы, мангровых фруктов, основы для пирога, мёда, молока и сахара на верстаке.
 ### ![mangrove_cake_slice](https://user-images.githubusercontent.com/124538120/217109219-54c0a7cb-e699-40b2-a291-115802660370.png) Кусочек мангрового желейного торта
 * Накладывает эффект `Поглощение III (0:10)`
-* Four slices are created by cutting a mangrove jelly cake. These can be combined back into a full cake at crafting table.
+* Четыре кусочка получаются при разрезании торта. Их можно объединить назад в целый торт.
 ### ![mangrove_juice](https://user-images.githubusercontent.com/124538120/217109223-7ec5be89-0b52-44dc-a74a-7fd6a90b8dff.png) Мангровый сок
-* Restores health by applying `Regeneration III (0:10)`
-* Stops burning.
-* The effect is applied only if player is being under damaging debuffs: `Wither, Poison or Burning`. 
-* Created from mangrove fruits and sugar at cooking pot.
+* Восстанавливает здоровье накладывая эффект `Регенерация III (0:10)`
+* Потушит персонажа, если тот горит.
+* Эффект срабатывает только если персонаж находится под действием вредных дебаффов: `Иссушение, Отравление или Горение`. 
+* Создается из мангровых фруктов и сахара в котелке.
 ### ![exotic_sashimi](https://user-images.githubusercontent.com/124538120/217109210-f2e3dcca-8992-4e34-8ab9-0cd088d9ac73.png) Экзотическое сашими
-* Applies random buffs (`Speed, Haste, Strength, Resistance, Absorption, Luck`) or debuffs (`Slowness, Mining Fatigue, Weakness, Nausea, Wither, Poison, Unluck`) for 0:30 seconds. 
-* Many effects can be applied at once, each effect has 10% chance. 
+* Накладывает случайные эффекты: (`Скорость, Спешка, Сила, Сопротивление, Поглощение, Удача`) или дебаффы: (`Медлительность, Утомление, Слабость, Тошнота, Иссушение, Отравление, Невезение`) на 0:30 секунд. 
+* Одновременно может наложиться несколько эффектов, но каждый из них имеет всего 10% шанс. 
 * Created from rocket killifish and salt at cooking pot.
 ### ![wild_omelette](https://user-images.githubusercontent.com/124538120/217109236-08ddf6ee-7630-4b1d-a038-b22264708985.png) Дикий омлет
 * Created from different Unnamed Animal mod eggs at cooking pot
