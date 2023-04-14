@@ -1,0 +1,55 @@
+[English Version](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(RU))
+## 
+A mod that provides better compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Frozen Up](https://www.curseforge.com/minecraft/mc-mods/frozen-up) by adding new useful features, quality of life recipes and tasty foods. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to check recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
+
+## Предметы
+### ![ice_knife](https://user-images.githubusercontent.com/124538120/217683556-e74566e6-6679-4e32-87ca-e7fe1b0d41d0.png) Ice Knife
+* Each attack has 30% chance to inflict `Slowness II (0:05)`.
+* Can be used for cutting board recipes.
+* Made from cut ice and a stick at crafting table.
+### ![truffle_pie_slice](https://user-images.githubusercontent.com/124538120/217683563-30050b21-1f19-48a8-b9ff-5e40a5a0d6c0.png) Slice of Chocolate Truffle Cake
+* Made by cutting chocolate truffle cake on cutting board.
+* Four slices can be combined back into a full cake.
+### ![truffle_slice](https://user-images.githubusercontent.com/124538120/217683564-7014c8b9-c212-42ed-b19c-ea10ee9a0d0b.png) Truffle Slice
+* Made by slicing truffle on a cutting board.
+* Can be used as a replacement of truffle in some recipes.
+### ![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png) Frozen Truffle Slice
+* Cannot be eaten until cooked.
+* Made by slicing frozen truffle on a cutting board.
+* Slice can be used as a replacement of frozen truffle in some recipes.
+### ![shroomcicle](https://user-images.githubusercontent.com/124538120/217683561-6783b066-00c1-40cc-9ac1-fd4901d15d74.png) Shroomcicle
+* Applies `Slow Falling (0:30)` and `Slowness II (0:08)`
+* Made from stick and frozen truffle / frozen truffle slice at crafting table.
+### ![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png) 'Breath of the Winter' Cocktail
+* A drink that restores hunger.
+* Can be consumed by player even at full hunger bar.
+* Applies `Slow Falling (0:30)` and `Slowness II (0:08)`.
+* Made from frozen truffle / frozen truffle slice, snowball and sugar at cooking pot. Served on Milk Bottle.
+### ![truffle_stew](https://user-images.githubusercontent.com/124538120/217683567-eacae616-1637-40c4-a6a4-74d70e64e12c.png) Truffle Stew
+* Made from truffle / truffle slice and onion at cooking pot. Served on bowl.
+### ![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png) Truffle Spaghetti
+* Made from truffle / truffle slice, pasta and tomato sauce at cooking pot. Served on bowl.
+### ![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png) Royal Mushroom Dish
+* Applies `Regeneration II (0:15)` and `Nausea (0:10)`
+* Made from truffle / truffle slice, red and brown mushroom colony at cooking pot. Served on bowl.
+### ![image](https://user-images.githubusercontent.com/124538120/232134751-d78e8b5e-86ca-4cd9-b669-ab7e0115e32a.png) Pine Nuts
+* Obtained from cutting a pinecone with shears at cutting board.
+### ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png) Pine Nut Salad
+* Applies `Regeneration (0:08)`.
+* Made from bowl, sweet berries and pine nuts at crafting table.
+### ![image](https://user-images.githubusercontent.com/124538120/232135263-221d9213-94cd-43ef-a46c-3bb3b9cd0d6a.png) Potato with Truffle Oil
+* Applies `Resistance (0:20)`.
+* Made from baked potatoes, milk and truffle / truffle slice at cooking pot. Served on bowl.
+### ![image](https://user-images.githubusercontent.com/124538120/232135337-29b15a0c-c4c8-4055-96b7-603e39a3f31a.png) Vegetable Truffle Soup
+* Applies `Regeneration II (0:05)`.
+* Made from truffle / truffle slice, onion and cabbage at cooking pot. Served on bowl.
+
+## Рецепты
+### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Разделочная доска
+![image](https://user-images.githubusercontent.com/124538120/228855684-b05cac30-d23a-4338-b4a9-1c8967c7f0a1.png)
+### ![image](https://user-images.githubusercontent.com/124538120/228773850-bf511599-2e19-438b-a54c-6afdb4fab7ac.png) Готовка
+![image](https://user-images.githubusercontent.com/124538120/228857908-e8b7e492-5717-4a33-81a4-0f15b8a10a4e.png)
+### ![image](https://user-images.githubusercontent.com/124538120/228774373-01568937-cdff-4cc3-84b1-4ab8f93f57fc.png) Крафтинг
+![image](https://user-images.githubusercontent.com/124538120/228859998-f5c30fa5-3e5d-4cdb-84ab-4cc6e36dfc7f.png)
+### ![image](https://user-images.githubusercontent.com/124538120/228860675-3d63996b-46c6-4541-af4d-2fab8fa01113.png) Копчение
+![image](https://user-images.githubusercontent.com/124538120/228860430-0212f0b7-2e06-487c-8d14-cfc3ff8fa1b2.png)
