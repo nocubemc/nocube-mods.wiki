@@ -1,8 +1,8 @@
 ### Farmer's Delight [Addons]
-* [Unnamed Delight](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight-(EN))
-* [Galosphere Delight](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(EN))
-* [Frozen Delight](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(EN))
-* [Farmer's Compats](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats)
+* [Frozen Delight](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(RU))
+* [Galosphere Delight](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(RU))
+* [Unnamed Delight](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight-(RU))
+* [Farmer's Compats](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats-(RU))
 * Gobber Delight
 * Dracovita Delight
 * Prehistoric Delight
