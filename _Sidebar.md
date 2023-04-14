@@ -2,7 +2,7 @@
 * ???
 ### **Medieval Rpg [Series[**
 * Sea Dwellers
-* Medieval Blocks
+* [Medieval Blocks & Props](https://github.com/nocubemc/nocube-mods/wiki/Medieval-Blocks-&-Props)
 * ???
 
 ### Misc Mods
