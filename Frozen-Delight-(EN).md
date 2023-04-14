@@ -1,6 +1,6 @@
 [English Version](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(RU))
 ## 
-A mod that provides better compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Frozen Up](https://www.curseforge.com/minecraft/mc-mods/frozen-up) by adding new useful features, quality of life recipes and tasty foods. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
+A mod that provides better compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Frozen Up](https://www.curseforge.com/minecraft/mc-mods/frozen-up) by adding new useful features, quality of life recipes and tasty foods. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to check recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 
 ## Items
 ### ![ice_knife](https://user-images.githubusercontent.com/124538120/217683556-e74566e6-6679-4e32-87ca-e7fe1b0d41d0.png) Ice Knife
