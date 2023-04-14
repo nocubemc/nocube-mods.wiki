@@ -17,7 +17,7 @@
 * Создается из серебряного слитка и палки на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/228836722-a8b6aeba-beab-4d4b-b53c-68d858901c9e.png) Серебряный кухонный молоток
 * Сгодится и как кирка, и как оружие.
-* Можно использовать для рецептов на разделочной доске в качестве кирки. Также имеет [unique recipes](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(RU)#Рецепты) that can be done only with this item.
+* Можно использовать для рецептов на разделочной доске в качестве кирки. Также имеет [уникальные рецепты](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(RU)#Рецепты), которые можно сделать только с этим предметом.
 * Наносит `3.0 сердца` дополнительного урона по скелетам и визер-скелетам (не считая босса иссушителя).
 * Создается из серебряного слитка, самородка и палки на верстаке.
 
@@ -35,35 +35,35 @@
 * Накладывает эффект `Спешка (2:30)`
 * Создается из светящихся ягод, корней лишайника и миски на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/228838894-665e9ea6-89e9-46da-8195-d6af7cfca4bb.png) Lumiere Shimmer Cake
-* Applies `Glowing (2:00)`
+* Накладывает эффект `Свечение (2:00)`
 * Created from milk, pie crust, glow berries, lumiere dust and shard at crafting table.
 * Can be cutted into slices at cutting board.
 ### ![image](https://user-images.githubusercontent.com/124538120/228838967-ef6f0dea-cc4f-4ee6-9c9b-948701bd8356.png) Lumiere Shimmer Cake Slice
-* Applies `Glowing (0:30)`
+* Накладывает эффект `Свечение (0:30)`
 * Created by cutting a cake. Four slices can be combined back to a full cake.
 ### ![image](https://user-images.githubusercontent.com/124538120/228839023-19ecc547-d4df-4d7c-9a3b-ec15b79402ee.png) Allurite Shimmer Cake
-* Applies `Night Vision (4:00)`
+* Накладывает эффект `Ночное зрение (4:00)`
 * Created from milk, pie crust, glow inc sacs, allurite dust and shard at crafting table.
 * Can be cutted into slices at cutting board.
 ### ![image](https://user-images.githubusercontent.com/124538120/228839077-fbc1c1a5-e8fb-4c7f-9f2e-b72bc33ef991.png) Allurite Shimmer Cake Slice
-* Applies `Night Vision (1:00)`
+* Накладывает эффект `Ночное зрение (1:00)`
 * Created by cutting a cake. Four slices can be combined back to a full cake.
 ### ![image](https://user-images.githubusercontent.com/124538120/228839193-a1d037d2-4a97-41a8-96b7-a7fa0ff6ca60.png) Shroom Platter
-* Applies `Regeneration II (0:20)` or `Poison II (0:20)`
+* Накладывает эффект `Регенерация II (0:20)` или `Отравление II (0:20)`
 * Created from vanilla mushrooms and bowl lichen at cooking pot.
 ### ![image](https://user-images.githubusercontent.com/124538120/228839234-7566ebc7-c74a-4708-9341-ca1d8e04cb80.png) Glow Ink Pasta
-* Applies `Water Breathing (2:00)` and `Night Vision (2:00)`
+* Накладывает эффекты  `Подводное дыхание (2:00)` и `Ночное зрение (2:00)`
 * Created from raw fish, pasta, golden lichen cordyceps and glow ink sac at cooking pot.
 ### ![image](https://user-images.githubusercontent.com/124538120/228839287-4d2e2f0a-953b-4a13-83c1-66ac7fc7ecec.png) Allurite Shimmer Drink
-* Applies `Night Vision (2:00)`
+* Накладывает эффект `Ночное зрение (2:00)`
 * Created from allurite dust, sugar and glow ink sac at cooking pot. Served into a bottle.
 ### ![image](https://user-images.githubusercontent.com/124538120/228839325-d358dda1-2333-4de1-8617-e5107fe0fe6b.png) Lumiere Shimmer Drink
-* Applies `Glowing (1:00)`
+* Накладывает эффект `Свечение (1:00)`
 * Created from lumiere dust, glow berries and glowstone dust at cooking pot. Served into a bottle.
-### ![image](https://user-images.githubusercontent.com/124538120/228840135-3d670a94-be76-4de0-9d81-87eb499f4dea.png) Spectral Soda
-* Applies `Invisibility (2:30)` and `Slow Falling (2:00)`.
-* Does not produce any particles
-* Think of it as of 'true invivibility potion'
+### ![image](https://user-images.githubusercontent.com/124538120/228840135-3d670a94-be76-4de0-9d81-87eb499f4dea.png) Спектральная содовая
+* Накладывает эффекты `Невидимость (2:30)` и `Плавное падение (2:00)`.
+* Не создаёт частиц зелья
+* Можете считать это 'истинным зельем невидимости'
 * Created from sweet berries, melon slice, sugar and silver nugget at cooking pot. Served into a bottle with Spectre inside.
 
 ## Блоки
