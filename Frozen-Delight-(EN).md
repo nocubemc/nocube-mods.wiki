@@ -21,7 +21,8 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Applies `Slow Falling (0:30)` and `Slowness II (0:08)`
 * Made from stick and frozen truffle / frozen truffle slice at crafting table.
 ### ![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png) 'Breath of the Winter' Cocktail
-* A drink that restores hunger, can be used by player even at full hunger bar.
+* A drink that restores hunger.
+* Can be consumed by player even at full hunger bar.
 * Applies `Slow Falling (0:30)` and `Slowness II (0:08)`.
 * Made from frozen truffle / frozen truffle slice, snowball and sugar at cooking pot. Served on Milk Bottle.
 ### ![truffle_stew](https://user-images.githubusercontent.com/124538120/217683567-eacae616-1637-40c4-a6a4-74d70e64e12c.png) Truffle Stew
