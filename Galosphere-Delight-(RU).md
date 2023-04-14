@@ -34,37 +34,37 @@
 ### ![image](https://user-images.githubusercontent.com/124538120/228838771-f0f7238a-3858-4c01-9ad9-81b50682f101.png) Пещерный салат
 * Накладывает эффект `Спешка (2:30)`
 * Создается из светящихся ягод, корней лишайника и миски на верстаке.
-### ![image](https://user-images.githubusercontent.com/124538120/228838894-665e9ea6-89e9-46da-8195-d6af7cfca4bb.png) Lumiere Shimmer Cake
+### ![image](https://user-images.githubusercontent.com/124538120/228838894-665e9ea6-89e9-46da-8195-d6af7cfca4bb.png) Люмьеровый сверкающий торт
 * Накладывает эффект `Свечение (2:00)`
 * Created from milk, pie crust, glow berries, lumiere dust and shard at crafting table.
-* Can be cutted into slices at cutting board.
-### ![image](https://user-images.githubusercontent.com/124538120/228838967-ef6f0dea-cc4f-4ee6-9c9b-948701bd8356.png) Lumiere Shimmer Cake Slice
+* Можно разрезать на разделочной доске.
+### ![image](https://user-images.githubusercontent.com/124538120/228838967-ef6f0dea-cc4f-4ee6-9c9b-948701bd8356.png) Долька люмьерового торта
 * Накладывает эффект `Свечение (0:30)`
 * Created by cutting a cake. Four slices can be combined back to a full cake.
-### ![image](https://user-images.githubusercontent.com/124538120/228839023-19ecc547-d4df-4d7c-9a3b-ec15b79402ee.png) Allurite Shimmer Cake
+### ![image](https://user-images.githubusercontent.com/124538120/228839023-19ecc547-d4df-4d7c-9a3b-ec15b79402ee.png) Аллуритовый сверкающий торт
 * Накладывает эффект `Ночное зрение (4:00)`
 * Created from milk, pie crust, glow inc sacs, allurite dust and shard at crafting table.
-* Can be cutted into slices at cutting board.
-### ![image](https://user-images.githubusercontent.com/124538120/228839077-fbc1c1a5-e8fb-4c7f-9f2e-b72bc33ef991.png) Allurite Shimmer Cake Slice
+* Можно разрезать на разделочной доске.
+### ![image](https://user-images.githubusercontent.com/124538120/228839077-fbc1c1a5-e8fb-4c7f-9f2e-b72bc33ef991.png) Долька аллуритового торта
 * Накладывает эффект `Ночное зрение (1:00)`
 * Created by cutting a cake. Four slices can be combined back to a full cake.
-### ![image](https://user-images.githubusercontent.com/124538120/228839193-a1d037d2-4a97-41a8-96b7-a7fa0ff6ca60.png) Shroom Platter
+### ![image](https://user-images.githubusercontent.com/124538120/228839193-a1d037d2-4a97-41a8-96b7-a7fa0ff6ca60.png) Грибное ассорти
 * Накладывает эффект `Регенерация II (0:20)` или `Отравление II (0:20)`
 * Created from vanilla mushrooms and bowl lichen at cooking pot.
-### ![image](https://user-images.githubusercontent.com/124538120/228839234-7566ebc7-c74a-4708-9341-ca1d8e04cb80.png) Glow Ink Pasta
+### ![image](https://user-images.githubusercontent.com/124538120/228839234-7566ebc7-c74a-4708-9341-ca1d8e04cb80.png) Паста со светящимися чернилами
 * Накладывает эффекты  `Подводное дыхание (2:00)` и `Ночное зрение (2:00)`
 * Created from raw fish, pasta, golden lichen cordyceps and glow ink sac at cooking pot.
-### ![image](https://user-images.githubusercontent.com/124538120/228839287-4d2e2f0a-953b-4a13-83c1-66ac7fc7ecec.png) Allurite Shimmer Drink
+### ![image](https://user-images.githubusercontent.com/124538120/228839287-4d2e2f0a-953b-4a13-83c1-66ac7fc7ecec.png) Напиток с аллуритовым шиммером
 * Накладывает эффект `Ночное зрение (2:00)`
 * Created from allurite dust, sugar and glow ink sac at cooking pot. Served into a bottle.
-### ![image](https://user-images.githubusercontent.com/124538120/228839325-d358dda1-2333-4de1-8617-e5107fe0fe6b.png) Lumiere Shimmer Drink
+### ![image](https://user-images.githubusercontent.com/124538120/228839325-d358dda1-2333-4de1-8617-e5107fe0fe6b.png) Напиток с люмьеровым шиммером
 * Накладывает эффект `Свечение (1:00)`
 * Created from lumiere dust, glow berries and glowstone dust at cooking pot. Served into a bottle.
 ### ![image](https://user-images.githubusercontent.com/124538120/228840135-3d670a94-be76-4de0-9d81-87eb499f4dea.png) Спектральная содовая
 * Накладывает эффекты `Невидимость (2:30)` и `Плавное падение (2:00)`.
 * Не создаёт частиц зелья
 * Можете считать это 'истинным зельем невидимости'
-* Created from sweet berries, melon slice, sugar and silver nugget at cooking pot. Served into a bottle with Spectre inside.
+* Создаётся из сладких ягод, ломтика арбуза, сахара и серебряного самородка в котелке. Сервируется в Бутылку со спектром.
 
 ## Блоки
 ### ![image](https://user-images.githubusercontent.com/124538120/228837774-a27db649-16ee-4699-b891-548c4bf8bba2.png) Ящик лишайного кордицепса
