@@ -45,14 +45,14 @@
 ### ![exotic_sashimi](https://user-images.githubusercontent.com/124538120/217109210-f2e3dcca-8992-4e34-8ab9-0cd088d9ac73.png) Экзотическое сашими
 * Накладывает случайные эффекты: (`Скорость, Спешка, Сила, Сопротивление, Поглощение, Удача`) или дебаффы: (`Медлительность, Утомление, Слабость, Тошнота, Иссушение, Отравление, Невезение`) на 0:30 секунд. 
 * Одновременно может наложиться несколько эффектов, но каждый из них имеет всего 10% шанс. 
-* Created from rocket killifish and salt at cooking pot.
+* Создаётся из эпиплатиса факельного и соли в котелке.
 ### ![wild_omelette](https://user-images.githubusercontent.com/124538120/217109236-08ddf6ee-7630-4b1d-a038-b22264708985.png) Дикий омлет
-* Created from different Unnamed Animal mod eggs at cooking pot
+* Создаётся разных видов яиц из мода Unnamed Animal в котелке.
 ### ![tropical_salad](https://user-images.githubusercontent.com/124538120/217109233-930607cf-e165-46c5-a561-e3d08c8e3cb7.png) Тропический салат
-* Created from sweet berries, melon slice, apple, mangrove fruit and a bowl at crafting table.
+* Создается из сладких ягод, ломтика арбуза, яблока, мангрового фрукта и миски на верстаке.
 ### ![mega_breakfast](https://user-images.githubusercontent.com/124538120/217109224-fd3bd00f-327d-4a2c-88e2-17f5592348da.png) Мега-завтрак
 * Имеет очень высокие характеристики еды.
-* Created from fried prairie chicken egg, cooked musk ox shank and milk at cooking pot.
+* Создаётся из жареного яйца лугового тетерева, стейка овцебыка и молока в котелке.
 
 # Рецепты
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Разделочная доска
