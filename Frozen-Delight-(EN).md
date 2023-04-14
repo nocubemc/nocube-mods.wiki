@@ -8,31 +8,31 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Can be used for cutting board recipes.
 * Made from cut ice and a stick at crafting table.
 ### ![truffle_pie_slice](https://user-images.githubusercontent.com/124538120/217683563-30050b21-1f19-48a8-b9ff-5e40a5a0d6c0.png) Slice of Chocolate Truffle Cake
-* Made by cutting `Chocolate Truffle Cake` on a cutting board with a knife
+* Made by cutting chocolate truffle cake on cutting board with a knife
 * Four slices can be combined back into full cake at crafting table.
 ### ![truffle_slice](https://user-images.githubusercontent.com/124538120/217683564-7014c8b9-c212-42ed-b19c-ea10ee9a0d0b.png) Truffle Slice
-* Two slices are made by cutting a truffle on a cutting board with a knife.
+* Two slices are made by cutting a truffle on cutting board with a knife.
 * Can be used as a replacement of truffle in some recipes.
 ### ![frozen_truffle_slice](https://user-images.githubusercontent.com/124538120/217683555-6fdaefcb-e670-469d-9180-cbf593a90d48.png) Frozen Truffle Slice
 * Cannot be eaten until cooked in Smoker.
-* Two slices are made by cutting a frozen truffle on a cutting board with a knife. Cutting additionally produces one snowball. 
+* Two slices are made by cutting a frozen truffle on a cutting board with a knife. This action also produces one snowball. 
 * Slice can be used as a replacement of frozen truffle in some recipes.
 ### ![shroomcicle](https://user-images.githubusercontent.com/124538120/217683561-6783b066-00c1-40cc-9ac1-fd4901d15d74.png) Shroomcicle
 * Applies `Slow Falling (0:30)` and `Slowness II (0:08)`
-* Made at from stick and frozen truffle at crafting table.
+* Made from stick and frozen truffle / frozen truffle slice at crafting table.
 ### ![drink_winter_refreshment](https://user-images.githubusercontent.com/124538120/217683551-455f2795-0441-44d1-910d-40483b67a4bc.png) 'Breath of the Winter' Cocktail
-* A drink that restores hunger, can be used by player even at full hunger.
-* Applies `Slow Falling (0:30)` and `Slowness II (0:08)`
-* Made from frozen truffle, snowball and sugar at cooking pot.
+* A drink that restores hunger, can be used by player even at full hunger bar.
+* Applies `Slow Falling (0:30)` and `Slowness II (0:08)`.
+* Made from frozen truffle / frozen truffle slice, snowball and sugar at cooking pot. Served on Milk Bottle.
 ### ![truffle_stew](https://user-images.githubusercontent.com/124538120/217683567-eacae616-1637-40c4-a6a4-74d70e64e12c.png) Truffle Stew
-* Made at from truffle / truffle slice and onion at cooking pot.
+* Made from truffle / truffle slice and onion at cooking pot.
 ### ![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png) Truffle Spaghetti
-* Made at from truffle / truffle slice, pasta and tomato sauce at cooking pot.
+* Made from truffle / truffle slice, pasta and tomato sauce at cooking pot.
 ### ![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png) Royal Mushroom Dish
 * Applies `Regeneration II (0:15)` and `Nausea (0:10)`
-* Made at cooking pot from truffle/truffle slice, red mushroom colony, brown mushroom colony.
+* Made from truffle/truffle slice, red mushroom colony, brown mushroom colony at cooking pot.
 ### ![pine_nuts](https://user-images.githubusercontent.com/124538120/217683557-d764a98a-e015-4ed9-a251-5b6553fb198a.png) Pine Nuts
-* Obtained from cutting a pinecone with shears at a cutting board.
+* Obtained from cutting a pinecone with shears at cutting board.
 ### ![pine_nuts_salad](https://user-images.githubusercontent.com/124538120/217683558-b5253108-a106-4e1c-909a-b9e50699600c.png) Pine Nut Salad
 * Applies `Regeneration (0:08)`.
 * Made from bowl, sweet berries and pine nuts at crafting table.
