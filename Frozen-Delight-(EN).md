@@ -44,6 +44,14 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Applies `Regeneration II (0:05)`.
 * Made from truffle / truffle slice, onion and cabbage at cooking pot. Served on bowl.
 
+## Blocks
+### ![image](https://user-images.githubusercontent.com/124538120/232136569-7ae31196-ecb0-49f4-ae73-53a955cb8311.png) Truffle Crate
+* Crafted from 9 truffles
+* Can be converted back to truffles
+### ![image](https://user-images.githubusercontent.com/124538120/232136601-12c5eaa3-e907-4a4f-bbef-c06bb5466496.png) Frozen Truffle Crate
+* Crafted from 9 frozen truffles
+* Can be converted back to frozen truffles
+
 ## Recipes
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
 ![image](https://user-images.githubusercontent.com/124538120/228855684-b05cac30-d23a-4338-b4a9-1c8967c7f0a1.png)
