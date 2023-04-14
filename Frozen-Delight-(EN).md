@@ -1,3 +1,5 @@
+[English Version](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(RU))
+## 
 A mod that provides better compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Frozen Up](https://www.curseforge.com/minecraft/mc-mods/frozen-up) by adding new useful features, quality of life recipes and tasty foods. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to see recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
 
 ## Items
@@ -23,9 +25,9 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Applies `Slow Falling (0:30)` and `Slowness II (0:08)`
 * Made from frozen truffle, snowball and sugar at cooking pot.
 ### ![truffle_stew](https://user-images.githubusercontent.com/124538120/217683567-eacae616-1637-40c4-a6a4-74d70e64e12c.png) Truffle Stew
-* Food
-### ![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png) Truffle Spaghetti
 * Made at from truffle / truffle slice and onion at cooking pot.
+### ![truffle_spagetti](https://user-images.githubusercontent.com/124538120/217683565-251ac245-6ace-4937-ab63-de4f0dcf19c7.png) Truffle Spaghetti
+* Made at from truffle / truffle slice, pasta and tomato sauce at cooking pot.
 ### ![royal_mushroom_dish](https://user-images.githubusercontent.com/124538120/217683560-c8999fbd-5486-45d1-87c8-313fb03df1d4.png) Royal Mushroom Dish
 * Applies `Regeneration II (0:15)` and `Nausea (0:10)`
 * Made at cooking pot from truffle/truffle slice, red mushroom colony, brown mushroom colony.
