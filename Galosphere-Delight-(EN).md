@@ -30,7 +30,7 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 
 ### ![image](https://user-images.githubusercontent.com/124538120/228838730-20ce385d-7db9-4d28-bd7c-01ca89f1f291.png) Cave Sandwich
 * Applies `Haste II (1:00)`
-* Created from glow berries, lichen cordyceps and bread at crafting table.
+* Created from glow berries, lichen roots and bread at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/228838771-f0f7238a-3858-4c01-9ad9-81b50682f101.png) Cave Salad
 * Applies `Haste (2:30)`
 * Created from glow berries, lichen roots and a bowl at crafting table.
