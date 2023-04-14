@@ -13,11 +13,11 @@
 * Создается из осколка аллурита и палки на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/228836283-a29f40ef-913f-4449-8d0e-f95c82e49f14.png) Серебряный нож
 * Можно использовать для рецептов на разделочной доске.
-* Deals `3.0 Hearts` of additional damage to creepers.
-* Made from silver ingot and a stick at crafting table.
+* Наносит `3.0 сердца` дополнительного урона по криперам.
+* Создается из серебряного слитка и палки на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/228836722-a8b6aeba-beab-4d4b-b53c-68d858901c9e.png) Серебряный кухонный молоток
-* Acts as pickaxe and a weapon.
-* Можно использовать для рецептов на разделочной доске в качестве кирки. Has also [unique recipes](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight#recipes) that can be done only with this item.
+* Сгодится и как кирка, и как оружие.
+* Можно использовать для рецептов на разделочной доске в качестве кирки. Также имеет [unique recipes](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(RU)#Рецепты) that can be done only with this item.
 * Deals `3.0 Hearts` of additional damage to skeletons and wither skeletons (except wither boss).
 * Made from silver ingot, nugget and a stick at crafting table.
 
@@ -66,18 +66,18 @@
 * Think of it as of 'true invivibility potion'
 * Created from sweet berries, melon slice, sugar and silver nugget at cooking pot. Served into a bottle with Spectre inside.
 
-## Blocks
-### ![image](https://user-images.githubusercontent.com/124538120/228837774-a27db649-16ee-4699-b891-548c4bf8bba2.png) Lichen Cordyceps Crate
-* Crafted from 9 lichen cordyceps
-* Can be converted back to lichen cordyceps
-### ![image](https://user-images.githubusercontent.com/124538120/228837932-96d51678-abec-48cc-a95f-b59d6ab782e6.png) Golden Lichen Cordyceps Crate
-* Crafted from 9 golden lichen cordyceps
-* Can be converted back to golden lichen cordyceps
+## Блоки
+### ![image](https://user-images.githubusercontent.com/124538120/228837774-a27db649-16ee-4699-b891-548c4bf8bba2.png) Ящик лишайного кордицепса
+* Создаётся из девяти лишайного кордицепса
+* Можно разобрать на лишайный кордицепс
+### ![image](https://user-images.githubusercontent.com/124538120/228837932-96d51678-abec-48cc-a95f-b59d6ab782e6.png) Ящик золотого кордицепса
+* Создаётся из девяти золотого кордицепса
+* Можно разобрать на золотой кордицепс
 
-## Recipes
-### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
+## Рецепты
+### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Разделочная доска
 ![image](https://user-images.githubusercontent.com/124538120/228850689-3fe5b03b-4723-4173-95c8-55141c3e2f90.png)
-### ![image](https://user-images.githubusercontent.com/124538120/228773850-bf511599-2e19-438b-a54c-6afdb4fab7ac.png) Cooking
+### ![image](https://user-images.githubusercontent.com/124538120/228773850-bf511599-2e19-438b-a54c-6afdb4fab7ac.png) Готовка
 ![image](https://user-images.githubusercontent.com/124538120/228850481-0b52cee5-77eb-4104-9631-7d2ec9605f50.png)
-### ![image](https://user-images.githubusercontent.com/124538120/228774373-01568937-cdff-4cc3-84b1-4ab8f93f57fc.png) Crafting
+### ![image](https://user-images.githubusercontent.com/124538120/228774373-01568937-cdff-4cc3-84b1-4ab8f93f57fc.png) Крафтинг
 ![image](https://user-images.githubusercontent.com/124538120/228850600-052beb03-8de1-4707-9897-63e48cffca28.png)
