@@ -13,7 +13,7 @@
 ### ![image](https://user-images.githubusercontent.com/124538120/232210347-9e47521f-cc9b-4fd6-8f85-7f84ace877ea.png) Трай-бургер
 * Накладывает эффект `Сила (0:30)`
 * Created from bread, cooked tri-bull shank, tri-bull cheese wedge, onion and cabbage at crafting table.
-### ![image](https://user-images.githubusercontent.com/124538120/232210363-0669ef57-7459-4f7e-8e3c-c516cdf1ced1.png) Extraordinary Breakfast
+### ![image](https://user-images.githubusercontent.com/124538120/232210363-0669ef57-7459-4f7e-8e3c-c516cdf1ced1.png) Необычный завтрак
 * Накладывает эффект `Везение (4:00)`
 * Created from cooked tri-bull meat slices, galliraptor fried eggs and a bowl at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210387-81ebba5f-1583-4a1a-b058-5246e0082e9c.png) Салат из галлираптора
