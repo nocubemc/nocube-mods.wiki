@@ -23,7 +23,7 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Created by cutting blue cheese pie on a cutting board.
 * Can be combined back into full pie.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210472-41bb3921-9cab-4cae-bdf5-3e421ad23364.png) Blue Dumplings
-* Created wheat dough, raw tri-bull meat, rice and onion at cooking pot.
+* Created from wheat dough, raw tri-bull meat, rice and onion at cooking pot.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210509-c9277ed6-9aba-46f8-a7c4-7065ab4eb700.png) Blue Cheese Sandwich
 * Created from bread and tri-bull cheese wedge at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210537-bf316999-5720-4a9c-a4c3-40a29b1f9eee.png) Tri-bull Stew
