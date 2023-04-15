@@ -1,3 +1,5 @@
+[English Version](https://github.com/nocubemc/nocube-mods/wiki/Home)  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Home-(RU))
+## 
 Welcome to official **NoCube's Mods Wiki**! Here you can find detailed info about all my [minecraft projects](https://www.curseforge.com/members/nocubeyt/projects). Use a slidebar on the right to navigate between mods and their pages.
 Different tools and programs were used for mod making.
 * `Mods` are made with [MCreator](https://mcreator.net/) + java code editing.
