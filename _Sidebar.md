@@ -2,8 +2,8 @@
 * ![image](https://user-images.githubusercontent.com/124538120/232197425-e08f88ab-1346-4bf1-bef7-24eca85cbf58.png) [Frozen Delight (EN)](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(RU))
 * ![image](https://user-images.githubusercontent.com/124538120/232197404-40d0a3bf-24a0-46fa-8ad9-7fa44ccbbd7b.png) [Galosphere Delight (EN)](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(RU))
 * ![image](https://user-images.githubusercontent.com/124538120/232197291-d2aca7a9-0488-466a-a552-08653bd55f5a.png) [Unnamed Delight (EN)](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight-(RU))
-* ![image](https://user-images.githubusercontent.com/124538120/232197316-ab3041d7-987d-4a6b-acb2-d896053efa96.png) [Farmer's Compats (EN)](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats-(RU))
 * ![image](https://user-images.githubusercontent.com/124538120/232208044-82a6a2e9-3529-491e-969c-0f2b1858ac60.png) [Dracovita Delight (EN)](https://github.com/nocubemc/nocube-mods/wiki/Dracovita-Delight-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Dracovita-Delight-(RU))
+* ![image](https://user-images.githubusercontent.com/124538120/232197316-ab3041d7-987d-4a6b-acb2-d896053efa96.png) [Farmer's Compats (EN)](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Farmer's-Compats-(RU))
 * Gobber Delight
 * Prehistoric Delight
 
