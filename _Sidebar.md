@@ -6,9 +6,6 @@
 * Gobber Delight
 * Dracovita Delight
 * Prehistoric Delight
-![icon_iron_hoe](https://user-images.githubusercontent.com/124538120/217132059-04d98f7c-4607-4b06-a438-e37ea06fb019.png) 
-![image](https://user-images.githubusercontent.com/124538120/228842302-167a0b98-08bd-4490-b741-ac100eac6a59.png) 
-![icon_mega_breakfast](https://user-images.githubusercontent.com/124538120/217132146-5e76c54d-4dc4-407d-9b1b-37966a70ed6e.png) 
 
 ### Create [Addons]
 * ![icon_block_of_exp](https://user-images.githubusercontent.com/124538120/217131680-d2436772-8c60-490f-a86d-5f86df4dd9f3.png) [Create Compact Exp](https://github.com/nocubemc/nocube-mods/wiki/Create-Compact-Exp)
