@@ -1,4 +1,5 @@
-## About
+[English Version](https://github.com/nocubemc/nocube-mods/wiki/Farmer-Compats-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Farmer-Compats-(RU))
+## 
 [Farmer's Compats](https://www.curseforge.com/minecraft/mc-mods/farmers-compats) is a mod that adds compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and other popular mods via important tags and recipes. This mod is made specifically for [Play as Dragon modpack](https://www.curseforge.com/minecraft/modpacks/play-as-dragon).
 ## [Quark](https://www.curseforge.com/minecraft/mc-mods/quark)
 * Ropes are now interchangeable in Supplementaries and Farmer's Delight recipes
