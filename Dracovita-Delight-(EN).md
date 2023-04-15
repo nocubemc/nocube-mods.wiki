@@ -59,8 +59,8 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
 ![image](https://user-images.githubusercontent.com/124538120/232224389-b5a0ad55-18fd-4a06-b0f1-4e702a686f70.png)
 ### ![image](https://user-images.githubusercontent.com/124538120/228773850-bf511599-2e19-438b-a54c-6afdb4fab7ac.png) Cooking
-![image](https://user-images.githubusercontent.com/124538120/228850481-0b52cee5-77eb-4104-9631-7d2ec9605f50.png)
+![image](https://user-images.githubusercontent.com/124538120/232225286-56d6a311-5aa5-4e94-9f90-040eba793e9c.png)
 ### ![image](https://user-images.githubusercontent.com/124538120/228774373-01568937-cdff-4cc3-84b1-4ab8f93f57fc.png) Crafting
-![image](https://user-images.githubusercontent.com/124538120/228850600-052beb03-8de1-4707-9897-63e48cffca28.png)
+![image](https://user-images.githubusercontent.com/124538120/232225059-3e43fac0-97c8-48c5-88cb-1796a8b5681e.png)
 ### ![image](https://user-images.githubusercontent.com/124538120/228774373-01568937-cdff-4cc3-84b1-4ab8f93f57fc.png) Smelting
-![image](https://user-images.githubusercontent.com/124538120/228850600-052beb03-8de1-4707-9897-63e48cffca28.png)
+![image](https://user-images.githubusercontent.com/124538120/232225479-d4847999-19fb-4e1d-a867-7893697a717b.png)
