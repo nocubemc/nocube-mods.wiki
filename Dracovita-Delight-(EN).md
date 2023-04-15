@@ -24,3 +24,19 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * 
 ### ![image](https://user-images.githubusercontent.com/124538120/232210537-bf316999-5720-4a9c-a4c3-40a29b1f9eee.png) Tri-bull Stew
 * 
+### ![image](https://user-images.githubusercontent.com/124538120/232210594-aff9d7e5-42c8-45f5-8859-8ccac74a822b.png) Scrambled Galliraptor Eggs
+* 
+### ![image](https://user-images.githubusercontent.com/124538120/232210617-ae13aa0c-734e-49f7-80f3-fc5e54663b3b.png) Tri-bull Milk Bottle
+* 
+### ![image](https://user-images.githubusercontent.com/124538120/232210637-bf0a3e1a-7b9d-4355-96a1-d23dcb048379.png) Tri-Milk Cocktail
+* 
+### ![image](https://user-images.githubusercontent.com/124538120/232210645-f4367725-14bc-45d6-893e-348c54466297.png) Paradise Dew Cocktail
+* 
+### ![image](https://user-images.githubusercontent.com/124538120/232210669-96694426-ee55-452d-a6aa-b65464656be0.png) Tri-bull Meat Slice
+* 
+### ![image](https://user-images.githubusercontent.com/124538120/232210677-993a268f-4ef1-4ac9-9026-49c7a67b996c.png) Cooked Tri-bull Meat Slice
+* 
+### ![image](https://user-images.githubusercontent.com/124538120/232210688-e178a949-bba5-4273-89a6-611fa403e6f4.png) Raw Galliraptor Cuts
+* 
+### ![image](https://user-images.githubusercontent.com/124538120/232210703-af0d166c-1279-4fd4-877c-2b7fbf858432.png) Cooked Galliraptor Cuts
+* 
