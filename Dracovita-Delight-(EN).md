@@ -44,11 +44,13 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Can be cooked.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210677-993a268f-4ef1-4ac9-9026-49c7a67b996c.png) Cooked Tri-bull Meat Slice
 * Created by cooking tri-bull meat slice or by cutting a cooked tri-bull shank
+* Can be used in extraordinary breakfast recipe.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210688-e178a949-bba5-4273-89a6-611fa403e6f4.png) Raw Galliraptor Cuts
 * Created by cutting Raw Galliraptor.
 * Can be cooked.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210703-af0d166c-1279-4fd4-877c-2b7fbf858432.png) Cooked Galliraptor Cuts
 * Created by cooking galliraptor cuts or by cutting a cooked galliraptor
+* Can be used as replacement for cooked galliraptor in Galliraptor Salad recipe.
 
 ## Blocks
 ### ![image](https://user-images.githubusercontent.com/124538120/228837774-a27db649-16ee-4699-b891-548c4bf8bba2.png) Tri-bull Cheese Crate
