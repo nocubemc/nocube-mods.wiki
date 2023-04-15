@@ -17,9 +17,11 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 ### ![image](https://user-images.githubusercontent.com/124538120/232210387-81ebba5f-1583-4a1a-b058-5246e0082e9c.png) Galliraptor Salad
 * Created from tomato, cabbage leaf, cooked galliraptor and bowl at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210412-ef286e1a-4b6c-4ffe-88fe-e4e83c28c045.png) Blue Cheese Pie
-* 
+* Applies `Luck (2:00)`
+* Created from wheat, pie crust, tri-bull milk bottles, onion and tri-bull cheese wedge at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210466-8903ca80-85ae-45b3-9596-bbc3f55f7796.png) Blue Cheese Pie Slice
-* 
+* Created by cutting blue cheese pie on a cutting board.
+* Can be combined back into full pie.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210472-41bb3921-9cab-4cae-bdf5-3e421ad23364.png) Blue Dumplings
 * 
 ### ![image](https://user-images.githubusercontent.com/124538120/232210509-c9277ed6-9aba-46f8-a7c4-7065ab4eb700.png) Blue Cheese Sandwich
