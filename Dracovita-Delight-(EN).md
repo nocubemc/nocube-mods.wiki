@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/124538120/232231018-8cd6f130-8821-45e6-a067-83b0b9545d6d.png)
+## 
 [English Version](https://github.com/nocubemc/nocube-mods/wiki/Dracovita-Delight-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Dracovita-Delight-(RU))
 ## 
 A mod that provides better compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Dracovita Farm Life](https://www.curseforge.com/minecraft/mc-mods/dracovita-farm-life) by adding new useful features, quality of life recipes and tasty foods. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to check recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
