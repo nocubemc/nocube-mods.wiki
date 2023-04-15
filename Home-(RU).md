@@ -1,7 +1,7 @@
 [English Version](https://github.com/nocubemc/nocube-mods/wiki/Home)  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Home-(RU))
 ## 
-Welcome to official **NoCube's Mods Wiki**! Here you can find detailed info about all my [minecraft projects](https://www.curseforge.com/members/nocubeyt/projects). Use a slidebar on the right to navigate between mods and their pages.
-Different tools and programs were used for mod making.
-* `Mods` are made with [MCreator](https://mcreator.net/) + java code editing.
-* `Textures` are made with [PaintNet](https://www.getpaint.net/index.html).
-* `Models` are made with [Blockbench](https://www.blockbench.net/).
+Добро пожаловать на официальную **Вики по модам Ноукуба**! Здесь вы можете найти детальную информацию по созданным мной [модам на майнкрафт](https://www.curseforge.com/members/nocubeyt/projects). Используйте панель справа, чтобы посмотреть информацию об интересующем моде. Заголовки у них на английском, но 
+Для создания модов я использовал различные инструменты и программы.
+* `Моды` созданы на [MCreator](https://mcreator.net/) + редактирование java-кода.
+* `Текстуры` созданы в [PaintNet](https://www.getpaint.net/index.html).
+* `Модели` созданы в [Blockbench](https://www.blockbench.net/).
