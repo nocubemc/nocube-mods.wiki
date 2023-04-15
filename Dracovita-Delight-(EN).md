@@ -49,3 +49,18 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Can be cooked.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210703-af0d166c-1279-4fd4-877c-2b7fbf858432.png) Cooked Galliraptor Cuts
 * Created by cooking galliraptor cuts or by cutting a cooked galliraptor
+
+## Blocks
+### ![image](https://user-images.githubusercontent.com/124538120/228837774-a27db649-16ee-4699-b891-548c4bf8bba2.png) Tri-bull Cheese Crate
+* Crafted from 9 tri-bull cheese wedges.
+* Can be converted back to tri-bull cheese wedges.
+
+## Recipes
+### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
+![image](https://user-images.githubusercontent.com/124538120/228850689-3fe5b03b-4723-4173-95c8-55141c3e2f90.png)
+### ![image](https://user-images.githubusercontent.com/124538120/228773850-bf511599-2e19-438b-a54c-6afdb4fab7ac.png) Cooking
+![image](https://user-images.githubusercontent.com/124538120/228850481-0b52cee5-77eb-4104-9631-7d2ec9605f50.png)
+### ![image](https://user-images.githubusercontent.com/124538120/228774373-01568937-cdff-4cc3-84b1-4ab8f93f57fc.png) Crafting
+![image](https://user-images.githubusercontent.com/124538120/228850600-052beb03-8de1-4707-9897-63e48cffca28.png)
+### ![image](https://user-images.githubusercontent.com/124538120/228774373-01568937-cdff-4cc3-84b1-4ab8f93f57fc.png) Smelting
+![image](https://user-images.githubusercontent.com/124538120/228850600-052beb03-8de1-4707-9897-63e48cffca28.png)
