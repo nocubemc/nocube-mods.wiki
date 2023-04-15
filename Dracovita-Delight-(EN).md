@@ -36,14 +36,16 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Cannot be used as a replacement for regular milk bottle
 * Used only in new recipes
 ### ![image](https://user-images.githubusercontent.com/124538120/232210637-bf0a3e1a-7b9d-4355-96a1-d23dcb048379.png) Tri-Milk Cocktail
-* 
+* Created from sugar, snowball, cocoa beans and glow berries. Served on: Tri-bull milk bottle.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210645-f4367725-14bc-45d6-893e-348c54466297.png) Paradise Dew Cocktail
-* 
+* Created from all burst poppy variants at cooking pot. Served on: Glass Bottle
 ### ![image](https://user-images.githubusercontent.com/124538120/232210669-96694426-ee55-452d-a6aa-b65464656be0.png) Tri-bull Meat Slice
-* 
+* Created by cutting a Tri-bull Shank.
+* Can be cooked.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210677-993a268f-4ef1-4ac9-9026-49c7a67b996c.png) Cooked Tri-bull Meat Slice
-* 
+* Created by cooking tri-bull meat slice or by cutting a cooked tri-bull shank
 ### ![image](https://user-images.githubusercontent.com/124538120/232210688-e178a949-bba5-4273-89a6-611fa403e6f4.png) Raw Galliraptor Cuts
-* 
+* Created by cutting Raw Galliraptor.
+* Can be cooked.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210703-af0d166c-1279-4fd4-877c-2b7fbf858432.png) Cooked Galliraptor Cuts
-* 
+* Created by cooking galliraptor cuts or by cutting a cooked galliraptor
