@@ -23,15 +23,18 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Created by cutting blue cheese pie on a cutting board.
 * Can be combined back into full pie.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210472-41bb3921-9cab-4cae-bdf5-3e421ad23364.png) Blue Dumplings
-* 
+* Created wheat dough, raw tri-bull meat, rice and onion at cooking pot.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210509-c9277ed6-9aba-46f8-a7c4-7065ab4eb700.png) Blue Cheese Sandwich
-* 
+* Created from bread and tri-bull cheese wedge at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210537-bf316999-5720-4a9c-a4c3-40a29b1f9eee.png) Tri-bull Stew
-* 
+* Applies `Speed (0:30)`
+* Created from raw tri-bull meat, tri-bull cheese wedge and cabbage at cooking pot.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210594-aff9d7e5-42c8-45f5-8859-8ccac74a822b.png) Scrambled Galliraptor Eggs
-* 
+* Created from galliraptor eggs and a bowl at crafting table.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210617-ae13aa0c-734e-49f7-80f3-fc5e54663b3b.png) Tri-bull Milk Bottle
-* 
+* Created from empty bottles and tri-bull milk bucket.
+* Cannot be used as a replacement for regular milk bottle
+* Used only in new recipes
 ### ![image](https://user-images.githubusercontent.com/124538120/232210637-bf0a3e1a-7b9d-4355-96a1-d23dcb048379.png) Tri-Milk Cocktail
 * 
 ### ![image](https://user-images.githubusercontent.com/124538120/232210645-f4367725-14bc-45d6-893e-348c54466297.png) Paradise Dew Cocktail
