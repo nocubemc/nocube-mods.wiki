@@ -57,7 +57,7 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 
 ## Recipes
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
-![image](https://user-images.githubusercontent.com/124538120/228850689-3fe5b03b-4723-4173-95c8-55141c3e2f90.png)
+![image](https://user-images.githubusercontent.com/124538120/232224389-b5a0ad55-18fd-4a06-b0f1-4e702a686f70.png)
 ### ![image](https://user-images.githubusercontent.com/124538120/228773850-bf511599-2e19-438b-a54c-6afdb4fab7ac.png) Cooking
 ![image](https://user-images.githubusercontent.com/124538120/228850481-0b52cee5-77eb-4104-9631-7d2ec9605f50.png)
 ### ![image](https://user-images.githubusercontent.com/124538120/228774373-01568937-cdff-4cc3-84b1-4ab8f93f57fc.png) Crafting
