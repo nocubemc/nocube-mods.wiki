@@ -12,43 +12,43 @@
 * Создаётся из хлеба, жареных яиц галлираптора и тыквенных семечек на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210347-9e47521f-cc9b-4fd6-8f85-7f84ace877ea.png) Трай-бургер
 * Накладывает эффект `Сила (0:30)`
-* Created from bread, cooked tri-bull shank, tri-bull cheese wedge, onion and cabbage at crafting table.
+* Создается из хлеба, жареного мяса и куска сыра трай-быка, лука и капусты на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210363-0669ef57-7459-4f7e-8e3c-c516cdf1ced1.png) Необычный завтрак
 * Накладывает эффект `Везение (4:00)`
-* Created from cooked tri-bull meat slices, galliraptor fried eggs and a bowl at crafting table.
+* Создается из жареных кусочков мяса трай быка, жареных яиц галлираптора и миски на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210387-81ebba5f-1583-4a1a-b058-5246e0082e9c.png) Салат из галлираптора
-* Created from tomato, cabbage leaf, cooked galliraptor and bowl at crafting table.
+* Создается из помидора, листа капусты, галлираптора и миски на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210412-ef286e1a-4b6c-4ffe-88fe-e4e83c28c045.png) Пирог с синим сыром
 * Накладывает эффект `Везение (2:00)`
-* Created from wheat, pie crust, tri-bull milk bottles, onion and tri-bull cheese wedge at crafting table.
+* Создается из пшеницы, основы пирога, лука, бутылочек молока трай быка и сыра на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210466-8903ca80-85ae-45b3-9596-bbc3f55f7796.png) Ломтик пирога с синим сыром
-* Created by cutting blue cheese pie on a cutting board.
-* Can be combined back into full pie.
+* Создается при разрезании пирога на разделочной доске.
+* Можно объединить назад в целый пирог.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210472-41bb3921-9cab-4cae-bdf5-3e421ad23364.png) Синие пельмени
-* Created from wheat dough, raw tri-bull meat, rice and onion at cooking pot.
+* Создается из теста, сырого мяса трай быка, риса и лука в котелке.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210509-c9277ed6-9aba-46f8-a7c4-7065ab4eb700.png) Бутерброд с синим сыром
-* Created from bread and tri-bull cheese wedge at crafting table.
+* Создается из хлеба и сыра трай быка на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210537-bf316999-5720-4a9c-a4c3-40a29b1f9eee.png) Рагу из трай-быка
 * Накладывает эффект `Скорость (0:30)`
-* Created from raw tri-bull meat, tri-bull cheese wedge and cabbage at cooking pot.
+* Создается из сырого мяса трай быка, сыра и капусты в котелке.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210594-aff9d7e5-42c8-45f5-8859-8ccac74a822b.png) Омлет из яиц галлираптора
-* Created from galliraptor eggs and a bowl at crafting table.
+* Создается из яиц галлираптора и миски на верстаке.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210617-ae13aa0c-734e-49f7-80f3-fc5e54663b3b.png) Бутылочка молока трай-быка
-* Created from empty bottles and tri-bull milk bucket.
-* Cannot be used as a replacement for regular milk bottle
-* Used only in new recipes
+* Создается из бутылок и мяса трай-быка.
+* Нельзя использовать вместо обычного молока в рецептах
+* Используется в новых рецептах.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210637-bf0a3e1a-7b9d-4355-96a1-d23dcb048379.png) Трай-молочный коктейль
-* Created from sugar, snowball, cocoa beans and glow berries. Served on: Tri-bull milk bottle.
+* Создается из сахара, снежка, какао и светящихся ягод. Для сервировки требуется: бутылка молока трай-быка.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210645-f4367725-14bc-45d6-893e-348c54466297.png) Коктейль Небесная роса
-* Created from all burst poppy variants at cooking pot. Served on: Glass Bottle
+* Создается из всех видов новых цветков из Dracovita. Для сервировки требуется: бутылка.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210669-96694426-ee55-452d-a6aa-b65464656be0.png) Сырой кусочек трай-говядины
-* Created by cutting a Tri-bull Shank.
-* Can be cooked.
+* Создается при разрезании мяса трай-быка.
+* Может быть приготовлен.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210677-993a268f-4ef1-4ac9-9026-49c7a67b996c.png) Приготовленный кусочек трай-говядины
-* Created by cooking tri-bull meat slice or by cutting a cooked tri-bull shank
-* Can be used in extraordinary breakfast recipe.
+* Можно получить разрезав жареное мяса трай-быка, или приготовив его сырой кусочек.
+* Используется в рецепте необычного завтрака.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210688-e178a949-bba5-4273-89a6-611fa403e6f4.png) Сырые кусочки галлираптора
-* Created by cutting Raw Galliraptor.
+* Создается при разрезании сырого галлираптора.
 * Могут быть приготовлены.
 ### ![image](https://user-images.githubusercontent.com/124538120/232210703-af0d166c-1279-4fd4-877c-2b7fbf858432.png) Приготовленные кусочки галлираптора
 * Создаются путем обжарки кусочков мяса галлираптора или путем нарезки уже пожаренных кусочков галлираптора.
