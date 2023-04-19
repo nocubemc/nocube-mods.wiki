@@ -1,3 +1,4 @@
+![image](https://user-images.githubusercontent.com/124538120/233202631-dfbb1fcb-3c16-41bd-928a-145d6ac15a82.png)
 [English Version](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Unnamed-Delight-(RU))
 ## 
 Мод, улучшающий совместимость [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) и [Unnamed Animal Mod](https://www.curseforge.com/minecraft/mc-mods/unnamed-animal-mod), а также добавляющий новые полезные рецепты и блюда. Используйте [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) чтобы смотреть рецепты внутри игры, а [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) чтобы видеть характеристики еды.
