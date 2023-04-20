@@ -2,7 +2,7 @@
 ## 
 [English Version](https://github.com/nocubemc/nocube-mods/wiki/Baby-Delight-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Baby-Delight-(RU))
 ## 
-A mod that provides better compatability of [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and [Baby Fat](https://www.curseforge.com/minecraft/mc-mods/baby-fat) by adding new useful features, quality of life recipes and tasty foods. Use [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to check recipes in-game and [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) to see food stats.
+Мод, улучшающий совместимость [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) и [Baby Fat](https://www.curseforge.com/minecraft/mc-mods/baby-fat), а также добавляющий новые полезные рецепты и блюда. Используйте [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) чтобы смотреть рецепты внутри игры, а [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) чтобы видеть характеристики еды.
 
 ## Предметы
 ### ![image](https://user-images.githubusercontent.com/124538120/233334294-9a33e46d-10d4-44aa-a060-38ef0c869fbe.png) Суп из ранчу
