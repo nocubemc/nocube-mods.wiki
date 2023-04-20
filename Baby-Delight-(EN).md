@@ -6,10 +6,11 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 
 ## Items
 ### ![image](https://user-images.githubusercontent.com/124538120/233334294-9a33e46d-10d4-44aa-a060-38ef0c869fbe.png) Ranchu Soup
-* Created by cooking a galliraptor egg
-* Can be used in new recipes
+* Applies `Water Breathing (1:00)`
+* Created from ranchu, onion and beetroot. Served on bowl.
 ### ![image](https://user-images.githubusercontent.com/124538120/233334500-bdb1c6f0-8811-4a6e-a747-da71e2404bdf.png) River Coleslaw
-* Created from bread, fried galliraptor eggs and pumpkin seeds at crafting table.
+* Applies `Conduit Power (0:25)`
+* Created from water lettuce, tomato and cabbage leaf. Served on bowl.
 ### ![image](https://user-images.githubusercontent.com/124538120/233334709-40cb3f52-fac0-4607-aa36-9e5a34c757ff.png) Kelp Salad
 * Applies `Regeneration (0:05)`
 * Created from kelp, seagrass, water lettuce and bowl at crafting table.
