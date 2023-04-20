@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/124538120/232231018-8cd6f130-8821-45e6-a067-83b0b9545d6d.png)
+![image](https://media.forgecdn.net/attachments/650/14/baby_delight_1.png)
 ## 
 [English Version](https://github.com/nocubemc/nocube-mods/wiki/Baby-Delight-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Baby-Delight-(RU))
 ## 
