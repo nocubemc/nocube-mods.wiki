@@ -21,6 +21,7 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 * Can be converted back to water lettuce.
 
 ## Recipes
+* Water Lettuce is now a counterpart of cabbage in recipes via `forge:salad_ingredients/cabbage` and `forge:crops/cabbage` tags.
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
 ![image](https://user-images.githubusercontent.com/124538120/233329222-71f4bc2a-5b97-4254-86e2-3bb53fca522d.png)
 ### ![image](https://user-images.githubusercontent.com/124538120/228773850-bf511599-2e19-438b-a54c-6afdb4fab7ac.png) Cooking
