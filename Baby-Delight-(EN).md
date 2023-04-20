@@ -14,13 +14,15 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 ### ![image](https://user-images.githubusercontent.com/124538120/233334709-40cb3f52-fac0-4607-aa36-9e5a34c757ff.png) Kelp Salad
 * Applies `Regeneration (0:05)`
 * Created from kelp, seagrass, water lettuce and bowl at crafting table.
-### Water Lettuce (Baby Fat)
-* Now works as counterpart of cabbage in recipes via `forge:salad_ingredients/cabbage` and `forge:crops/cabbage` tags.
 
 ## Blocks
 ### ![image](https://user-images.githubusercontent.com/124538120/233335808-d481b726-aee7-45cf-898a-2de488175684.png) Water Lettuce Crate
 * Crafted from 9 water lettuce
 * Can be converted back to water lettuce.
+
+## Tags
+* Water Lettuce is now a counterpart of cabbage in recipes via `forge:salad_ingredients/cabbage` and `forge:crops/cabbage` tags.
+* Water Lettuce is now a counterpart of cabbage in recipes via `forge:salad_ingredients/cabbage` and `forge:raw_fishes` tags.
 
 ## Recipes
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
