@@ -1,3 +1,4 @@
+![image](https://user-images.githubusercontent.com/124538120/233433390-7f4d81c6-1533-44ae-97c8-d85976be791c.png)
 [English Version](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(EN))  | [Русская Версия](https://github.com/nocubemc/nocube-mods/wiki/Galosphere-Delight-(RU))
 ## 
 Мод, улучшающий совместимость [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) и [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere), а также добавляющий новые полезные рецепты и блюда. Используйте [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) чтобы смотреть рецепты внутри игры, а [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) чтобы видеть характеристики еды.
