@@ -14,7 +14,7 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 ### ![image](https://user-images.githubusercontent.com/124538120/233334709-40cb3f52-fac0-4607-aa36-9e5a34c757ff.png) Kelp Salad
 * Applies `Regeneration (0:05)`
 * Created from kelp, seagrass, water lettuce and bowl at crafting table.
-### Water Lettuce
+### Water Lettuce (Baby Fat)
 * Now works as counterpart of cabbage in recipes via `forge:salad_ingredients/cabbage` and `forge:crops/cabbage` tags.
 
 ## Blocks
