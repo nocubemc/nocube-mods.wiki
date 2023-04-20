@@ -22,7 +22,7 @@ A mod that provides better compatability of [Farmer's Delight](https://www.curse
 
 ## Tags
 * Water Lettuce is now a counterpart of cabbage in recipes via `forge:salad_ingredients/cabbage` and `forge:crops/cabbage` tags.
-* Water Lettuce is now a counterpart of cabbage in recipes via `forge:salad_ingredients/cabbage` and `forge:raw_fishes` tags.
+* Ranchu is now useful in fish-related recipes via `forge:raw_fishes` tags.
 
 ## Recipes
 ### ![image](https://user-images.githubusercontent.com/124538120/228773765-d21391ea-3745-4165-879a-df6b584a7a17.png) Cutting Board
