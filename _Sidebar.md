@@ -1,6 +1,6 @@
 ### RPG Mods
-* ![image](https://user-images.githubusercontent.com/124538120/233390658-22f7a60f-1a94-47a2-a566-4581559765b5.png) [Gothic Rpg (EN)](https://github.com/nocubemc/nocube-mods/wiki/Gothic-Rpg-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Gothic-Rpg-(RU))
-* ![image](https://user-images.githubusercontent.com/124538120/233390658-22f7a60f-1a94-47a2-a566-4581559765b5.png) [Pots and Mimics (EN)](https://github.com/nocubemc/nocube-mods/wiki/Pots-And-Mimics-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Pots-And-Mimics-(RU))
+* ![image](https://github.com/nocubemc/nocube-mods/assets/124538120/afc83ef5-3103-4299-aafc-d33949858fb4) [Gothic Rpg (EN)](https://github.com/nocubemc/nocube-mods/wiki/Gothic-Rpg-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Gothic-Rpg-(RU))
+* ![image](https://github.com/nocubemc/nocube-mods/assets/124538120/930bd73d-beee-445f-b7ab-afc20330427f) [Pots and Mimics (EN)](https://github.com/nocubemc/nocube-mods/wiki/Pots-And-Mimics-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Pots-And-Mimics-(RU))
 
 ### Create [Addons]
 * ![icon_block_of_exp](https://user-images.githubusercontent.com/124538120/217131680-d2436772-8c60-490f-a86d-5f86df4dd9f3.png) [Create Compact Exp](https://github.com/nocubemc/nocube-mods/wiki/Create-Compact-Exp)
