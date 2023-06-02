@@ -1,3 +1,7 @@
+### RPG Series
+* ![image](https://user-images.githubusercontent.com/124538120/233390658-22f7a60f-1a94-47a2-a566-4581559765b5.png) [Gothic Rpg (EN)](https://github.com/nocubemc/nocube-mods/wiki/Gothic-Rpg-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Gothic-Rpg-(RU))
+* ![image](https://user-images.githubusercontent.com/124538120/233390658-22f7a60f-1a94-47a2-a566-4581559765b5.png) [Pots and Mimics (EN)](https://github.com/nocubemc/nocube-mods/wiki/Pots-And-Mimics-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Pots-And-Mimics-(RU))
+
 ### Farmer's Delight [Addons]
 * ![image](https://user-images.githubusercontent.com/124538120/233390658-22f7a60f-1a94-47a2-a566-4581559765b5.png) [Baby Delight (EN)](https://github.com/nocubemc/nocube-mods/wiki/Baby-Delight-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Baby-Delight-(RU))
 * ![image](https://user-images.githubusercontent.com/124538120/232197425-e08f88ab-1346-4bf1-bef7-24eca85cbf58.png) [Frozen Delight (EN)](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Frozen-Delight-(RU))
