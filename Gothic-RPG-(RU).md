@@ -6,7 +6,9 @@
 ***
 
 ## 
-Перед началом приключения **ОБЯЗАТЕЛЬНО** установите [GeckoLib](https://legacy.curseforge.com/minecraft/mc-mods/geckolib), необходимый для работы анимаций
+Перед началом приключения:
+* Скачайте мод [Gothic Rpg](https://legacy.curseforge.com/minecraft/mc-mods/gothic-rpg)
+* **ОБЯЗАТЕЛЬНО** установите [GeckoLib](https://legacy.curseforge.com/minecraft/mc-mods/geckolib), необходимый для работы анимаций
 Для комфортной игры также рекомендуется установить:
 * [JEI](https://legacy.curseforge.com/minecraft/mc-mods/jei), [JER](https://legacy.curseforge.com/minecraft/mc-mods/just-enough-resources-jer), [JEP](https://legacy.curseforge.com/minecraft/mc-mods/just-enough-professions-jep) - просмотр крафтов вещей, дропов с новых мобов и сделок с жителями.
 * [Appleskin](https://legacy.curseforge.com/minecraft/mc-mods/appleskin) - просмотр характеристик еды.
