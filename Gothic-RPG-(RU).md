@@ -233,14 +233,10 @@ Gothic RPG - это глобальный мод, добавляющий конт
 
 
 
-
-![image](https://github.com/nocubemc/nocube-mods/assets/43911230/25a65e95-07ba-439d-9464-8a917c593e89)
-
+***
 # Табак
 * 
 * 
-
-![image](https://github.com/nocubemc/nocube-mods/assets/43911230/e21cc1e6-4ade-4bc7-b642-7a39cf1e69f3)
 
 # Магическая Руда
 * Магическая руда обладает чудесными свойствами. Она более гибкая и прочная, по сравнению с другими материалами. Оружие, сделанное из такой руды, служит очень долго и не тупится.
@@ -254,12 +250,8 @@ Gothic RPG - это глобальный мод, добавляющий конт
 ### Статуя Инноса
 * Светлый Бог
 
-![image](https://github.com/nocubemc/nocube-mods/assets/43911230/8d4b2451-4eef-4d0d-b7cc-5fa940cc7e1e)
-
 ### Статуя Белиара
 * Тёмный Бог
-
-![image](https://github.com/nocubemc/nocube-mods/assets/43911230/d857932a-75a7-46c4-b31a-f00326e48231)
 
 # Еда и Зелья
 * 
