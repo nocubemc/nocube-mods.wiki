@@ -234,60 +234,6 @@ Gothic RPG - это глобальный мод, добавляющий конт
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Структуры и Торговцы
-### ![mangrove_cookie](https://user-images.githubusercontent.com/124538120/217109221-c354357a-d1f7-47ce-87c3-a7f6730d0bdc.png) Новый Лагерь
-* НПС:
-* Торговля:
-* Интересный лут:
-
-***
-
-### ![mangrove_cake_slice](https://user-images.githubusercontent.com/124538120/217109219-54c0a7cb-e699-40b2-a291-115802660370.png) Болотный лагерь
-* НПС:
-* Торговля:
-* Интересный лут:
-
-***
-
-### ![mangrove_juice](https://user-images.githubusercontent.com/124538120/217109223-7ec5be89-0b52-44dc-a74a-7fd6a90b8dff.png) Ферма Онара
-* НПС:
-* Торговля:
-* Интересный лут:
-
-![image](https://github.com/nocubemc/nocube-mods/assets/43911230/007a617d-33a5-4651-92a9-a5e4fe1446d7)
-
-***
-
-### ![mangrove_juice](https://user-images.githubusercontent.com/124538120/217109223-7ec5be89-0b52-44dc-a74a-7fd6a90b8dff.png) Нора Кротокрысов
-* Существа: 3 кротокрыса
-* Интересный лут: 3 ящика со случайной добычей
-
-***
-
-### ![mangrove_juice](https://user-images.githubusercontent.com/124538120/217109223-7ec5be89-0b52-44dc-a74a-7fd6a90b8dff.png) Магический круг
-* Существа: 1 каменный страж
-* Интересный лут: именной арбалет, трава, осколок эха
-![image](https://github.com/nocubemc/nocube-mods/assets/43911230/ff013893-f386-4c19-88c0-850b43303be0)
-
-
-
 ![image](https://github.com/nocubemc/nocube-mods/assets/43911230/25a65e95-07ba-439d-9464-8a917c593e89)
 
 # Табак
