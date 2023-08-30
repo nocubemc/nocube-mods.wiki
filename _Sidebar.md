@@ -1,5 +1,7 @@
-### RPG Mods
+### Gothic RPG
 * ![image](https://github.com/nocubemc/nocube-mods/assets/124538120/afc83ef5-3103-4299-aafc-d33949858fb4) [Gothic Rpg (EN)](https://github.com/nocubemc/nocube-mods/wiki/Gothic-Rpg-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Gothic-Rpg-(RU))
+
+### Realm RPG [Series]
 * ![image](https://github.com/nocubemc/nocube-mods/assets/124538120/930bd73d-beee-445f-b7ab-afc20330427f) [Pots and Mimics (EN)](https://github.com/nocubemc/nocube-mods/wiki/Pots-And-Mimics-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Pots-And-Mimics-(RU))
 * ![image](https://github.com/nocubemc/nocube-mods/assets/124538120/eda1b2a2-bd47-4a62-8240-08fe9a70a93d) [Dragon Wyrms (EN)](https://github.com/nocubemc/nocube-mods/wiki/Dragon-Wyrms-(EN)) | [(RU)](https://github.com/nocubemc/nocube-mods/wiki/Dragon-Wyrms-(RU))
 
